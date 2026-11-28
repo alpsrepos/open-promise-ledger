@@ -42,9 +42,10 @@ def read(path):
         return list(csv.DictReader(f))
 
 
-def write(path, rows):
+def write(path, rows, header=None):
     with open(path, "w", encoding="utf-8", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=list(rows[0].keys()), lineterminator="\n")
+        fields = list(rows[0].keys()) if rows else (header or [])
+        w = csv.DictWriter(f, fieldnames=fields, lineterminator="\n")
         w.writeheader()
         w.writerows(rows)
 
@@ -57,7 +58,9 @@ def blind(record, out):
             for f in BLIND_FIELDS.get(t, []):
                 if f in r:
                     r[f] = ""
-        write(out / f"{t}.csv", rows)
+        with open(record / f"{t}.csv", encoding="utf-8") as fh:
+            header = next(csv.reader(fh), [])
+        write(out / f"{t}.csv", rows, header)
     shutil.copy(record / "sources.csv", out / "sources.csv")
     print(f"blinded copy in {out}; NOTES.md and check files are not copied")
 

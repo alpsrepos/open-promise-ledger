@@ -1,6 +1,6 @@
 # The Open Promise Ledger: Method
 
-Version 0.2, draft for comment. Changed from version 0.1 (human first) on 26 November 2026: an AI system now makes the first reading and the editor checks every value; the change log lists every changed section. Author and editor: Ismet Alp Ceylan, a student at Bocconi University. This is not a publication of the university. The editor alone is responsible for this text and for every record.
+Version 1.0, registered 28 November 2026 (protocol registration on Zenodo). Earlier: version 0.2 of 26 November 2026, AI first reading with the editor checking every value; the change log lists every changed section. Author and editor: Ismet Alp Ceylan, a student at Bocconi University. This is not a publication of the university. The editor alone is responsible for this text and for every record.
 
 ## 1. Research question and scope
 

@@ -1,6 +1,6 @@
-# Extraction prompt (development version 0.1)
+# Extraction prompt (version 1.0, frozen at protocol registration, 28 November 2026)
 
-Status: development version 0.2 (changed after the H&M development runs of 27 November 2026, protocol/dev-runs.md).
+Status: version 1.0, from development version 0.2 with four clarifying rules learned in the pilot (baseline only for relative targets; dictionary codes and duplicate ids; amount issued; two deadlines), 28 November 2026 (protocol/dev-runs.md, protocol/deviations.md). Earlier: 0.2 after the H&M development runs of 27 November 2026.
 
 Earlier status: development version. It is tuned on the development set only (the reference cases whose websites allow AI use, the pilot, and the trap run) and frozen at protocol registration, before any wave 1 reading. Every change is logged in protocol/deviations.md until then.
 
@@ -27,7 +27,10 @@ Supplied: METHOD.md (the Method, with Appendix E), dictionary/data-dictionary.md
 - Page: the PDF page number only, digits, no words (an image page is still just its number).
 - Dates as YYYY-MM-DD; a period as "YYYY-MM-DD to YYYY-MM-DD".
 - Units: the unit as printed, nothing else (for example "per cent", "tonnes CO2e", "kt CO2e"); what the figure is measured against goes in reported_perimeter or the quote. Where the terms name only a year as the observation period, the observation date is 31 December of that year; record the terms' own label separately.
-- A relative target: promised_value is the signed percentage change against the baseline (a 20 per cent reduction is -20, direction "at most").
+- A relative target: promised_value is the signed percentage change against the baseline (a 20 per cent reduction is -20, direction "at most"). Fill baseline_value and baseline_period only for a relative target; for an absolute target put a baseline the terms give in conditions.md.
+- Codes: use only the codes listed in the dictionary for each coded field (for example doc_type); if none fits, use the nearest code and explain in not-found.md. If two observation rows would share an id, add a suffix -a, -b and say so in not-found.md.
+- amount_million is the amount issued as printed in the terms or final terms; a cap ("up to") or an amount outstanding is not the amount issued, so put it in conditions.md.
+- Where the terms give two deadlines for the same report (an ordinary date and an extended limit), give both with quotes in conditions.md and enter the date the terms name as the deadline.
 - Copy figures as printed, with their unit. Do not convert units; where two documents use different units for the same figure, say so.
 - Quote statements on whether a target was reached word for word, with page. Do not judge whether a target was reached.
 - Never write: verified, certified, assured, safe, risk, avoid, recommended, failed, broke, greenwashing, or "we", except inside a quote.
