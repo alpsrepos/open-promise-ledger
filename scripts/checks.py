@@ -56,6 +56,21 @@ def date_ok(value: str) -> bool:
         return False
 
 
+_THOUSAND = {"kt", "thousand tonnes", "thousand tons", "kilotonnes", "kilotons"}
+_ONE = {"t", "tonnes", "tons", "tonne", "ton", "metric tonnes"}
+
+
+def _scale(obs_unit: str, promise_unit: str) -> float:
+    """Factor that puts a reported figure in the promise's unit, for unit pairs that differ
+    only by a power of ten (thousand tonnes against tonnes). Any other pair is left as it is."""
+    o, p = obs_unit.strip().lower().rstrip("."), promise_unit.strip().lower().rstrip(".")
+    if o in _THOUSAND and p in _ONE:
+        return 1000.0
+    if o in _ONE and p in _THOUSAND:
+        return 0.001
+    return 1.0
+
+
 def check_table(name: str, rows: list) -> list:
     spec = SCHEMA["tables"][name]["fields"]
     errors = []
@@ -66,8 +81,12 @@ def check_table(name: str, rows: list) -> list:
         for field, rule in spec.items():
             value = (row.get(field) or "").strip()
             where = f"{name} line {n}, {field}"
+            not_coded = name == "instruments" and (row.get("disposition") or "").strip() not in ("", "included")
             if rule.get("required") and not value:
-                errors.append(f"{where}: required field is empty")
+                # An instrument that was screened out or whose documents were not obtained is listed
+                # with its identifiers and disposition only (Method E.3); its other fields stay empty.
+                if not (not_coded and field not in ("instrument_id", "isins", "group_key", "disposition")):
+                    errors.append(f"{where}: required field is empty")
                 continue
             if not value:
                 continue
@@ -183,6 +202,7 @@ def check_rules(tables: dict) -> list:
         if p is None or not obs or _num(p.get("promised_value")) is None:
             continue
         v, target = _num(obs[-1]["reported_value"]), _num(p["promised_value"])
+        v *= _scale(obs[-1].get("reported_unit", ""), p.get("unit", ""))
         ok = {"at least": v >= target, "at most": v <= target, "equal": v == target}.get(p.get("direction"))
         want = "Reported figure reaches the promised value" if ok else "Reported figure does not reach the promised value"
         if ok is not None and status != want:
@@ -221,8 +241,11 @@ def scan_words() -> list:
     return hits
 
 
+DATA_DIR = ROOT / "data"
+
+
 def load(name: str) -> list:
-    path = ROOT / "data" / f"{name}.csv"
+    path = DATA_DIR / f"{name}.csv"
     if not path.exists():
         return []
     with open(path, newline="", encoding="utf-8") as fh:
@@ -230,6 +253,14 @@ def load(name: str) -> list:
 
 
 def main() -> int:
+    global DATA_DIR
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    if args:
+        DATA_DIR = Path(args[0]).resolve()
+        if not DATA_DIR.is_dir():
+            print(f"not a folder: {DATA_DIR}")
+            return 2
+    print(f"checking {DATA_DIR}")
     tables = {name: load(name) for name in SCHEMA["tables"]}
     errors = []
     for name, rows in tables.items():
