@@ -98,6 +98,64 @@ def strip_unit(value, unit):
     return " " + u if u else ""
 
 
+INTERNAL_REF = re.compile(r"(?:\s*\b[Ss]ee\s+)?(?<![\w/.-])(?:[\w.-]+/)*[\w.-]+\.(?:md|csv|py|json|txt|xlsx)\b\.?")
+WORDING = [("found within the document pack", "found in the documents read"),
+           ("within the document pack", "in the documents read"),
+           ("the document pack", "the documents read")]
+
+
+WORDING += [("assurance dated", "report dated")]
+# Names taken from the issuers' terms and documents. The wording rule exempts quotations only, so a name
+# in our own sentence is put in double quotes, as a quoted name (longest first).
+TERM_NAMES = ["Baseline Assurance Report", "Verification Assurance Report", "Assurance Report", "External Verifier",
+              "site safety and security equipment"]
+TERM_RE = re.compile("|".join(r"\b" + re.escape(x) + r"\b" for x in TERM_NAMES))
+
+
+def quote_names(text):
+    """Put the issuers' defined terms in double quotes where they stand outside a quotation."""
+    parts = re.split(r'("[^"]*")', text)
+    return "".join(x if x.startswith('"') and x.endswith('"') and len(x) > 1 else TERM_RE.sub(lambda m: '"' + m.group(0) + '"', x)
+                   for x in parts)
+
+
+def clean(text):
+    """Issuer-facing wording of a record text: no references to internal files, no internal jargon,
+    no wording-rule word of our own (E: wording rule), issuers' terms in double quotes."""
+    text = INTERNAL_REF.sub("", text or "")
+    text = re.sub(r"\s*\(\s*\)", "", text)
+    for a, b in WORDING:
+        text = text.replace(a, b)
+    return quote_names(re.sub(r"\s{2,}", " ", text).strip())
+
+
+def quote_text(text):
+    """A quotation of text in double quotes; double quotes inside it become single quotes, so none is doubled."""
+    return '"' + (text or "").strip().replace('"', "'") + '"'
+
+
+STEMS = r"(?:verif|certif|assur|safe|risk|avoid|recommend|fail|broke|greenwash)"
+AUDIT = [(r"[\w.-]+\.(?:md|csv|py|json|txt|xlsx)\b", "internal file name"), (r"document pack", "jargon"),
+         (r"\b" + STEMS + r"\w*", "wording-rule word or derived form"),
+         (r"\u2014", "em dash"), (r"(?<![\w-])[PIL]-\d+\b", "internal id"), (r"\bO-P-[0-9A-Z]{8,}(?:-[\w]+)*", "internal observation id"),
+         (r"(?<![\w-])[PIL]-[0-9A-Z]{8,}(?:-[\w]+)*", "internal record id")]
+
+
+def audit(lines):
+    """Warn on stderr about wording problems outside quotations (the Method's wording rule covers derived forms
+    too); the notice itself is not changed. Returns the number of warnings."""
+    n = 0
+    for ln in lines:
+        if ln.startswith("- S-") or ln.startswith("Sources cited above"):
+            continue
+        bare = re.sub(r'"[^"]*"|\u201c[^\u201d]*\u201d', "", ln)
+        for pat, what in AUDIT:
+            for m in re.finditer(pat, bare, re.I):
+                n += 1
+                print(f"warning: {what} outside quotation: {m.group(0)!r} in: {ln[:70]}", file=sys.stderr)
+    return n
+
+
 def main(record, pub, reply_by=""):
     inst = {r["instrument_id"]: r for r in read(record / "instruments.csv")}
     prom = {r["promise_id"]: r for r in read(record / "promises.csv")}
@@ -146,7 +204,7 @@ def main(record, pub, reply_by=""):
         out += [f"Line {n}. Bond {i['isins'].replace(';', ', ')}" + (" (checked through the AI's translation)" if translated else ""),
                 f"- Target as quoted: \"{p['quote_original']}\" ({cite(qsid, qpage)})" + tail]
         if p.get("quote_translation_en") and p.get("quote_language", "en") != "en":
-            out.append(f"- Translation (AI, checked): \"{p['quote_translation_en']}\"")
+            out.append(f"- Translation (AI, checked): {quote_text(p['quote_translation_en'])}")
         if p['reporting_deadline']:
             dl = p['reporting_deadline']
             if p.get('reporting_deadline_basis'):
@@ -158,15 +216,15 @@ def main(record, pub, reply_by=""):
         od = p['observation_date'] + (f" (the terms' wording: {p['observation_label_terms']})" if p.get('observation_label_terms') else "")
         out.append(f"- Observation date: {od}; reporting deadline: {dl}")
         if p.get("change_history"):
-            out.append("- Changed after issue: " + " ".join(p["change_history"].split()))
+            out.append("- Changed after issue: " + clean(" ".join(p["change_history"].split())))
         for o in [o for o in obs if o["promise_id"] == p["promise_id"]]:
             unit = strip_unit(o["reported_value"], o["reported_unit"])
-            label = "; ".join(x for x in [o.get("reported_perimeter", ""), ("period to " + o["period_end"]) if o.get("period_end") else ""] if x and not x.startswith("not found"))
+            label = "; ".join(x for x in [clean(o.get("reported_perimeter", "")), ("period to " + o["period_end"]) if o.get("period_end") else ""] if x and not x.startswith("not found"))
             if o["reported_value"] and not o["reported_value"].startswith("not found"):
                 out.append(f"- Reported{' (' + label + ')' if label else ''}: {o['reported_value']}{unit} ({cite(o['source_id'], o['page'])})")
             else:
                 out.append(f"- Document read, no figure for this target given ({cite(o['source_id'], o['page'])})")
-        out.append(f"- Status in the record: {l['status']} (basis: {l['status_basis']})")
+        out.append(f"- Status in the record: {l['status']} (basis: {clean(l['status_basis'])})")
         if l.get("statement_quote"):
             out.append(f"- Statement relied on: \"{l['statement_quote']}\" ({cite(l['statement_source_id'], statement_page(l, obs, l['statement_source_id']))})")
         c = l['consequence_taking_effect']
@@ -180,6 +238,7 @@ def main(record, pub, reply_by=""):
         if shown:
             out.append("- Notes in the record: " + "; ".join(shown))
         out.append("")
+    used |= set(re.findall(r"\bS-\d+\b", "\n".join(out)))
     if src:
         out.append("Sources cited above:")
         for sid in sorted(used, key=lambda x: int(x.split("-")[1]) if x.split("-")[-1].isdigit() else 0):
@@ -187,6 +246,7 @@ def main(record, pub, reply_by=""):
             out.append(f"- {sid}: {r.get('title', 'not in sources')}" + (f", {r['url']}" if r.get("url") else ""))
         out.append("")
     out += ["Kind regards,", "Ismet Alp Ceylan", "Editor, Open Promise Ledger", "openpromise.org"]
+    audit(out)
     return "\n".join(out)
 
 
