@@ -1,24 +1,77 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Method | Open Promise Ledger</title><link rel="stylesheet" href="style.css"></head>
-<body><header><a class="brand" href="index.html">Open Promise Ledger</a>
-<nav><a href="index.html">Home</a><a href="method.html">Method</a><a href="who.html">Who makes this</a><a href="contact.html">Corrections and contact</a></nav>
-<span class="draft">Draft. One student editor, not yet independent. No records published yet.</span></header>
-<main>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Method | Open Promise Ledger</title>
+<meta name="description" content="The Open Promise Ledger Method, version 1.0, with the registered protocol and the data dictionary.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://openpromise.org/method.html">
+<link rel="stylesheet" href="css/site.css">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<script src="js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+ <div class="wrap">
+  <a class="brand" href="index.html">Open Promise Ledger</a>
+  <nav class="site-nav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="bonds.html">Bonds</a></li><li><a href="method.html" aria-current="page">Method</a></li><li><a href="faq.html">Questions</a></li><li><a href="updates.html">Updates</a></li><li><a href="about.html">Who makes this</a></li><li><a href="contact.html">Corrections and contact</a></li></ul></nav>
+  <p class="draft-note"><strong>Draft.</strong> One student editor, not yet independent. No records published yet.</p>
+ </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="wrap">
 <h1>Method</h1>
-<p>The Method sets out what is recorded, how the sample is drawn, the nine status labels and the order in which they are tested, how the AI is used and checked, and what each release reports. It is a draft for comment, version 0.2.</p>
-<p><a href="https://github.com/alpsrepos/open-promise-ledger/blob/main/METHOD.md">Read the Method (version 0.2)</a> · <a href="https://github.com/alpsrepos/open-promise-ledger/blob/main/dictionary/data-dictionary.md">Data dictionary</a></p>
+<div class="prose">
+<p class="lead">The Method sets out what is recorded, how the sample is drawn, the nine status labels and the order in which they are tested, how documents are read and checked, and what each release reports. Version 1.0 was registered with the protocol on 28 November 2026, before the main sample was coded.</p>
+<p>Documents are first read by an AI system and then checked by the editor, who checks every value at the page and decides every status; the details, including every use of AI, are in the Method PDF.</p>
+</div>
+
+<div class="btn-row">
+ <a class="btn primary" href="downloads/Open-Promise-Ledger-Method-1.0.pdf" download>Download the Method 1.0 <span class="meta">PDF, A4, 18 pages</span></a>
+ <a class="btn" href="https://github.com/alpsrepos/open-promise-ledger/blob/main/METHOD.md">Read it on GitHub <span class="meta">METHOD.md</span></a>
+ <a class="btn" href="https://github.com/alpsrepos/open-promise-ledger/blob/main/dictionary/data-dictionary.md">Data dictionary <span class="meta">fields and codes</span></a>
+ <a class="btn" href="https://doi.org/10.5281/zenodo.24626289">Registered protocol <span class="meta">doi:10.5281/zenodo.24626289</span></a>
+</div>
+
 <h2>In short</h2>
+<div class="table-scroll">
 <table>
-<tr><td>What</td><td>Sustainability-linked bonds on the Euronext ESG bonds list with a target observed in 2024 or 2025</td></tr>
-<tr><td>Sample</td><td>Issuer groups (GLEIF ultimate parent) in a random order with a public seed, screened one by one; a declared pilot of three; ten groups in wave 1</td></tr>
-<tr><td>Records</td><td>Four linked tables: bond, promise, link (bond and promise, with the payment change and the status) and observation</td></tr>
-<tr><td>Status labels</td><td>Ended before observation date; Cannot be compared (promise); Not yet due; Stated as reached or not reached; Reported figure reaches or does not reach the promised value; Cannot be compared (figure); Awaiting report; No figure recorded yet; No report found by the editor. A statement by the issuer or its external reviewer comes before any comparison of figures. Labels are never weighted, scored, coloured or combined.</td></tr>
-<tr><td>Checks</td><td>A blind second coder (a different AI model that never sees the records); a test of the AI reading on cases it was not tuned on; a full check of every line by an AI auditor; with no outside person, the release is labelled "AI reading not validated"; 15 working days for issuers to correct a line with a public source</td></tr>
-<tr><td>Registration</td><td>The frame and seed, then the protocol, deposited with a DOI before the data they govern</td></tr>
+ <tbody>
+ <tr><th scope="row">What</th><td>Sustainability-linked bonds on the Euronext ESG bonds list with a target observed in 2024 or 2025.</td></tr>
+ <tr><th scope="row">Sources</th><td>Only documents published by the issuer or its named external reviewer. News, data vendors, ratings, third-party summaries and AI output are not sources. Each source is recorded with its address, hash and page.</td></tr>
+ <tr><th scope="row">Sample</th><td>Issuer groups (GLEIF ultimate parent) in a random order with a public seed, screened one by one; a declared pilot of three; ten groups in wave 1; a separate stratum for Central and Eastern European groups, never pooled with the random sample.</td></tr>
+ <tr><th scope="row">Records</th><td>Four linked tables: bond, promise, link (bond and promise, with the payment change and the status) and observation.</td></tr>
+ <tr><th scope="row">Status labels</th><td>Ended before observation date; Cannot be compared (promise); Not yet due; Stated as reached or not reached; Reported figure reaches or does not reach the promised value; Cannot be compared (figure); Awaiting report; No figure recorded yet; No report found by the editor. A statement by the issuer or its external reviewer comes before any comparison of figures. Labels are never weighted, scored, coloured or combined.</td></tr>
+ <tr><th scope="row">Checks</th><td>A script checks every quote on its page; a blind second coder (a different AI model that never sees the records); a test of the AI reading on cases it was not tuned on; a full check of every line by an AI auditor; with no outside person, the release is labelled "AI reading not validated"; 15 working days for issuers to correct a line with a public source.</td></tr>
+ <tr><th scope="row">Reporting</th><td>Plain counts until the random sample alone has ten groups. No per-issuer totals or rankings. Every count in Release 2027.1 carries the label "Provisional. Read first by an AI system and checked by one editor. Not yet checked by a second person."</td></tr>
+ <tr><th scope="row">Registration</th><td>The frame and seed, then the protocol, deposited with a DOI before the data they govern; later changes are logged as deviations.</td></tr>
+ </tbody>
 </table>
-<h2>Comments</h2>
-<p>Comments on the draft are welcome until the protocol is registered. Open an issue on GitHub or write to the address on the <a href="contact.html">contact page</a>.</p>
+</div>
+
+<h2>Changes and comments</h2>
+<div class="prose">
+<p>A change to the Method takes effect only after a public proposal, 14 days for comment and a written outside comment. Open proposals: <a href="https://github.com/alpsrepos/open-promise-ledger/blob/main/proposals/P-001-reservation-wording.md">P-001</a> (comments until 12 December 2026), <a href="https://github.com/alpsrepos/open-promise-ledger/blob/main/proposals/P-002-phase-2-european-green-bonds.md">P-002</a>, <a href="https://github.com/alpsrepos/open-promise-ledger/blob/main/proposals/P-006-dictionary-not-found-codes.md">P-006</a> and <a href="https://github.com/alpsrepos/open-promise-ledger/blob/main/proposals/P-007-phase-4-green-bonds-sample.md">P-007</a> (comments until 13 December 2026). Scoping notes: <a href="https://github.com/alpsrepos/open-promise-ledger/blob/main/proposals/P-003-phase-3-crowdfunding-scoping.md">P-003</a>, <a href="https://github.com/alpsrepos/open-promise-ledger/blob/main/proposals/P-004-phase-4-other-green-bonds-scoping.md">P-004</a> and <a href="https://github.com/alpsrepos/open-promise-ledger/blob/main/proposals/P-005-phase-5-ipo-use-of-proceeds-scoping.md">P-005</a>.</p>
+<p>Write to <a href="mailto:editor@openpromise.org">editor@openpromise.org</a> or open an issue on <a href="https://github.com/alpsrepos/open-promise-ledger/issues">GitHub</a>. Every logged change is in the <a href="https://github.com/alpsrepos/open-promise-ledger/blob/main/protocol/deviations.md">deviations log</a> and on the <a href="updates.html">updates page</a>.</p>
+</div>
+</div>
 </main>
-<footer>Text and data: CC BY 4.0. Code: MIT. Source: <a href="https://github.com/alpsrepos/open-promise-ledger">github.com/alpsrepos/open-promise-ledger</a>. The Ledger does not rate, score or rank issuers or instruments, and does not propose or suggest any investment decision.</footer>
-</body></html>
+<footer class="site-footer">
+ <div class="wrap">
+  <div>
+   <p>The Ledger does not rate, score or rank issuers or instruments, and does not propose or suggest any investment decision.</p>
+   <p>Text and data: <a href="https://github.com/alpsrepos/open-promise-ledger/blob/main/LICENSE-DATA.md">CC BY 4.0</a>. Code: <a href="https://github.com/alpsrepos/open-promise-ledger/blob/main/LICENSE">MIT</a>. Quotes from issuer documents stay with their rights holders.</p>
+   <p>Contact: <a href="mailto:editor@openpromise.org">editor@openpromise.org</a></p>
+  </div>
+  <ul aria-label="More">
+   <li><a href="https://github.com/alpsrepos/open-promise-ledger">Source on GitHub</a></li>
+   <li><a href="downloads/Open-Promise-Ledger-Method-1.0.pdf">Method 1.0 (PDF)</a></li>
+   <li><a href="https://doi.org/10.5281/zenodo.24626289">Registered protocol</a></li>
+   <li><a href="contact.html">Report an error</a></li>
+  </ul>
+ </div>
+</footer>
+</body>
+</html>

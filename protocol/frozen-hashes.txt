@@ -14,3 +14,8 @@ ab1ee103c009e1dba4460a91a8a2f1933a0f4b77c5407a7fc29285cd9c23e2e2  scripts/panel.
 413420e0e1ec7b0d972c80aeeec77441e500d7c3306f43c6e63742f36c5a6948  scripts/notice.py
 71fea61282995be26553960e200979a0f2df61da7de12ec030f99cb32e4344ae  coder/CODER-INSTRUCTIONS.md
 50dbbd08f14158cbf204d17139ce1a76d95f2da332d15e82ac915fa43dcb6337  auditor/AUDITOR-INSTRUCTIONS.md
+# Current hashes, added 1 Dec 2026 by Claude (audit finding G-5); for the editor to note. The registered lines above are unchanged.
+# Each of these three files was changed after registration; the change is logged in protocol/deviations.md (panel.py 2026-11-28 16:10; checks.py 2026-11-28 19:40; notice.py four rows dated 2026-11-29: 03:00 and three further rows, with the hash chain 413420e0, e533e787, 0865ab92, d0c79167, fd944e2e).
+633c54f4f24313349fd30efdb780af66a9acecb3d0413ad9faedede0d07391a3  scripts/checks.py
+929651d44373f4acac1f9a9ca6c8a198ae42c4438ec6546ea97bb0174cf6f66e  scripts/panel.py
+fd944e2e609049ddc017a5f5db634b0144877fdae665dc3b82123370038b9e67  scripts/notice.py

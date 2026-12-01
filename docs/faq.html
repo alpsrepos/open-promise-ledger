@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Questions | Open Promise Ledger</title>
+<meta name="description" content="Plain answers about the Open Promise Ledger: promises, sources, statuses, issuer replies, corrections, licence and citation.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://openpromise.org/faq.html">
+<link rel="stylesheet" href="css/site.css">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<script src="js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+ <div class="wrap">
+  <a class="brand" href="index.html">Open Promise Ledger</a>
+  <nav class="site-nav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="bonds.html">Bonds</a></li><li><a href="method.html">Method</a></li><li><a href="faq.html" aria-current="page">Questions</a></li><li><a href="updates.html">Updates</a></li><li><a href="about.html">Who makes this</a></li><li><a href="contact.html">Corrections and contact</a></li></ul></nav>
+  <p class="draft-note"><strong>Draft.</strong> One student editor, not yet independent. No records published yet.</p>
+ </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="wrap">
+<h1>Questions</h1>
+<p class="lead">Plain answers, drawn from the <a href="method.html">Method</a> and the repository's README. Where the two differ from this page, the Method applies.</p>
+<div class="faq">
+<h2>The Ledger and its records</h2>
+<details id="what"><summary>What is the Open Promise Ledger?</summary><div class="answer"><p>An open record of the measurable targets that issuers set in sustainability-linked bonds, and of what the issuers and their external reviewers later published about them. It records what issuers stated, with the page and the quote.</p>
+<p>It is a draft in phase 1, made by one student editor and not yet independent. No records are published yet.</p></div></details><details id="slb"><summary>What is a sustainability-linked bond?</summary><div class="answer"><p>A bond whose payments change, usually through a higher coupon, if a sustainability target stated in its terms is not reached.</p></div></details><details id="promise"><summary>What is a "promise"?</summary><div class="answer"><p>Each measurable sustainability target that a bond's terms or final terms define, for each observation date named there. Targets found only in frameworks, second-party opinions or marketing material are not recorded.</p>
+<p>"Promise" is only the name this record gives to such a target. It does not mean the target is a legal obligation, or that not reaching it is a breach or a default. The effect of not reaching a target is only what the terms state.</p></div></details><details id="scope"><summary>Which bonds are covered?</summary><div class="answer"><p>Phase 1 covers bonds typed "Sustainability-Linked Bond" in the Euronext ESG bonds list downloaded on 26 November 2026. An issuer group is in scope if at least one of its bonds was listed by 31 December 2023, the entity whose reports the terms name has its legal address in the European Economic Area, the United Kingdom or Switzerland, and the terms contain a target with an observation date in 2024 or 2025.</p>
+<p>Groups are put in a random order with a public seed and screened one by one. The first three in-scope groups are a declared pilot. The <a href="bonds.html">bonds page</a> lists the bonds of the 20 groups coded so far. Results describe in-scope issuer groups in this frame only.</p></div></details><details id="sources"><summary>Where do the documents come from?</summary><div class="answer"><p>Only from the issuer or its named external reviewer: terms, final terms, prospectuses, frameworks, annual and sustainability reports, progress reports and the reviewer's reports on them, and regulated announcements. News, data vendors, ratings, third-party summaries and AI output are not sources.</p>
+<p>Each source is recorded with its address, retrieval date, hash and page. Quotes are limited to the sentence or table row that states the target or the figure. The documents themselves are not republished, but anyone can retrieve and check them by address and hash. Files whose website terms reserve them against text and data mining are never given to an AI system; the editor reads them himself.</p></div></details><details id="how"><summary>How is a record made?</summary><div class="answer"><p>An AI system (Claude, by Anthropic) reads each bond's documents first, twice, and proposes every value with its page and exact quote. A script checks that each quote is on its page. The editor then checks every value against the page, corrects it where needed and decides each status. Where a document is in a language he does not read, he checks it through the AI's translation, and those lines are marked.</p>
+<p>After his check, further AI checks look for errors and omissions, a blind second coder (a different AI model that never sees the records) codes a sample, and an AI auditor checks every line. No outside person takes part in Release 2027.1, so it is labelled "AI reading not validated". The AI is not an author; the editor decides every record. The <a href="method.html">Method</a> gives the details.</p></div></details><details id="statuses"><summary>What will the statuses mean?</summary><div class="answer"><p>Each link between a bond and a promise will carry one label, always shown with its basis. The rules are tested in this order and the first that applies is used:</p>
+<ol>
+<li><strong>Ended before observation date</strong>: the bond was redeemed, matured or exchanged, or stated to be in default, before the observation date.</li>
+<li><strong>Cannot be compared (promise)</strong>: the target has no number or no date.</li>
+<li><strong>Not yet due</strong>: the observation date is still to come.</li>
+<li><strong>Stated as reached</strong> or <strong>Stated as not reached</strong>: the issuer or its external reviewer has stated publicly whether the target was met or whether the payment change takes effect. "On track" is not a statement.</li>
+<li><strong>Reported figure reaches</strong> or <strong>does not reach the promised value</strong>: no statement was found after a logged search, and a figure exists on the same basis as the target; the editor compares the two using the terms' own rounding rules.</li>
+<li><strong>Cannot be compared (figure)</strong>: the only figure differs in unit, perimeter, period or method.</li>
+<li><strong>Awaiting report</strong>: nothing found, and the reporting deadline is still open.</li>
+<li><strong>No figure recorded yet</strong>: the deadline has passed and the search is not complete. Such lines are not named.</li>
+<li><strong>No report found by the editor</strong>: all four search steps found nothing. This says nothing about whether a report exists, whether one was required, or the issuer's conduct.</li>
+</ol>
+<p>A statement by the issuer or its reviewer comes before any comparison of figures. Labels are never weighted, scored, coloured or combined, and the numbers do not rank them.</p></div></details><details id="when"><summary>When will statuses be published?</summary><div class="answer"><p>With Release 2027.1, planned for 18 January 2027, after issuers have had 15 working days to reply to their notices. Until then, nothing from the assessment of the records is published.</p></div></details><details id="not"><summary>What does the Ledger not say?</summary><div class="answer"><p>It does not rate, score or rank issuers or instruments, does not assess their sustainability, does not decide whether an instrument is green or sustainability-linked, does not propose or suggest any investment decision or strategy, and gives no opinion on the value or price of any instrument. It publishes no per-issuer totals and no rankings.</p>
+<p>It repeats what issuers published and cannot tell whether a published figure is correct. Because only near-term targets are in scope, it says nothing about targets due later, and its results describe only the in-scope groups of this frame.</p></div></details>
+<h2>Replies, corrections and reuse</h2>
+<details id="reply"><summary>How can an issuer reply?</summary><div class="answer"><p>Before release, each issuer receives a notice from an openpromise.org address, sent to its published investor-relations address and its debt or treasury contact, with the lines, quotes, page numbers and planned publication date. Issuers have 15 working days to reply, with one reminder on working day 8. No notice is sent, and no reply period runs, from 15 December to 6 January or in August.</p>
+<p>Corrections are accepted only with a public source. A reply is published in full up to 150 words, without personal names or contact details. Please do not send information that is not already public; it cannot be used. If nothing arrives, the line shows "no reply received by" the closing date, and a later reply is handled as a correction request. Changes from replies are flagged and counted.</p>
+<p>Issuers can write to <a href="mailto:editor@openpromise.org">editor@openpromise.org</a>.</p></div></details><details id="error"><summary>How do I report an error?</summary><div class="answer"><p>Say which line is wrong and give the public source that shows the correct value. Write to <a href="mailto:editor@openpromise.org">editor@openpromise.org</a> or open an issue on <a href="https://github.com/alpsrepos/open-promise-ledger/issues">GitHub</a>. The line is marked "under review" within one working day and left out of all counts until it is resolved; the correction or a reasoned reply follows within five working days. See <a href="contact.html">Corrections and contact</a>.</p></div></details><details id="licence"><summary>Can I reuse the data?</summary><div class="answer"><p>Yes. Data and text by the project are under <a href="https://github.com/alpsrepos/open-promise-ledger/blob/main/LICENSE-DATA.md">CC BY 4.0</a>, and the code under <a href="https://github.com/alpsrepos/open-promise-ledger/blob/main/LICENSE">MIT</a>. Quotes from issuer documents and the documents themselves stay with their rights holders and are not covered by these licences. Others may compute their own totals under the licence and are asked to cite the Method and its limits.</p></div></details><details id="cite"><summary>How do I cite the Ledger?</summary><div class="answer"><p>Each release is archived on Zenodo with its own DOI and states the Method version it used; cite the release you used and the Method version. Until the first release, the registered protocol can be cited:</p>
+<p class="mono small">Ceylan, İsmet Alp (2026). Open Promise Ledger: protocol registration, phase 1 (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.24626289</p></div></details><details id="comment"><summary>Can I comment on the Method?</summary><div class="answer"><p>Yes. A change to the Method takes effect only after a public proposal, 14 days for comment and a written outside comment. Proposals open now are listed on the <a href="method.html">Method page</a>. Write to <a href="mailto:editor@openpromise.org">editor@openpromise.org</a> or open an issue on GitHub.</p></div></details><details id="responsible"><summary>Who is responsible for what is published?</summary><div class="answer"><p>The editor, Ismet Alp Ceylan, a student at Bocconi University. Until the project has a host institution or a legal entity, he alone is responsible for everything the Ledger publishes. The use of an AI system moves no responsibility away from him. The Ledger is not a publication of the university. See <a href="about.html">Who makes this</a>.</p></div></details><details id="interests"><summary>How does the Ledger relate to the editor's other activities?</summary><div class="answer"><p>A startup the editor is founding, not yet named publicly, is separate from the Ledger. The rules separating the two are published on <a href="about.html#declarations">Who makes this</a>: the startup gets no rights in the Ledger, sees no record before publication and pays nothing toward it. From the publication of the sample until 30 days after each release, the editor neither holds nor trades securities of issuers in the frame.</p></div></details>
+</div>
+</div>
+</main>
+<footer class="site-footer">
+ <div class="wrap">
+  <div>
+   <p>The Ledger does not rate, score or rank issuers or instruments, and does not propose or suggest any investment decision.</p>
+   <p>Text and data: <a href="https://github.com/alpsrepos/open-promise-ledger/blob/main/LICENSE-DATA.md">CC BY 4.0</a>. Code: <a href="https://github.com/alpsrepos/open-promise-ledger/blob/main/LICENSE">MIT</a>. Quotes from issuer documents stay with their rights holders.</p>
+   <p>Contact: <a href="mailto:editor@openpromise.org">editor@openpromise.org</a></p>
+  </div>
+  <ul aria-label="More">
+   <li><a href="https://github.com/alpsrepos/open-promise-ledger">Source on GitHub</a></li>
+   <li><a href="downloads/Open-Promise-Ledger-Method-1.0.pdf">Method 1.0 (PDF)</a></li>
+   <li><a href="https://doi.org/10.5281/zenodo.24626289">Registered protocol</a></li>
+   <li><a href="contact.html">Report an error</a></li>
+  </ul>
+ </div>
+</footer>
+</body>
+</html>

@@ -1,31 +1,84 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Home | Open Promise Ledger</title><link rel="stylesheet" href="style.css"></head>
-<body><header><a class="brand" href="index.html">Open Promise Ledger</a>
-<nav><a href="index.html">Home</a><a href="method.html">Method</a><a href="who.html">Who makes this</a><a href="contact.html">Corrections and contact</a></nav>
-<span class="draft">Draft. One student editor, not yet independent. No records published yet.</span></header>
-<main>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open Promise Ledger</title>
+<meta name="description" content="An open record of the targets in sustainability-linked bonds, and of what issuers later reported.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://openpromise.org/">
+<link rel="stylesheet" href="css/site.css">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<script src="js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+ <div class="wrap">
+  <a class="brand" href="index.html">Open Promise Ledger</a>
+  <nav class="site-nav" aria-label="Main"><ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="bonds.html">Bonds</a></li><li><a href="method.html">Method</a></li><li><a href="faq.html">Questions</a></li><li><a href="updates.html">Updates</a></li><li><a href="about.html">Who makes this</a></li><li><a href="contact.html">Corrections and contact</a></li></ul></nav>
+  <p class="draft-note"><strong>Draft.</strong> One student editor, not yet independent. No records published yet.</p>
+ </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="wrap">
 <h1>A public record of the targets in sustainability-linked bonds, and of what issuers later reported.</h1>
-<p>A sustainability-linked bond pays investors more, usually through a higher coupon, if the issuer does not reach a sustainability target written into the bond's terms. The Open Promise Ledger records each of these targets, called promises here, and what the issuer or its named external reviewer later published about them: the reported figure, any statement on whether the target was met, and any statement that the payment change took effect.</p>
-<p>Every line gives the document, the page and the exact quote. The Ledger repeats what issuers stated. It does not rate, score or rank issuers or instruments, does not assess their sustainability, and does not propose or suggest any investment decision.</p>
-<h2>Where the work stands</h2>
+<p class="lead">A sustainability-linked bond pays investors more, usually through a higher coupon, if the issuer does not reach a sustainability target written into the bond's terms. The Open Promise Ledger records each of these targets, called promises here, and what the issuer or its named external reviewer later published about them: the reported figure, any statement on whether the target was met, and any statement that the payment change took effect. Every line gives the document, the page and the exact quote, because the Ledger repeats what issuers stated and does not rate, score or rank issuers or instruments, assess their sustainability, or propose or suggest any investment decision.</p>
+
+<ul class="cards">
+ <li><a href="bonds.html">Bonds covered</a><p>The bonds of the 20 issuer groups coded so far, searchable.</p></li>
+ <li><a href="method.html">Method</a><p>The rules, version 1.0, as a PDF and on GitHub.</p></li>
+ <li><a href="faq.html">Questions</a><p>Plain answers on promises, statuses, replies and reuse.</p></li>
+ <li><a href="updates.html">Updates</a><p>Every change to the repository and the site, newest first.</p></li>
+ <li><a href="about.html">Who makes this</a><p>The editor, the contributor and the declarations of interest.</p></li>
+ <li><a href="contact.html">Corrections and contact</a><p>How to report a wrong line, and the project's address.</p></li>
+</ul>
+
+<h2 id="timeline">What happens next</h2>
+<ol class="timeline">
+ <li><div class="when">3 December 2026<small>planned</small></div><div class="what"><p>Notices to issuers, with 15 working days to reply. Drafts are ready.</p></div></li>
+ <li><div class="when">12 December 2026</div><div class="what"><p>Comments close on proposal <a href="https://github.com/alpsrepos/open-promise-ledger/blob/main/proposals/P-001-reservation-wording.md">P-001</a>: wording of the reservation rule (Method E.6).</p></div></li>
+ <li><div class="when">13 December 2026</div><div class="what"><p>Comments close on proposals <a href="https://github.com/alpsrepos/open-promise-ledger/blob/main/proposals/P-002-phase-2-european-green-bonds.md">P-002</a> (phase 2, European Green Bonds), <a href="https://github.com/alpsrepos/open-promise-ledger/blob/main/proposals/P-006-dictionary-not-found-codes.md">P-006</a> (data dictionary codes for an LEI not found and for the website terms check) and <a href="https://github.com/alpsrepos/open-promise-ledger/blob/main/proposals/P-007-phase-4-green-bonds-sample.md">P-007</a> (phase 4, a sample of other green bonds).</p></div></li>
+ <li><div class="when">15 December 2026 to 6 January 2027</div><div class="what"><p>No reply period runs during this pause.</p></div></li>
+ <li><div class="when">15 January 2027</div><div class="what"><p>Issuer replies close.</p></div></li>
+ <li><div class="when">18 January 2027<small>planned</small></div><div class="what"><p>First release, Release 2027.1, after a blind coding and a full audit by AI models (no outside person: labelled provisional and "AI reading not validated") and 15 working days for issuer replies. Records are not published before then.</p></div></li>
+ <li><div class="when">Parked<small>until the ESAP review</small></div><div class="what"><p>Phase 3 (crowdfunding offers) is parked until the EU's review of the European Single Access Point, due by 10 January 2029; no EU filing format for crowdfunding offers exists yet.</p></div></li>
+</ol>
+
+<h2 id="done">Done so far</h2>
+<div class="table-scroll">
 <table>
-<tr><th>Step</th><th>Planned</th><th>Status</th></tr>
-<tr><td>Method</td><td>November 2026</td><td>Version 1.0, registered 28 November 2026 with the protocol (below); earlier versions and every change are in the change log</td></tr>
-<tr><td>Frame of Euronext-listed sustainability-linked bonds, registered with a DOI</td><td>by 30 December 2026</td><td>Registered 26 November 2026: <a href="https://doi.org/10.5281/zenodo.24572399">10.5281/zenodo.24572399</a>. Random order added 27 November 2026 from EuroMillions draw 2,002 (seed 34261217380905): <a href="https://doi.org/10.5281/zenodo.24609072">10.5281/zenodo.24609072</a>. All versions: <a href="https://doi.org/10.5281/zenodo.24572398">10.5281/zenodo.24572398</a></td></tr>
-<tr><td>Pilot of three issuer groups</td><td>December 2026</td><td>Done 28 November 2026: three groups coded and checked; results published with the release</td></tr>
-<tr><td>Open proposal P-001: wording of the reservation rule (Method E.6)</td><td>Comments until 12 December 2026</td><td><a href="https://github.com/alpsrepos/open-promise-ledger/blob/main/proposals/P-001-reservation-wording.md">Read the proposal</a></td></tr>
-<tr><td>Open proposal P-002: phase 2, European Green Bonds</td><td>Comments until 13 December 2026</td><td><a href="https://github.com/alpsrepos/open-promise-ledger/blob/main/proposals/P-002-phase-2-european-green-bonds.md">Read the proposal</a></td></tr>
-<tr><td>Open proposal P-006: data dictionary codes for an LEI not found and for the website terms check</td><td>Comments until 13 December 2026</td><td><a href="https://github.com/alpsrepos/open-promise-ledger/blob/main/proposals/P-006-dictionary-not-found-codes.md">Read the proposal</a></td></tr>
-<tr><td>Open proposal P-007: phase 4, a sample of other green bonds</td><td>Comments until 13 December 2026</td><td><a href="https://github.com/alpsrepos/open-promise-ledger/blob/main/proposals/P-007-phase-4-green-bonds-sample.md">Read the proposal</a></td></tr>
-<tr><td>Phase 3: crowdfunding offers</td><td>Parked</td><td>Phase 3 (crowdfunding) is parked until the EU's review of the European Single Access Point, due by 10 January 2029; no EU filing format for crowdfunding offers exists yet.</td></tr>
-<tr><td>Protocol registered before the main sample</td><td>28 November 2026</td><td>Registered: <a href="https://doi.org/10.5281/zenodo.24626289">10.5281/zenodo.24626289</a> (Method 1.0, frozen prompt 1.0)</td></tr>
-<tr><td>Screening and coding of the main sample</td><td>November and December 2026</td><td>All 106 issuer groups of the frame screened; 20 in-scope groups with documents coded and checked by 29 November 2026; documents for the rest are being obtained</td></tr>
-<tr><td>Notices to issuers, with 15 working days to reply</td><td>3 December 2026 (planned)</td><td>Drafts ready; no reply period runs from 15 December to 6 January, so replies close 15 January 2027</td></tr>
-<tr><td>First release, after a blind coding and a full audit by AI models (no outside person: labelled provisional and "AI reading not validated") and 15 working days for issuer replies</td><td>18 January 2027 (planned)</td><td>After the issuer reply window; records are not published before then</td></tr>
+ <thead><tr><th scope="col">Step</th><th scope="col">Status</th></tr></thead>
+ <tbody>
+ <tr><th scope="row">Method</th><td>Version 1.0, registered 28 November 2026 with the protocol (below); earlier versions and every change are in the change log.</td></tr>
+ <tr><th scope="row">Frame of Euronext-listed sustainability-linked bonds, registered with a DOI</th><td>Registered 26 November 2026: <a href="https://doi.org/10.5281/zenodo.24572399">10.5281/zenodo.24572399</a>. Random order added 27 November 2026 from EuroMillions draw 2,002 (seed 34261217380905): <a href="https://doi.org/10.5281/zenodo.24609072">10.5281/zenodo.24609072</a>. All versions: <a href="https://doi.org/10.5281/zenodo.24572398">10.5281/zenodo.24572398</a>.</td></tr>
+ <tr><th scope="row">Pilot of three issuer groups</th><td>Done 28 November 2026: three groups coded and checked; results published with the release.</td></tr>
+ <tr><th scope="row">Protocol registered before the main sample</th><td>Registered 28 November 2026: <a href="https://doi.org/10.5281/zenodo.24626289">10.5281/zenodo.24626289</a> (Method 1.0, frozen prompt 1.0).</td></tr>
+ <tr><th scope="row">Screening and coding of the main sample</th><td>All 106 issuer groups of the frame screened; 20 in-scope groups with documents coded and checked by 29 November 2026; documents for the rest are being obtained.</td></tr>
+ </tbody>
 </table>
-<h2>How a line is made</h2>
+</div>
+
+<h2 id="how">How a line is made</h2>
+<div class="prose">
 <p>An AI system reads the bond's terms and the issuer's reports twice and proposes each value with its page and quote; a script checks that every quote is on the cited page. The editor checks every value against the page (for documents in languages he does not read, through the AI's translation; those lines are marked) and decides each status. Before the first full release, a blind second coder (a different AI model that never sees the records) codes a sample of issuers, and an AI auditor checks every line against the pages; because no outside person takes part, the release is labelled "AI reading not validated". Any count published before the auditor's check is labelled provisional. The full rules are in the <a href="method.html">Method</a>.</p>
+</div>
+</div>
 </main>
-<footer>Text and data: CC BY 4.0. Code: MIT. Source: <a href="https://github.com/alpsrepos/open-promise-ledger">github.com/alpsrepos/open-promise-ledger</a>. The Ledger does not rate, score or rank issuers or instruments, and does not propose or suggest any investment decision.</footer>
-</body></html>
+<footer class="site-footer">
+ <div class="wrap">
+  <div>
+   <p>The Ledger does not rate, score or rank issuers or instruments, and does not propose or suggest any investment decision.</p>
+   <p>Text and data: <a href="https://github.com/alpsrepos/open-promise-ledger/blob/main/LICENSE-DATA.md">CC BY 4.0</a>. Code: <a href="https://github.com/alpsrepos/open-promise-ledger/blob/main/LICENSE">MIT</a>. Quotes from issuer documents stay with their rights holders.</p>
+   <p>Contact: <a href="mailto:editor@openpromise.org">editor@openpromise.org</a></p>
+  </div>
+  <ul aria-label="More">
+   <li><a href="https://github.com/alpsrepos/open-promise-ledger">Source on GitHub</a></li>
+   <li><a href="downloads/Open-Promise-Ledger-Method-1.0.pdf">Method 1.0 (PDF)</a></li>
+   <li><a href="https://doi.org/10.5281/zenodo.24626289">Registered protocol</a></li>
+   <li><a href="contact.html">Report an error</a></li>
+  </ul>
+ </div>
+</footer>
+</body>
+</html>
