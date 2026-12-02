@@ -1,46 +1,46 @@
 date,case,check,model,findings_status,findings_value,findings_wording,status_disagreements,result_file
-2026-11-27,H&M,value check,claude-sonnet,0,0,4 (+8 omissions),0,worked/hm/CHECK-model2.md
-2026-11-27,Enel,value check,claude-sonnet,0,0,8,0,worked/enel/CHECK-model2.md
-2026-11-27,H&M,blind re-reading,claude-fable,0,0,2,0,check/blind-hm.md
-2026-11-27,Enel,blind re-reading,claude-fable,0,0,2,0,check/blind-enel.md
-2026-11-27,H&M and Enel,blind status check,claude-haiku,0,0,13 (1 date proposal rejected at the page),0,check/blind-status/compare.md
-2026-11-27,H&M and Enel,adversarial check,claude-sonnet,0,4 (Enel 45-day rule; H&M direction; Enel state_date; H&M first call date),5,0,check/adversarial.md
-2026-11-27,H&M,planted-error test (6 planted: number, date, page, direction, status, ISIN digit),scripts + claude-sonnet value check,scripts 2 of 6; with value check 6 of 6; 0 false findings,,,,check/planted/hm-findings.csv
-2026-11-27,Enel,planted-error test (6 planted: number, date, page, direction, status, ISIN digit),scripts + claude-sonnet value check,scripts 1 of 6; with value check 6 of 6; 1 real error found in the record (page citation),,,,check/planted/enel-findings.csv
-2026-11-27,Enel,prospectus pages check (S-6, S-7) after the editor read them,claude-sonnet,0,2 (deadline wording; recalculation condition),7 (pages, omissions),0,worked/enel/CHECK-prospectus-sonnet.md
-2026-11-27,H&M,AI auditor development run with 6 planted errors,claude-sonnet,"5 of 6 planted caught (missed: a planted wrong page, because the sheet had no page line)",,1 real minor error (Deloitte page),0,runs/audit-hm/findings.csv
-2026-11-27,Enel,AI auditor development run with 6 planted errors,claude-sonnet,"5 of 6 caught as scored; the sixth (wrong page) was found but logged under quote_original, so 6 of 6 in substance",,0,0,runs/audit-enel/findings.csv
-2026-11-27,Mota-Engil,value + adversarial check,claude-sonnet,0,6,18,0,worked/mota/CHECK-panel.md
-2026-11-27,Mota-Engil,blind status check,claude-haiku,0,0,0,0,check/blind-status/mota-result.csv
-2026-11-28,Mota-Engil,AI audit,claude-sonnet,0,3,0,3,runs/audit-mota/audit-sheet-filled.csv
-2026-11-28,Webuild,value + adversarial check,claude-sonnet,0,4,19,0,worked/webuild/CHECK-panel.md
-2026-11-28,Webuild,blind status check,claude-haiku,0,0,0,0,check/blind-status/webuild-result.csv
-2026-11-28,blind status (haiku),wave 1: loreal 3/3 wallenius 1/1 norsk-hydro 4/4 statuses agree; hydro scrap consequence draft "not stated" vs blind "not triggered"; draft fixed per Method E.4 (reported as reached)
-2026-11-28,value and adversarial (sonnet),loreal: S1 V10 W11 OK13; S (URD "fell due in 2025") not applied, investigation in NOTES; V fixed: joint trigger quote, deadline 2026-06-08 (E.10.8), announced 2026-03-18, per-target statement quotes, flag changed outside the terms clause on links 1-2, URLs, tdm code, assurance page; statuses unchanged
-2026-11-28,value and adversarial (sonnet),norsk-hydro: S0 V11 W11 OK36; fixed: GHG flag to changed outside the terms clause (link and promise), scrap consequence not triggered, statement page, URLs, tdm code; statuses unchanged
-2026-11-28,value and adversarial (sonnet),wallenius: S3 V8 W14 OK18; S1 fixed (second ISIN terms obtained from issuer site: TOD 2027-12-31, out of scope); S2/S3 LEI placeholders: checks.py passes, DNV LEI left for GLEIF lookup; V fixed: deadline 2026-04-30 from terms, flag changed outside the terms clause (biofuels), trigger limbs quoted, URLs and dates, tdm code; Trigger limb (c) noted for the notice; status unchanged
-2026-11-28,AI blind coder (fable),wallenius and loreal coded; statuses 4/4 agree; differences to trace: wallenius reported value (-14.9 vs 4.92), loreal plastics consequence (coder "not triggered" vs record "announced"), loreal announced date and deadline (coder used notice date and 270-day fallback)
-2026-11-28,AI blind coder (fable),norsk-hydro coded; statuses 4/4 agree; GHG flag agrees (changed outside the terms clause); differences to trace: scrap flag "search incomplete" (coder could not search), state without source
-2026-11-28,blind status (haiku),schneider: 1/1 agrees (Ended before observation date; instrument state; not applicable)
-2026-11-28,value and adversarial (sonnet),schneider: S0 V5 W17 OK26; fixed issuer name, state sources, tdm codes; second ISIN search logged; per-KPI exclusion logged; status unchanged
-2026-11-28,blind status (haiku),snam: 3/3 agree (Stated as reached; Not yet due x2)
-2026-11-28,blind status (haiku),a2a: 2/2 agree (Stated as reached, not triggered; Stated as not reached, announced 2025-03-31)
-2026-11-28,AI blind coder (fable),snam coded; statuses 3/3 agree; group_key differs (coder used issuer LEI, frame uses ultimate parent CDP); reported value p.299 16.4 vs record 16 (p.307) to trace
-2026-11-28,note,a2a-B first run stopped: pack files outside the agent's allowed folders; rerun with files inside the pack folder (same hashes); no output from the first run
-2026-11-28,AI blind coder (fable),a2a coded; statuses 2/2 agree; coder flag "report not obtained" (External Verifier reports and Condition 13 notices not found) adopted on a2a links and on the snam 2025 link (Verification Assurance Report not found), as in the Webuild pilot
-2026-11-28,value and adversarial (sonnet),a2a: S0 V7 W12 OK31; fixed publication dates, change_history, flags, first call date, NOTES on 1.5% coupon; statuses unchanged
-2026-11-28,value and adversarial (sonnet),snam: S0 V3 W22 OK28; fixed LEI placeholder, conditions.md sentence, 16.4 noted, four post-2023 frame bonds dispositioned, Condition 13 notice search logged; statuses unchanged
-2026-11-28,blind status (haiku),hm: 3/3 agree (Stated as reached, not triggered); same baseline flag raised independently
-2026-11-28,value and adversarial (sonnet),verallia: S0 V3 W9 OK9; report flag removed (certificate in files); statuses unchanged
-2026-11-28,value and adversarial (sonnet),accor: S0 V7 W10 OK27; added S-10 observations, change history, S-10 date and LEI; statuses unchanged
-2026-11-28,value and adversarial (sonnet),eramet: S0 V6 W11 OK18; reached-target consequence set to announced (E.4 order) in eramet and legrand for consistency; statuses unchanged
-2026-11-28,value and adversarial (sonnet),pernod-ricard: S0 V7 W12 OK12; conditions.md added, LEI source logged, open: 2023 noteholder meetings, KPMG LEI; statuses unchanged
-2026-11-28,value and adversarial (sonnet),legrand: S0 V5 W12 OK10; KPI3/4 method flag removed, sign fixed, notes corrected; statuses unchanged
-2026-11-28,value and adversarial (sonnet),ovs: S0 V7 W18 OK12; publication date, Scope 3 flag, preliminary terms flag; statuses unchanged
-2026-11-28,value and adversarial (sonnet),pandora: S0 V6 W14 OK24; Moody opinions removed from record (in-document AI notice), deviation logged; statuses unchanged
-2026-11-28,value and adversarial (sonnet),astm: S0 V6 W12 OK22; S-11 dropped (unused), perimeter text fixed; statuses unchanged
-2026-11-28,value and adversarial (sonnet),airfrance-klm: S0 V5 W12 OK17; observation statement moved, oblible reservation question for editor; statuses unchanged
-2026-11-28,value and adversarial (sonnet),odfjell: S0 V5 W12 OK39; report flag removed, boundary flag on instrument; DNV sentence question for editor; status unchanged
-2026-11-28,blind status (haiku),wave 2 batch 1: pandora 5/5 pernod-ricard 8/8 eramet 2/2 legrand 5/5 airfrance-klm 2/2 statuses and consequence codes agree
-2026-11-28,blind status (haiku),wave 2 batch 2: verallia 4/4 ovs 4/4 accor 2/2 astm 5/5 odfjell 0/1 (record "No figure recorded yet" rule 8; blind "Cannot be compared (figure)" rule 6 on the calendar-2024 DNV figure; record kept: the Method records observations only for the observation period, the calendar figure is interim; editor to decide)
-2026-11-29,blind status (haiku),re-check after editor-obtained documents and editor decisions of 29 Nov: odfjell 1/1 ovs 4/4 pernod-ricard 8/8 airfrance-klm 2/2 astm 5/5 statuses and consequence codes agree (status basis worded differently on 6 "Not yet due" links: blind "rule 3" for record "dates"; same rule); results in check/blind-status-2/
+2026-11-27,H&M,value check,claude-sonnet,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-27,Enel,value check,claude-sonnet,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-27,H&M,blind re-reading,claude-fable,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-27,Enel,blind re-reading,claude-fable,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-27,H&M and Enel,blind status check,claude-haiku,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-27,H&M and Enel,adversarial check,claude-sonnet,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-27,H&M,"planted-error test (6 planted: number, date, page, direction, status, ISIN digit)",scripts + claude-sonnet value check,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-27,Enel,"planted-error test (6 planted: number, date, page, direction, status, ISIN digit)",scripts + claude-sonnet value check,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-27,Enel,"prospectus pages check (S-6, S-7) after the editor read them",claude-sonnet,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-27,H&M,AI auditor development run with 6 planted errors,claude-sonnet,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-27,Enel,AI auditor development run with 6 planted errors,claude-sonnet,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-27,a pilot group,value + adversarial check,claude-sonnet,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-27,a pilot group,blind status check,claude-haiku,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-28,a pilot group,AI audit,claude-sonnet,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-28,a pilot group,value + adversarial check,claude-sonnet,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-28,a pilot group,blind status check,claude-haiku,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-28,"wave 1 (G16, G01, G05)",blind status check,claude-haiku,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-28,G16,value and adversarial check,claude-sonnet,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-28,G05,value and adversarial check,claude-sonnet,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-28,G01,value and adversarial check,claude-sonnet,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-28,"G16, G01",AI blind coder,claude-fable,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-28,G05,AI blind coder,claude-fable,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-28,G13,blind status check,claude-haiku,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-28,G13,value and adversarial check,claude-sonnet,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-28,G12,blind status check,claude-haiku,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-28,G06,blind status check,claude-haiku,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-28,G12,AI blind coder,claude-fable,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-28,G06,note,,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-28,"G06, G12",AI blind coder,claude-fable,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-28,G06,value and adversarial check,claude-sonnet,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-28,G12,value and adversarial check,claude-sonnet,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-28,G02,blind status check,claude-haiku,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-28,G07,value and adversarial check,claude-sonnet,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-28,G11,value and adversarial check,claude-sonnet,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-28,G17,value and adversarial check,claude-sonnet,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-28,G09,value and adversarial check,claude-sonnet,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-28,G03,value and adversarial check,claude-sonnet,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-28,G10,value and adversarial check,claude-sonnet,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-28,G08,value and adversarial check,claude-sonnet,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-28,G14,value and adversarial check,claude-sonnet,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-28,G15,value and adversarial check,claude-sonnet,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-28,G04,value and adversarial check,claude-sonnet,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-28,"wave 2 batch 1 (G08, G09, G17, G03, G15)",blind status check,claude-haiku,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-28,"wave 2 batch 2 (G07, G10, G11, G14, G04)",blind status check,claude-haiku,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]
+2026-11-29,[published with Release 2027.1],blind status re-check ([published with Release 2027.1]),claude-haiku,[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1],[published with Release 2027.1]

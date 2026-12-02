@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<id>https://openpromise.org/updates.xml</id>
+<title>Open Promise Ledger: updates</title>
+<subtitle>Changes to the Open Promise Ledger's repository and website, newest first.</subtitle>
+<updated>2026-12-02T00:00:00Z</updated>
+<link rel="self" type="application/atom+xml" href="https://openpromise.org/updates.xml"/>
+<link rel="alternate" type="text/html" href="https://openpromise.org/updates.html"/>
+<author><name>Open Promise Ledger</name><email>editor@openpromise.org</email></author>
+<rights>CC BY 4.0</rights>
+<entry>
+ <id>tag:openpromise.org,2026-12-02:updates/notices-sent</id>
+ <title>Notices sent to 20 issuer groups; comment requests sent; logs completed</title>
+ <updated>2026-12-02T00:00:00Z</updated>
+ <link rel="alternate" type="text/html" href="https://openpromise.org/updates.html"/>
+ <link rel="enclosure" type="application/pdf" href="https://openpromise.org/downloads/updates/2026-12-02-notices-sent.pdf"/>
+ <summary>Notices were sent on 2 December 2026 to all 20 issuer groups, together instead of in two waves. Replies close on 15 January 2027 and the release is planned for 18 January 2027. Three further proposals, P-009, P-010 and P-011, were posted for comment until 16 December 2026, and each bond in the index now has a detail page. The website has a new layout in the style of a research catalogue, with the same content. Requests for written comments on the Method were sent to outside readers. The screening log, the log of reading runs and the development notes were completed and published in cleaned form.</summary>
+</entry>
+<entry>
+ <id>tag:openpromise.org,2026-12-01:updates/site-redesign</id>
+ <title>Site redesign; public change log passages held</title>
+ <updated>2026-12-01T00:00:00Z</updated>
+ <link rel="alternate" type="text/html" href="https://openpromise.org/updates.html"/>
+ <link rel="enclosure" type="application/pdf" href="https://openpromise.org/downloads/updates/2026-12-01-site-redesign.pdf"/>
+ <summary>The website was redesigned: a searchable index of the bonds covered, plain answers to common questions, the Method as a PDF, this updates page with detail files, and a page on who makes the Ledger. Passages of the public change log on individual issuers are held until Release 2027.1.</summary>
+</entry>
+<entry>
+ <id>tag:openpromise.org,2026-11-30:updates/phase-3-parked</id>
+ <title>Phase 3 parked; notice script fixes</title>
+ <updated>2026-11-30T00:00:00Z</updated>
+ <link rel="alternate" type="text/html" href="https://openpromise.org/updates.html"/>
+ <link rel="enclosure" type="application/pdf" href="https://openpromise.org/downloads/updates/2026-11-30-phase-3-parked.pdf"/>
+ <summary>Phase 3 (crowdfunding offers) is parked until the EU&#x27;s review of the European Single Access Point, due by 10 January 2029. The script that drafts issuer notices was corrected, and the changes of 29 and 30 November were logged.</summary>
+</entry>
+<entry>
+ <id>tag:openpromise.org,2026-11-29:updates/search-log-sr-0002</id>
+ <title>Search log entry SR-0002</title>
+ <updated>2026-11-29T00:00:00Z</updated>
+ <link rel="alternate" type="text/html" href="https://openpromise.org/updates.html"/>
+ <link rel="enclosure" type="application/pdf" href="https://openpromise.org/downloads/updates/2026-11-29-search-log-sr-0002.pdf"/>
+ <summary>The editor&#x27;s search for one Ferrovial bond (XS2627342772) in two public registers, OpenFIGI and ESMA FIRDS, was added to the search log.</summary>
+</entry>
+<entry>
+ <id>tag:openpromise.org,2026-11-29:updates/proposals-p002-p007</id>
+ <title>Proposals P-002, P-006 and P-007 open for comment</title>
+ <updated>2026-11-29T00:00:00Z</updated>
+ <link rel="alternate" type="text/html" href="https://openpromise.org/updates.html"/>
+ <link rel="enclosure" type="application/pdf" href="https://openpromise.org/downloads/updates/2026-11-29-proposals-p002-p007.pdf"/>
+ <summary>Proposals P-002, P-006 and P-007 were posted for comment until 13 December 2026, with scoping notes P-003 to P-005. Issuer notices are now planned for 3 December 2026 and the release for 18 January 2027.</summary>
+</entry>
+<entry>
+ <id>tag:openpromise.org,2026-11-29:updates/update-8-translation-rows</id>
+ <title>Change log: translation rows corrected</title>
+ <updated>2026-11-29T00:00:00Z</updated>
+ <link rel="alternate" type="text/html" href="https://openpromise.org/updates.html"/>
+ <link rel="enclosure" type="application/pdf" href="https://openpromise.org/downloads/updates/2026-11-29-update-8-translation-rows.pdf"/>
+ <summary>Two rows of the change log about translations were corrected. The translations in the records stay as Method 1.0 provides; a second translation is kept as a cross-check.</summary>
+</entry>
+<entry>
+ <id>tag:openpromise.org,2026-11-29:updates/homepage-status</id>
+ <title>Homepage status table brought up to date</title>
+ <updated>2026-11-29T00:00:00Z</updated>
+ <link rel="alternate" type="text/html" href="https://openpromise.org/updates.html"/>
+ <link rel="enclosure" type="application/pdf" href="https://openpromise.org/downloads/updates/2026-11-29-homepage-status.pdf"/>
+ <summary>The status table on the homepage was brought up to date: Method 1.0, screening and coding, issuer notices and release timing.</summary>
+</entry>
+<entry>
+ <id>tag:openpromise.org,2026-11-29:updates/update-7-record-updates</id>
+ <title>Record updates from documents the editor obtained</title>
+ <updated>2026-11-29T00:00:00Z</updated>
+ <link rel="alternate" type="text/html" href="https://openpromise.org/updates.html"/>
+ <link rel="enclosure" type="application/pdf" href="https://openpromise.org/downloads/updates/2026-11-29-update-7-record-updates.pdf"/>
+ <summary>Records were updated from documents the editor obtained himself, and his decisions of 29 November were logged. The first search by the editor and a blind re-check of statuses were added to the logs.</summary>
+</entry>
+<entry>
+ <id>tag:openpromise.org,2026-11-29:updates/update-6-notice-readability</id>
+ <title>Issuer notices made easier to read</title>
+ <updated>2026-11-29T00:00:00Z</updated>
+ <link rel="alternate" type="text/html" href="https://openpromise.org/updates.html"/>
+ <link rel="enclosure" type="application/pdf" href="https://openpromise.org/downloads/updates/2026-11-29-update-6-notice-readability.pdf"/>
+ <summary>The script that drafts issuer notices now prints clearer lines for issuers. Fixes to records made on 29 November were logged.</summary>
+</entry>
+<entry>
+ <id>tag:openpromise.org,2026-11-29:updates/update-5-checks-script</id>
+ <title>Record check script corrected</title>
+ <updated>2026-11-29T00:00:00Z</updated>
+ <link rel="alternate" type="text/html" href="https://openpromise.org/updates.html"/>
+ <link rel="enclosure" type="application/pdf" href="https://openpromise.org/downloads/updates/2026-11-29-update-5-checks-script.pdf"/>
+ <summary>The record check script now checks the folder it is given, and two rules were added to it. All records were checked again and the change was logged.</summary>
+</entry>
+<entry>
+ <id>tag:openpromise.org,2026-11-28:updates/update-4-method-1-0</id>
+ <title>Method 1.0 and protocol registered</title>
+ <updated>2026-11-28T00:00:00Z</updated>
+ <link rel="alternate" type="text/html" href="https://openpromise.org/updates.html"/>
+ <link rel="enclosure" type="application/pdf" href="https://openpromise.org/downloads/updates/2026-11-28-update-4-method-1-0.pdf"/>
+ <summary>Method 1.0 and the protocol were registered on Zenodo (10.5281/zenodo.24626289) before the main sample. The pilot records were confirmed and frozen, proposal P-001 was posted for comment and the list of contributors was updated.</summary>
+</entry>
+<entry>
+ <id>tag:openpromise.org,2026-11-28:updates/repository-published</id>
+ <title>Repository and website published</title>
+ <updated>2026-11-28T00:00:00Z</updated>
+ <link rel="alternate" type="text/html" href="https://openpromise.org/updates.html"/>
+ <link rel="enclosure" type="application/pdf" href="https://openpromise.org/downloads/updates/2026-11-28-repository-published.pdf"/>
+ <summary>The repository and the website at openpromise.org were published, with the Method, the data dictionary, the frame documents, the scripts, the tests and the logs. Instructions for the auditor and the script that drafts issuer notices were adjusted after the pilot.</summary>
+</entry>
+<entry>
+ <id>tag:openpromise.org,2026-11-27:updates/reference-cases-and-checks</id>
+ <title>Reference cases, terms checks and check panel</title>
+ <updated>2026-11-27T00:00:00Z</updated>
+ <link rel="alternate" type="text/html" href="https://openpromise.org/updates.html"/>
+ <link rel="enclosure" type="application/pdf" href="https://openpromise.org/downloads/updates/2026-11-27-reference-cases-and-checks.pdf"/>
+ <summary>Before the protocol was registered, the reference cases were settled and rules were added for checking issuers&#x27; website terms. A panel of further checks after the editor&#x27;s check was added to the Method, and the roles of the blind coder and the auditor for the first release were decided.</summary>
+</entry>
+<entry>
+ <id>tag:openpromise.org,2026-11-26:updates/method-draft-and-frame</id>
+ <title>Method draft and frame</title>
+ <updated>2026-11-26T00:00:00Z</updated>
+ <link rel="alternate" type="text/html" href="https://openpromise.org/updates.html"/>
+ <link rel="enclosure" type="application/pdf" href="https://openpromise.org/downloads/updates/2026-11-26-method-draft-and-frame.pdf"/>
+ <summary>The Method draft was revised and the frame of sustainability-linked bonds on the Euronext list was set up and registered. Rules on how documents are read and on what is published from the Euronext list were settled.</summary>
+</entry>
+</feed>

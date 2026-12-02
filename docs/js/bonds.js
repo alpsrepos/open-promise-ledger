@@ -1,4 +1,4 @@
-/* Open Promise Ledger: search, filter and sort for the bonds index.
+/* Open Promise Ledger: search, facets and sort for the bonds index.
    Works on the table rows already in the page (they are written into the HTML), so the
    page reads in full without JavaScript. No framework, no network requests. */
 (function (root) {
@@ -68,7 +68,51 @@
     return "Showing " + shown + " of " + total + " bonds";
   }
 
-  var api = { norm: norm, matches: matches, sortItems: sortItems, options: options, countText: countText };
+  /* A permalink to one bond is bonds.html#<ISIN>; any other hash holds the filters. */
+  var ISIN_RE = /^[A-Z]{2}[A-Z0-9]{9}[0-9]$/;
+  function isinFromHash(h) {
+    h = String(h == null ? "" : h).replace(/^#/, "");
+    try { h = decodeURIComponent(h); } catch (e) { return ""; }
+    h = h.trim().toUpperCase();
+    return ISIN_RE.test(h) ? h : "";
+  }
+
+  /* Grouped view: consecutive runs of the same issuer, in the order given. */
+  function groupItems(items) {
+    var out = [], cur = null;
+    items.forEach(function (x) {
+      if (!cur || cur.issuer !== x.issuer) { cur = { issuer: x.issuer, items: [] }; out.push(cur); }
+      cur.items.push(x);
+    });
+    return out;
+  }
+
+  /* Sort for the grouped view: issuer first, then the chosen column within each issuer. */
+  function sortGrouped(items, key, dir) {
+    var inner = sortItems(items, key, dir), pos = {};
+    inner.forEach(function (x, i) { pos[x.isin] = i; });
+    return inner.slice().sort(function (a, b) {
+      return cmp(norm(a.issuer), norm(b.issuer)) || pos[a.isin] - pos[b.isin];
+    });
+  }
+
+  /* Number of bonds each choice of one facet would show, with the other filters kept.
+     field: "country", "year" or "stage". Returns {value: count, "": count for no choice}. */
+  function facetCounts(items, state, field) {
+    var out = { "": 0 }, rest = {};
+    for (var k in state) rest[k] = state[k];
+    rest[field] = "";
+    items.forEach(function (x) {
+      if (!matches(x, rest)) return;
+      out[""]++;
+      var vals = field === "year" ? x.years : [x[field]];
+      vals.forEach(function (v) { if (v) out[v] = (out[v] || 0) + 1; });
+    });
+    return out;
+  }
+
+  var api = { norm: norm, matches: matches, sortItems: sortItems, options: options, countText: countText,
+              isinFromHash: isinFromHash, groupItems: groupItems, sortGrouped: sortGrouped, facetCounts: facetCounts };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   root.OPLBonds = api;
 
@@ -87,15 +131,28 @@
     });
 
     var form = document.getElementById("bond-controls");
-    var q = document.getElementById("f-q"), fc = document.getElementById("f-country"),
-        fy = document.getElementById("f-year"), fs = document.getElementById("f-stage");
+    var q = document.getElementById("f-q"), fg = document.getElementById("f-group");
     var count = document.getElementById("count"), empty = document.getElementById("empty");
+    var FACETS = ["country", "year", "stage"];
 
-    function fill(sel, vals) { vals.forEach(function (v) { var o = document.createElement("option"); o.value = v; o.textContent = v; sel.appendChild(o); }); }
-    fill(fc, options(items, "country"));
-    fill(fy, options(items, "years"));
-    fill(fs, options(items, "stage"));
+    /* The choices of each facet are written into the page with their counts; a choice is a radio button. */
+    function radios(name) { return Array.prototype.slice.call(form.querySelectorAll('input[type="radio"][name="' + name + '"]')); }
+    function getFacet(name) {
+      var r = radios(name).filter(function (el) { return el.checked; })[0];
+      return r ? r.value : "";
+    }
+    function setFacet(name, value) {
+      var found = false;
+      radios(name).forEach(function (el) { el.checked = el.value === value; if (el.checked) found = true; });
+      if (!found) radios(name).forEach(function (el) { el.checked = el.value === ""; });
+    }
     form.hidden = false;
+    /* The filters are folded on a narrow screen and always open on a wide one (the style sheet hides the fold line there). */
+    var fold = document.getElementById("facet-fold");
+    var wideScreen = window.matchMedia ? window.matchMedia("(min-width: 60.01rem)") : null;
+    function setFold() { if (fold && wideScreen && wideScreen.matches) fold.open = true; }
+    setFold();
+    if (wideScreen && wideScreen.addEventListener) wideScreen.addEventListener("change", setFold);
 
     var sortKey = "issuer", sortDir = "ascending";
     var headers = Array.prototype.slice.call(table.tHead.rows[0].cells);
@@ -110,12 +167,14 @@
       b.addEventListener("click", function () {
         if (sortKey === key) sortDir = sortDir === "ascending" ? "descending" : "ascending";
         else { sortKey = key; sortDir = "ascending"; }
-        render();
+        render(false);
       });
       th.appendChild(b);
     });
 
-    function readState() { return { q: q.value, country: fc.value, year: fy.value, stage: fs.value }; }
+    function readState() {
+      return { q: q.value, country: getFacet("country"), year: getFacet("year"), stage: getFacet("stage"), group: !!(fg && fg.checked) };
+    }
 
     function writeHash(s) {
       var p = [];
@@ -123,30 +182,59 @@
       if (s.country) p.push("country=" + encodeURIComponent(s.country));
       if (s.year) p.push("year=" + encodeURIComponent(s.year));
       if (s.stage) p.push("stage=" + encodeURIComponent(s.stage));
+      if (s.group) p.push("group=1");
       var h = p.length ? "#" + p.join("&") : " ";
       if (history.replaceState) history.replaceState(null, "", h === " " ? location.pathname + location.search : h);
     }
 
     function readHash() {
       var h = location.hash.replace(/^#/, "");
-      if (!h) return;
+      if (!h || isinFromHash(h)) return;
       h.split("&").forEach(function (kv) {
-        var i = kv.indexOf("="), k = kv.slice(0, i), v = decodeURIComponent(kv.slice(i + 1));
-        var el = { q: q, country: fc, year: fy, stage: fs }[k];
-        if (el) el.value = v;
+        var i = kv.indexOf("="), k = kv.slice(0, i), v;
+        try { v = decodeURIComponent(kv.slice(i + 1)); } catch (e) { return; }
+        if (k === "group" && fg) { fg.checked = v === "1"; return; }
+        if (k === "q") { q.value = v; return; }
+        if (FACETS.indexOf(k) !== -1) setFacet(k, v);
       });
     }
 
-    function render() {
-      var s = readState();
-      var sorted = sortItems(items, sortKey, sortDir);
-      var shown = 0;
-      sorted.forEach(function (x) {
-        var ok = matches(x, s);
-        x.tr.hidden = !ok;
-        if (ok) shown++;
-        tbody.appendChild(x.tr);
+    function showCounts(s) {
+      FACETS.forEach(function (name) {
+        var c = facetCounts(items, s, name);
+        radios(name).forEach(function (el) {
+          var li = el.closest ? el.closest("li") : null;
+          if (!li) return;
+          var n = c[el.value] || 0, out = li.querySelector(".n");
+          if (out) out.textContent = n;
+          li.classList.toggle("zero", n === 0);
+        });
       });
+    }
+
+    /* write: put the filters into the address. Not done on the first pass, so that a link to one
+       bond (bonds.html#<ISIN>) keeps its address and the browser marks that row. */
+    function render(write) {
+      var s = readState();
+      var sorted = s.group ? sortGrouped(items, sortKey, sortDir) : sortItems(items, sortKey, sortDir);
+      Array.prototype.slice.call(tbody.querySelectorAll("tr.group-row")).forEach(function (tr) { tbody.removeChild(tr); });
+      var visible = sorted.filter(function (x) { var ok = matches(x, s); x.tr.hidden = !ok; return ok; });
+      var shown = visible.length;
+      if (s.group) {
+        groupItems(visible).forEach(function (g) {
+          var tr = document.createElement("tr"), th = document.createElement("th");
+          tr.className = "group-row";
+          th.colSpan = headers.length; th.scope = "colgroup";
+          th.textContent = g.issuer;
+          var n = document.createElement("span");
+          n.className = "n"; n.textContent = g.items.length + (g.items.length === 1 ? " bond" : " bonds");
+          th.appendChild(n); tr.appendChild(th); tbody.appendChild(tr);
+          g.items.forEach(function (x) { tbody.appendChild(x.tr); });
+        });
+        sorted.forEach(function (x) { if (x.tr.hidden) tbody.appendChild(x.tr); });
+      } else {
+        sorted.forEach(function (x) { tbody.appendChild(x.tr); });
+      }
       headers.forEach(function (th) {
         if (!th.getAttribute("data-key")) return;
         if (th.getAttribute("data-key") === sortKey) th.setAttribute("aria-sort", sortDir);
@@ -154,14 +242,33 @@
       });
       count.textContent = countText(shown, items.length);
       empty.hidden = shown !== 0;
-      writeHash(s);
+      showCounts(s);
+      if (write) writeHash(s);
     }
 
-    [q, fc, fy, fs].forEach(function (el) { el.addEventListener("input", render); el.addEventListener("change", render); });
+    function clearAll() {
+      q.value = "";
+      FACETS.forEach(function (name) { setFacet(name, ""); });
+      if (fg) fg.checked = false;
+    }
+
+    window.addEventListener("hashchange", function () {
+      if (isinFromHash(location.hash)) return;   /* a link to one bond: the browser goes to its row */
+      /* a filter address typed or followed within the page */
+      clearAll();
+      readHash();
+      render(false);
+    });
+
+    form.addEventListener("input", function () { render(true); });
+    form.addEventListener("change", function () { render(true); });
     form.addEventListener("submit", function (e) { e.preventDefault(); });
-    form.addEventListener("reset", function () { setTimeout(render, 0); });
+    form.addEventListener("reset", function () { setTimeout(function () { render(true); }, 0); });
     readHash();
-    render();
+    if (fold && (getFacet("country") || getFacet("year") || getFacet("stage") || (fg && fg.checked))) fold.open = true;
+    render(false);
+    var startIsin = isinFromHash(location.hash), tr = startIsin ? document.getElementById(startIsin) : null;
+    if (tr) tr.scrollIntoView();
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
