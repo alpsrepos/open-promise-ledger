@@ -1,6 +1,8 @@
-# Frame, draft (not yet registered)
+# Frame, registered 26 November 2026
 
-The frame tables are not published: Euronext's terms of use do not allow its list to be republished or compiled into a database without written permission, which has been requested. This file, the hashes and the code are public; the tables go to Zenodo with restricted access. Anyone who downloads the same list can rebuild the frame with `scripts/build_frame.py` and compare the hashes.
+The registration, with file hashes, seed and random order, is in [REGISTRATION.md](REGISTRATION.md) and on Zenodo: [10.5281/zenodo.24572399](https://doi.org/10.5281/zenodo.24572399).
+
+The frame tables are not published: Euronext's terms of use do not allow its list to be republished or compiled into a database without written permission, which has been requested. This file, the hashes and the code are public; the tables are in the Zenodo deposit as restricted files. Anyone who downloads the same list can rebuild the frame with `scripts/build_frame.py` and compare the hashes.
 
 Built on 26 November 2026 from the Euronext ESG bonds list and GLEIF data, by `scripts/build_frame.py`.
 
@@ -18,6 +20,8 @@ Built on 26 November 2026 from the Euronext ESG bonds list and GLEIF data, by `s
 - LEI source per bond: 74 from the GLEIF ISIN-LEI map, 11 from another ISIN of the same issuer label, 124 by name match (checked against GLEIF on 26 Nov 2026), 2 corrected ISIN by ISIN, 2 with no LEI found (Seaspan).
 
 ## Before registration
+
+This is the list as written before the registration of 26 November 2026. The seed was fixed and the order drawn on 27 November 2026.
 
 1. The editor checks each name match in `lei-name-matches-to-check.csv` (62 issuer labels) against the GLEIF record and corrects any wrong LEI in `name-match-picks.json`; then the frame is rebuilt.
 2. The editor records the Euronext reuse terms.

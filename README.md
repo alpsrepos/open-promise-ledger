@@ -4,27 +4,34 @@ An open record of the measurable targets that issuers set in sustainability-link
 
 The Ledger does not rate, score or rank issuers or instruments, and does not propose or suggest any investment decision. It records what issuers stated, with the page and the quote.
 
-**Status: draft, phase 1 set-up.** One student editor, not yet independent. Nothing in this repository is a release yet.
+**Status: draft, before the first release.** One student editor, not yet independent. The Method and the frame are registered and the pilot of three issuer groups is done. Release 2027.1 is planned for 18 January 2027. No records are published before then.
 
-Editor: Ismet Alp Ceylan (ORCID [0000-0001-7478-6227](https://orcid.org/0000-0001-7478-6227)), a student at Bocconi University. This is not a publication of the university.
+Editor: Ismet Alp Ceylan (ORCID [0000-0001-7478-6227](https://orcid.org/0000-0001-7478-6227)), a student at Bocconi University. This is not a publication of the university. Contributors are listed in [CONTRIBUTORS.md](CONTRIBUTORS.md).
 
 ## What is here
 
-| Folder | Contents |
+| Folder or file | Contents |
 |---|---|
-| `METHOD.md` | The Method, version 0.1, draft for comment |
+| `METHOD.md` | The Method, version 1.0, registered 28 November 2026 ([DOI 10.5281/zenodo.24626289](https://doi.org/10.5281/zenodo.24626289)) |
+| `proposals/` | Proposed changes to the Method and the data dictionary, with their comment periods |
 | `dictionary/` | The data dictionary (`data-dictionary.md`) and the schema the checks use (`schema.json`) |
-| `frame/` | The sampling frame built from the Euronext ESG bonds list, grouped by GLEIF ultimate parent; see `frame/README.md` |
-| `data/` | The five record tables (empty until the pilot) |
+| `frame/` | How the sampling frame was built from the Euronext ESG bonds list, with counts and file hashes. The frame tables are not published, because Euronext's terms of use do not allow it without written permission |
+| `data/` | The five record tables (headers only until Release 2027.1) |
+| `coder/` | Instructions and empty entry sheets for the AI blind coder |
+| `auditor/` | Instructions and the sheet for the AI auditor |
 | `scripts/` | Record checks, random order, quote check, comparison |
 | `tests/` | Tests run on every change |
 | `protocol/` | Logs: deviations, AI runs, searches, corrections |
-| `docs/` | The website at openpromise.org |
+| `docs/` | The website at [openpromise.org](https://openpromise.org) |
+
+## Comment on a proposal
+
+Write to editor@openpromise.org or open an issue. Each file in `proposals/` gives its closing date.
 
 ## Run the checks
 
 ```
-pip install pytest pypdf
+pip install pytest pypdf scipy
 python -m pytest -q tests
 python scripts/checks.py --words
 ```
@@ -35,4 +42,4 @@ Data and text by the project: [CC BY 4.0](LICENSE-DATA.md). Code: [MIT](LICENSE)
 
 ## Corrections
 
-Open an issue, or write to the address on openpromise.org. Corrections are accepted with a public source.
+Open an issue, or write to editor@openpromise.org. Corrections are accepted with a public source.
