@@ -2,6 +2,8 @@
 
 Status: public proposal, posted 12 December 2026. Comment period: 14 days, comments until 26 December 2026. Comments: editor@openpromise.org or an issue on the GitHub repository.
 
+Changed 13 December 2026: Hasan Kadri Ozalp has no share and no role in the startup that Ismet Alp Ceylan is founding. The text posted on 12 December said that he was a shareholder. Point 7 of the proposed change and point 5 of "What does not change" are rewritten. The comment period still ends on 26 December 2026.
+
 ## Why
 
 1. The Method names one editor, Ismet Alp Ceylan, who wrote the rules, checks every value, decides every status and approves each release. Limitation 7 in Appendix E.9 names this as a limit: one person wrote the rules and applies them.
@@ -35,7 +37,7 @@ Each change is made in METHOD.md 1.0 and becomes part of Method 1.1. The status 
 
 **6. Limitations.** In section 9, "one editor wrote and applies the rules, and checks values the AI found first, so his check may lean toward the AI's reading" becomes "two editors who work together apply the rules, one of whom wrote them, and check values the AI found first, so their checks may lean toward the AI's reading and toward each other". In E.9, limitation 7, "One editor, who wrote the rules and applies them, and who checks values the AI found first, so his check may lean toward the AI's reading" becomes "Two editors who work together, one of whom wrote the rules, and who check values the AI found first, so their checks may lean toward the AI's reading and toward each other; in Release 2027.1 every status was first decided by one editor and then checked by the second as in E.11".
 
-**7. Interests.** In the Declarations and in the last paragraph of "Reporting" in E.9, the sentence on the startup names its subject: "the editor is a founder of" ("The editor" at the start of the sentence in E.9) becomes "Ismet Alp Ceylan is a founder of". After it is added: "Hasan Kadri Ozalp is a shareholder in the same company." The rule on securities becomes "neither editor holds or trades securities of issuers in the frame" for the same period as now. If P-011 is adopted first, the same change is made to its wording.
+**7. Interests.** In the Declarations and in the last paragraph of "Reporting" in E.9, the sentence on the startup names its subject: "the editor is a founder of" ("The editor" at the start of the sentence in E.9) becomes "Ismet Alp Ceylan is a founder of". After it is added: "Hasan Kadri Ozalp has no share and no role in that company." The rule on securities becomes "neither editor holds or trades securities of issuers in the frame" for the same period as now. If P-011 is adopted first, the same change is made to its wording.
 
 **8. Evidence copies.** In E.2, "Evidence copies are not shared, except with the auditor where the original link no longer works." becomes "Evidence copies are shared only between the editors, and with the auditor where the original link no longer works."
 
@@ -55,7 +57,7 @@ E.7 asks for the development set to be run again before further use after any ch
 2. The log keeps showing that Ismet Alp Ceylan first decided the records made before Method 1.1. The second check is added to the log and replaces nothing.
 3. The 20 issuer notices of 2 December 2026 say that one editor checked the lines and decided every status. That was correct when they were sent. The release states the change, as in E.11 point 10.
 4. Ismet Alp Ceylan's signed declarations of 27 November 2026 are not part of the Method text and are not edited by this proposal. They say that he holds the Ledger's names, domain, Method, data and code personally, and that he alone is responsible until a host exists. Shared holding and shared responsibility therefore need a new declaration signed by him, with its own date, before this proposal takes effect.
-5. Both editors have a share in the same startup. Nobody outside it oversees the separation between the startup and the Ledger. The separation rests on the two signed declarations, and readers should know that.
+5. Ismet Alp Ceylan is founding a startup. Hasan Kadri Ozalp has no share and no role in it. He is the other editor, not an outside overseer of the startup. No outside person checks the separation between the startup and the Ledger. The separation rests on the two signed declarations, and readers should know that.
 6. Two editors who know each other are less of a check than an outside reader. "AI reading not validated" stays on every release until an outside person codes or audits.
 
 ## Alternatives considered
