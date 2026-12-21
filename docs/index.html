@@ -7,9 +7,10 @@
 <meta name="description" content="An open record of the targets in sustainability-linked bonds, and of what issuers later reported.">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://openpromise.org/">
-<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/site.css?v=20261221b">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <script src="js/site.js" defer></script>
+<script src="js/home.js?v=20261221b" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -17,21 +18,59 @@
  <div class="mast-top"><div class="wrap">
   <p class="draft-note"><strong>Draft.</strong> One student editor, not yet independent. No records published yet.</p>
  </div></div>
- <div class="wrap mast-name">
-  <a class="brand" href="index.html"><svg class="brand-mark" aria-hidden="true" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="3"><circle cx="100" cy="100" r="92" stroke-width="5.5"/><ellipse cx="100" cy="100" rx="31" ry="92"/><ellipse cx="100" cy="100" rx="64" ry="92"/><path d="M100 8v184M8 100h184M20.5 54Q100 40 179.5 54M20.5 146Q100 160 179.5 146"/></svg><span class="brand-text"><span class="brand-name">Open Promise</span> <span class="brand-sub">Ledger</span></span></a>
+ <div class="wrap mast-row">
+  <a class="brand" href="index.html"><svg class="brand-mark" aria-hidden="true" width="56" height="56" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="3"><circle cx="100" cy="100" r="92" stroke-width="5.5"/><ellipse cx="100" cy="100" rx="31" ry="92"/><ellipse cx="100" cy="100" rx="64" ry="92"/><path d="M100 8v184M8 100h184M20.5 54Q100 40 179.5 54M20.5 146Q100 160 179.5 146"/></svg><span class="brand-text"><span class="brand-name">Open Promise</span> <span class="brand-sub">Ledger</span></span></a>
+  <nav class="site-nav" aria-label="Main"><ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="bonds.html">Bonds</a></li><li><a href="method.html">Method</a></li><li><a href="faq.html">Questions</a></li><li><a href="updates.html">Updates</a></li><li><a href="about.html">Who makes this</a></li><li><a href="contact.html">Corrections and contact</a></li></ul></nav>
  </div>
- <nav class="site-nav" aria-label="Main"><div class="wrap"><ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="bonds.html">Bonds</a></li><li><a href="method.html">Method</a></li><li><a href="faq.html">Questions</a></li><li><a href="updates.html">Updates</a></li><li><a href="about.html">Who makes this</a></li><li><a href="contact.html">Corrections and contact</a></li></ul></div></nav>
 </header>
 <main id="main" tabindex="-1">
-<div class="wrap">
-<div class="layout">
-<aside class="side">
-<nav class="toc" aria-label="Contents"><p class="side-title">Contents</p><ol><li><a href="#summary">Summary</a></li><li><a href="#pages">Pages</a></li><li><a href="#timeline">What happens next</a></li><li><a href="#done">Done so far</a></li><li><a href="#how">How a line is made</a></li></ol></nav>
-</aside>
-<div class="content">
+<div class="wrap home">
+<section class="hero">
+<p class="eyebrow">An open public record</p>
 <h1>A public record of the targets in sustainability-linked bonds, and of what issuers later reported.</h1>
-<p class="abstract">A sustainability-linked bond pays investors more, usually through a higher coupon, if the issuer does not reach a sustainability target written into the bond's terms. The Open Promise Ledger records each of these targets, called promises here, and what the issuer or its named external reviewer later published about them: the reported figure, any statement on whether the target was met, and any statement that the payment change took effect. Every line gives the document, the page and the exact quote, because the Ledger repeats what issuers stated and does not rate, score or rank issuers or instruments, assess their sustainability, or propose or suggest any investment decision.</p>
+<p class="lead">Every line gives the document, the page and the exact quote. The Ledger repeats what issuers stated and does not rate, score or rank issuers or instruments.</p>
+<p class="actions"><a class="btn btn-solid" href="bonds.html">Browse the bonds</a> <a class="btn" href="method.html">Read the Method</a></p>
+</section>
 
+<section class="tiles" aria-label="The record in numbers">
+<div class="tile"><p class="tile-n" id="n-bonds">31</p><p class="tile-l">bonds covered so far</p></div>
+<div class="tile"><p class="tile-n" id="n-issuers">20</p><p class="tile-l">issuer groups</p></div>
+<div class="tile"><p class="tile-n" id="n-promises">58</p><p class="tile-l">promises recorded in those bonds</p></div>
+<div class="tile"><p class="tile-n" id="n-countries">7</p><p class="tile-l">countries of the reporting entities</p></div>
+</section>
+<p class="tiles-src small muted">Counted from the public index of bonds: <a href="data/bonds.json">JSON</a>, <a href="data/bonds.csv">CSV</a> (CC BY 4.0).</p>
+
+<section class="home-bonds" id="bonds">
+<div class="sec-head"><h2>The bonds</h2><p class="sec-note">Statuses are published with Release 2027.1, planned for 18 January 2027. Nothing from the assessment of the records is shown here.</p></div>
+<div class="chips" id="chips" hidden></div>
+<div class="table-scroll">
+<table class="grid home-table">
+<caption class="visually-hidden">Bonds covered: issuer, ISIN, what each promise measures, observation date and country</caption>
+<thead><tr><th scope="col">Issuer</th><th scope="col">ISIN</th><th scope="col">What the promise measures</th><th scope="col">Observation date</th><th scope="col">Country</th></tr></thead>
+<tbody id="home-rows">
+<tr><th scope="row">A2A S.p.A.</th><td class="mono"><a href="bonds/XS2364001078.html">XS2364001078</a></td><td><ul class="cell-list"><li>Scope 1 CO2 emission intensity</li></ul></td><td><ul class="cell-list"><li><time datetime="2025-12-31">31 December 2025</time></li></ul></td><td>Italy</td></tr>
+<tr><th scope="row">A2A S.p.A.</th><td class="mono"><a href="bonds/XS2457496359.html">XS2457496359</a></td><td><ul class="cell-list"><li>Renewable energy capacity installed</li></ul></td><td><ul class="cell-list"><li><time datetime="2024-12-31">31 December 2024</time></li></ul></td><td>Italy</td></tr>
+<tr><th scope="row">Accor</th><td class="mono"><a href="bonds/FR0014006ND8.html">FR0014006ND8</a></td><td><ul class="cell-list"><li>Scope 1 and 2 emissions</li><li>Scope 3 emissions</li></ul></td><td><ul class="cell-list"><li><time datetime="2025-12-31">31 December 2025</time></li><li><time datetime="2025-12-31">31 December 2025</time></li></ul></td><td>France</td></tr>
+<tr><th scope="row">Air France-KLM</th><td class="mono"><a href="bonds/FR001400F2Q0.html">FR001400F2Q0</a></td><td><ul class="cell-list"><li>Greenhouse gas emissions intensity</li></ul></td><td><ul class="cell-list"><li><time datetime="2025-12-31">31 December 2025</time></li></ul></td><td>France</td></tr>
+<tr><th scope="row">Air France-KLM</th><td class="mono"><a href="bonds/FR001400F2R8.html">FR001400F2R8</a></td><td><ul class="cell-list"><li>Greenhouse gas emissions intensity</li></ul></td><td><ul class="cell-list"><li><time datetime="2025-12-31">31 December 2025</time></li></ul></td><td>France</td></tr>
+<tr><th scope="row">ASTM S.p.A.</th><td class="mono"><a href="bonds/XS2412267358.html">XS2412267358</a></td><td><ul class="cell-list"><li>Scope 1 and 2 emissions</li></ul></td><td><ul class="cell-list"><li><time datetime="2024-12-31">31 December 2024</time></li></ul></td><td>Italy</td></tr>
+<tr><th scope="row">ASTM S.p.A.</th><td class="mono"><a href="bonds/XS2412267515.html">XS2412267515</a></td><td><ul class="cell-list"><li>Scope 1 and 2 emissions</li><li>Scope 3 emissions</li></ul></td><td><ul class="cell-list"><li><time datetime="2027-12-31">31 December 2027</time></li><li><time datetime="2027-12-31">31 December 2027</time></li></ul></td><td>Italy</td></tr>
+<tr><th scope="row">ASTM S.p.A.</th><td class="mono"><a href="bonds/XS2412267788.html">XS2412267788</a></td><td><ul class="cell-list"><li>Scope 1 and 2 emissions</li><li>Scope 3 emissions</li></ul></td><td><ul class="cell-list"><li><time datetime="2030-12-31">31 December 2030</time></li><li><time datetime="2030-12-31">31 December 2030</time></li></ul></td><td>Italy</td></tr>
+</tbody>
+</table>
+</div>
+<p class="more"><span id="home-count">Showing 8 of 31 bonds.</span> <a class="more-link" href="bonds.html">See all bonds</a></p>
+</section>
+
+<section class="cards">
+<div class="card"><h2>The Method</h2><p>The rules, version 1.0: what counts as a promise, which documents are read and how each status is set.</p><p><a class="more-link" href="method.html">Read the Method</a></p></div>
+<div class="card"><h2>Open data</h2><p>The index of bonds is public and free to reuse under CC BY 4.0, as JSON and as CSV.</p><p><a class="more-link" href="data/bonds.json">Get the data</a></p></div>
+<div class="card"><h2>Corrections</h2><p>Found a wrong line? Report it with a public source.</p><p><a class="more-link" href="contact.html">Report a correction</a></p></div>
+</section>
+
+<section class="about-record">
+<h2 class="about-title" id="about-the-record">About the record</h2>
+<p class="abstract">A sustainability-linked bond pays investors more, usually through a higher coupon, if the issuer does not reach a sustainability target written into the bond's terms. The Open Promise Ledger records each of these targets, called promises here, and what the issuer or its named external reviewer later published about them: the reported figure, any statement on whether the target was met, and any statement that the payment change took effect. Every line gives the document, the page and the exact quote, because the Ledger repeats what issuers stated and does not rate, score or rank issuers or instruments, assess their sustainability, or propose or suggest any investment decision.</p>
 <h2 id="summary">Summary</h2>
 <table class="fields"><caption class="visually-hidden">Summary of the Ledger</caption><tbody><tr><th scope="row">Covers</th><td>Sustainability-linked bonds on the Euronext ESG bonds list with a target observed in 2024 or 2025.</td></tr><tr><th scope="row">Bonds covered</th><td><a href="bonds.html">31 bonds</a> of the 20 issuer groups coded so far.</td></tr><tr><th scope="row">First release</th><td>Release 2027.1, planned for 18 January 2027. Records are not published before then.</td></tr><tr><th scope="row">Method</th><td>Version 1.0, registered 28 November 2026. DOI <a class="mono" href="https://doi.org/10.5281/zenodo.24626289">10.5281/zenodo.24626289</a></td></tr><tr><th scope="row">Licence</th><td>Text and data: <a href="https://github.com/alpsrepos/open-promise-ledger/blob/main/LICENSE-DATA.md">CC BY 4.0</a>. Code: <a href="https://github.com/alpsrepos/open-promise-ledger/blob/main/LICENSE">MIT</a>.</td></tr><tr><th scope="row">Editor</th><td><a href="about.html">Ismet Alp Ceylan</a></td></tr><tr><th scope="row">Contact</th><td><a href="mailto:editor@openpromise.org">editor@openpromise.org</a></td></tr></tbody></table>
 
@@ -76,8 +115,7 @@
 <div class="prose">
 <p>An AI system reads the bond's terms and the issuer's reports twice and proposes each value with its page and quote; a script checks that every quote is on the cited page. The editor checks every value against the page (for documents in languages he does not read, through the AI's translation; those lines are marked) and decides each status. Before the first full release, a blind second coder (a different AI model that never sees the records) codes a sample of issuers, and an AI auditor checks every line against the pages; because no outside person takes part, the release is labelled "AI reading not validated". Any count published before the auditor's check is labelled provisional. The full rules are in the <a href="method.html">Method</a>.</p>
 </div>
-</div>
-</div>
+</section>
 </div>
 </main>
 <footer class="site-footer">
