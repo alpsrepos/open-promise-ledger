@@ -8,8 +8,10 @@
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://openpromise.org/contact.html">
 <link rel="stylesheet" href="css/site.css?v=20261221b">
+<link rel="stylesheet" href="css/contact.css?v=20261222a">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <script src="js/site.js" defer></script>
+<script src="js/contact.js?v=20261222a" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -27,17 +29,52 @@
 <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li aria-current="page">Corrections and contact</li></ol></nav>
 <div class="layout">
 <aside class="side">
-<nav class="toc" aria-label="Contents"><p class="side-title">Contents</p><ol><li><a href="#wrong-line">1 Reporting a wrong line</a></li><li><a href="#issuers">2 Issuers</a></li></ol></nav>
+<nav class="toc" aria-label="Contents"><p class="side-title">Contents</p><ol><li><a href="#form">1 Message form</a></li><li><a href="#wrong-line">2 Reporting a wrong line</a></li><li><a href="#issuers">3 Issuers</a></li></ol></nav>
 </aside>
 <div class="content">
 <h1>Corrections and contact</h1>
 <div class="prose">
 <p class="abstract">Write to <a href="mailto:editor@openpromise.org">editor@openpromise.org</a>.</p>
-<h2 id="wrong-line"><span class="secno">1</span> Reporting a wrong line</h2>
+<h2 id="form"><span class="secno">1</span> Message form</h2>
+<p class="form-nojs">The form needs JavaScript. Without it, please write to the address above.</p>
+<form class="contact-form" id="contact-form" method="post" action="#form" novalidate>
+ <fieldset>
+  <legend>What is this about?</legend>
+  <label class="choice"><input type="radio" name="topic" value="line"> A line that is wrong</label>
+  <label class="choice"><input type="radio" name="topic" value="question" checked> A question or comment</label>
+ </fieldset>
+ <div class="field" data-for="line" hidden>
+  <label for="cf-line">Which bond or line</label>
+  <input id="cf-line" name="line" type="text" maxlength="200" autocomplete="off" aria-required="true" aria-describedby="cf-line-hint">
+  <p class="hint" id="cf-line-hint">For example the ISIN and the promise.</p>
+ </div>
+ <div class="field" data-for="line" hidden>
+  <label for="cf-source">Web address of the public source that shows the correct value</label>
+  <input id="cf-source" name="source" type="url" maxlength="1000" placeholder="https://" autocomplete="off" aria-required="true">
+ </div>
+ <div class="field">
+  <label for="cf-message">Message</label>
+  <textarea id="cf-message" name="message" rows="8" maxlength="4000" required aria-describedby="cf-message-hint"></textarea>
+  <p class="hint" id="cf-message-hint">Up to 4,000 characters. Please do not send information that is not already public.</p>
+ </div>
+ <div class="field">
+  <label for="cf-email">Your e-mail address, if you would like a reply (optional)</label>
+  <input id="cf-email" name="email" type="email" maxlength="254" autocomplete="email">
+ </div>
+ <div class="field cf-web" aria-hidden="true">
+  <label for="cf-website">Leave this field empty</label>
+  <input id="cf-website" name="website" type="text" tabindex="-1" autocomplete="off">
+ </div>
+ <div id="cf-check" class="cf-check"></div>
+ <p class="form-actions"><button type="submit" id="cf-send">Send message</button></p>
+ <p id="cf-status" class="form-status" role="status" aria-live="polite"></p>
+ <p class="hint">The message goes to the editor by e-mail and is not stored on this site. Two services handle it on the way: Cloudflare runs the spam check (Turnstile), which loads when you first click into the form, and passes the message on; Brevo sends the e-mail and keeps a record of sent e-mails.</p>
+</form>
+<h2 id="wrong-line"><span class="secno">2</span> Reporting a wrong line</h2>
 <p>If a line is wrong, please say which line and give the public source that shows the correct value. A line under review is marked as such within one working day and left out of all counts until it is resolved; the correction or a reasoned reply follows within five working days.</p>
 <p>You can also open an issue on <a href="https://github.com/alpsrepos/open-promise-ledger/issues">GitHub</a>.</p>
 <p>Please do not send information that is not already public; it cannot be used.</p>
-<h2 id="issuers"><span class="secno">2</span> Issuers</h2>
+<h2 id="issuers"><span class="secno">3</span> Issuers</h2>
 <p>Issuers receive a notice before release and have 15 working days to reply; see <a href="faq.html#reply">How can an issuer reply?</a></p>
 </div>
 </div>

@@ -1,0 +1,25 @@
+/* Message form on the contact page of the Open Promise Ledger. The page also uses site.css. */
+.contact-form { display: none; max-width: 38rem; margin: 1rem 0 2rem; font-family: var(--sans); }
+.js .contact-form { display: block; }
+.js .form-nojs { display: none; }
+.contact-form fieldset { border: 0; margin: 0 0 1rem; padding: 0; }
+.contact-form legend, .contact-form .field > label { font: 700 .875rem/1.3 var(--sans); color: var(--ink); padding: 0; margin: 0 0 .35rem; display: block; }
+.contact-form .choice { display: flex; align-items: baseline; gap: .5rem; padding: .2rem 0; font-size: 1rem; cursor: pointer; }
+.contact-form .choice input { accent-color: var(--accent); margin: 0; }
+.contact-form .field { margin: 0 0 1.1rem; }
+.contact-form input[type="text"], .contact-form input[type="url"], .contact-form input[type="email"], .contact-form textarea {
+  width: 100%; box-sizing: border-box; font: 1rem/1.45 var(--serif); color: var(--ink); background: var(--paper);
+  border: 1px solid var(--muted); border-radius: 0; padding: .5rem .6rem; }
+.contact-form textarea { resize: vertical; min-height: 9rem; }
+.contact-form [aria-invalid="true"] { border-color: var(--accent); border-width: 2px; }
+.contact-form .hint { font-size: .8125rem; line-height: 1.45; color: var(--muted); margin: .3rem 0 0; }
+.contact-form .cf-web { position: absolute; left: -999rem; width: 1px; height: 1px; overflow: hidden; }
+.contact-form .cf-check { margin: 0 0 1rem; min-height: 0; }
+.contact-form button { font: 700 .8125rem/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--cream); background: var(--navy);
+  border: 1px solid var(--navy); border-radius: 0; padding: .85rem 1.4rem; cursor: pointer; }
+.contact-form button:hover { background: var(--accent); border-color: var(--accent); }
+.contact-form button[disabled] { opacity: .55; cursor: default; }
+.form-actions { margin: 0 0 .6rem; }
+.form-status { font-size: 1rem; margin: 0 0 .8rem; min-height: 1.4rem; }
+.form-status.is-error { font-weight: 700; }
+.form-status.is-done { border-left: 3px solid var(--rule-strong); padding-left: .7rem; }
