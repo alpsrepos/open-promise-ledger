@@ -1,8 +1,10 @@
 # Proposal P-012: two editors with equal authority (Method 1.1)
 
-Status: public proposal, posted 12 December 2026. Comment period: 14 days, comments until 26 December 2026. Comments: editor@openpromise.org or an issue on the GitHub repository.
+Status: adopted 22 December 2026. Posted as a public proposal on 12 December 2026 with a comment period of 14 days, until 26 December 2026.
 
-Changed 13 December 2026: Hasan Kadri Ozalp has no share and no role in the startup that Ismet Alp Ceylan is founding. The text posted on 12 December said that he was a shareholder. Point 7 of the proposed change and point 5 of "What does not change" are rewritten. The comment period still ends on 26 December 2026.
+Adopted on 22 December 2026 by decision of Ismet Alp Ceylan, the editor under Method 1.0. The adoption departs from Appendix C of the Method and from the section "When it takes effect" below in three ways: the comment period was closed on 22 December 2026, four days before its stated end of 26 December 2026; no written outside comment was on file; and the new declaration by Ismet Alp Ceylan named in point 4 of "What does not change" is not yet signed. Ismet Alp Ceylan states that Hasan Kadri Ozalp has agreed in writing; that text is still to be added to the log. Method 1.1 is treated as in force from 22 December 2026, and from that date the Ledger has two editors as set out in section E.11. The second check of E.11 point 10 is not yet done. No new AI reading is made under Method 1.1 until the development set has been run again (E.7). METHOD.md, the Method PDF and the registered protocol still show the text of Method 1.0; the consolidated text of Method 1.1 follows. See the row of 2026-12-22 in protocol/deviations.md.
+
+Changed 13 December 2026: Hasan Kadri Ozalp has no share and no role in the startup that Ismet Alp Ceylan is founding. The text posted on 12 December said that he was a shareholder. Point 7 of the proposed change and point 5 of "What does not change" are rewritten. The comment period was then still to end on 26 December 2026.
 
 ## Why
 

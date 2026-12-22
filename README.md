@@ -4,9 +4,9 @@ An open record of the measurable targets that issuers set in sustainability-link
 
 The Ledger does not rate, score or rank issuers or instruments, and does not propose or suggest any investment decision. It records what issuers stated, with the page and the quote.
 
-**Status: draft, before the first release.** One student editor, not yet independent. The Method and the frame are registered and the pilot of three issuer groups is done. Release 2027.1 is planned for 18 January 2027. No records are published before then.
+**Status: draft, before the first release.** Two student editors, not yet independent. The Method and the frame are registered and the pilot of three issuer groups is done. Release 2027.1 is planned for 18 January 2027. No records are published before then.
 
-Editor: Ismet Alp Ceylan (ORCID [0000-0001-7478-6227](https://orcid.org/0000-0001-7478-6227)), a student at Bocconi University. This is not a publication of the university. Contributors are listed in [CONTRIBUTORS.md](CONTRIBUTORS.md). Proposal [P-012](proposals/P-012-two-editors.md) would make Hasan Kadri Ozalp an editor with the same authority.
+Editors: Ismet Alp Ceylan (ORCID [0000-0001-7478-6227](https://orcid.org/0000-0001-7478-6227)), a student at Bocconi University, and Hasan Kadri Ozalp, a student at the University of Hamburg, an editor since 22 December 2026 (proposal [P-012](proposals/P-012-two-editors.md), adopted before the end of its comment period and without an outside comment; see protocol/deviations.md). This is not a publication of either university. Contributors are listed in [CONTRIBUTORS.md](CONTRIBUTORS.md).
 
 ## What is here
 
