@@ -10,7 +10,7 @@
 <link rel="stylesheet" href="css/site.css?v=20261221b">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <script src="js/site.js" defer></script>
-<script src="js/home.js?v=20261221b" defer></script>
+<script src="js/home.js?v=20261222" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -39,6 +39,7 @@
 <div class="tile"><p class="tile-n" id="n-countries">7</p><p class="tile-l">countries of the reporting entities</p></div>
 </section>
 <p class="tiles-src small muted">Counted from the public index of bonds: <a href="data/bonds.json">JSON</a>, <a href="data/bonds.csv">CSV</a> (CC BY 4.0).</p>
+<p class="tiles-src small muted">A further <span id="n-ai">113</span> bonds have been read by an AI system and are not yet checked by the editor: <a href="bonds.html#ai-read">see the list</a>. They are not counted above and are not records.</p>
 
 <section class="home-bonds" id="bonds">
 <div class="sec-head"><h2>The bonds</h2><p class="sec-note">Statuses are published with Release 2027.1, planned for 18 January 2027. Nothing from the assessment of the records is shown here.</p></div>
@@ -72,7 +73,7 @@
 <h2 class="about-title" id="about-the-record">About the record</h2>
 <p class="abstract">A sustainability-linked bond pays investors more, usually through a higher coupon, if the issuer does not reach a sustainability target written into the bond's terms. The Open Promise Ledger records each of these targets, called promises here, and what the issuer or its named external reviewer later published about them: the reported figure, any statement on whether the target was met, and any statement that the payment change took effect. Every line gives the document, the page and the exact quote, because the Ledger repeats what issuers stated and does not rate, score or rank issuers or instruments, assess their sustainability, or propose or suggest any investment decision.</p>
 <h2 id="summary">Summary</h2>
-<table class="fields"><caption class="visually-hidden">Summary of the Ledger</caption><tbody><tr><th scope="row">Covers</th><td>Sustainability-linked bonds on the Euronext ESG bonds list with a target observed in 2024 or 2025.</td></tr><tr><th scope="row">Bonds covered</th><td><a href="bonds.html">31 bonds</a> of the 20 issuer groups coded so far.</td></tr><tr><th scope="row">First release</th><td>Release 2027.1, planned for 18 January 2027. Records are not published before then.</td></tr><tr><th scope="row">Method</th><td>Version 1.0, registered 28 November 2026. DOI <a class="mono" href="https://doi.org/10.5281/zenodo.24626289">10.5281/zenodo.24626289</a></td></tr><tr><th scope="row">Licence</th><td>Text and data: <a href="https://github.com/alpsrepos/open-promise-ledger/blob/main/LICENSE-DATA.md">CC BY 4.0</a>. Code: <a href="https://github.com/alpsrepos/open-promise-ledger/blob/main/LICENSE">MIT</a>.</td></tr><tr><th scope="row">Editor</th><td><a href="about.html">Ismet Alp Ceylan</a></td></tr><tr><th scope="row">Contact</th><td><a href="mailto:editor@openpromise.org">editor@openpromise.org</a></td></tr></tbody></table>
+<table class="fields"><caption class="visually-hidden">Summary of the Ledger</caption><tbody><tr><th scope="row">Covers</th><td>Sustainability-linked bonds on the Euronext ESG bonds list with a target observed in 2024 or 2025.</td></tr><tr><th scope="row">Bonds covered</th><td><a href="bonds.html">31 bonds</a> of the 20 issuer groups coded so far.</td></tr><tr><th scope="row">First release</th><td>Release 2027.1, planned for 18 January 2027. Records are not published before then. Separately, entries marked "read by an AI system; not yet checked by the editor" are published now: they are not records, show quoted wording and dates with no status, and are <a href="bonds.html#ai-read">listed separately</a>.</td></tr><tr><th scope="row">Method</th><td>Version 1.0, registered 28 November 2026. DOI <a class="mono" href="https://doi.org/10.5281/zenodo.24626289">10.5281/zenodo.24626289</a></td></tr><tr><th scope="row">Licence</th><td>Text and data: <a href="https://github.com/alpsrepos/open-promise-ledger/blob/main/LICENSE-DATA.md">CC BY 4.0</a>. Code: <a href="https://github.com/alpsrepos/open-promise-ledger/blob/main/LICENSE">MIT</a>.</td></tr><tr><th scope="row">Editor</th><td><a href="about.html">Ismet Alp Ceylan</a></td></tr><tr><th scope="row">Contact</th><td><a href="mailto:editor@openpromise.org">editor@openpromise.org</a></td></tr></tbody></table>
 
 <h2 id="pages">Pages</h2>
 <table class="fields pages">
@@ -113,7 +114,7 @@
 
 <h2 id="how">How a line is made</h2>
 <div class="prose">
-<p>An AI system reads the bond's terms and the issuer's reports twice and proposes each value with its page and quote; a script checks that every quote is on the cited page. The editor checks every value against the page (for documents in languages he does not read, through the AI's translation; those lines are marked) and decides each status. Before the first full release, a blind second coder (a different AI model that never sees the records) codes a sample of issuers, and an AI auditor checks every line against the pages; because no outside person takes part, the release is labelled "AI reading not validated". Any count published before the auditor's check is labelled provisional. The full rules are in the <a href="method.html">Method</a>.</p>
+<p>An AI system reads the bond's terms and the issuer's reports twice and proposes each value with its page and quote; a script checks that every quote is on the cited page. The editor checks every value against the page (for documents in languages he does not read, through the AI's translation; those lines are marked) and decides each status; the entries marked "read by an AI system; not yet checked by the editor" have not had this check. Before the first full release, a blind second coder (a different AI model that never sees the records) codes a sample of issuers, and an AI auditor checks every line against the pages; because no outside person takes part, the release is labelled "AI reading not validated". Any count published before the auditor's check is labelled provisional. The full rules are in the <a href="method.html">Method</a>.</p>
 </div>
 </section>
 </div>

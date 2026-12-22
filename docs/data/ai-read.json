@@ -1,0 +1,2560 @@
+{
+ "title": "Open Promise Ledger: bonds read by an AI system, not yet checked by the editor",
+ "note": "Wording quoted from the documents of each bond, with document and page. Only documents in the ESMA prospectus register that name the ISIN, or the base prospectus its final terms refer to (field basis). Two AI readings agree on the substance of each line; the quote is from one of them and was found on the page by a script. The documents can say more than is quoted. Not checked by the editor. No statuses.",
+ "fields": [
+  "issuer (as on the Euronext ESG bonds list)",
+  "isin",
+  "type",
+  "issue_date",
+  "maturity_date",
+  "stage",
+  "lines (subject, basis, observation_date, quote, document, url, page)"
+ ],
+ "licence": "CC BY 4.0; quotes stay with their rights holders",
+ "generated": "2026-12-22",
+ "bonds": [
+  {
+   "issuer": "ABN AMRO BANK",
+   "isin": "XS3009603831",
+   "type": "Green bond",
+   "issue_date": "2025-02-25",
+   "maturity_date": "2031-02-25",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The proceeds of the Senior Preferred Notes will be fully allocated towards Eligible Assets at the time of issuance.",
+     "document": "Final terms, ESMA prospectus register, file 38912459",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=38912459&checksum=4521ce784734193ae7754080465b7dcc",
+     "page": "7"
+    }
+   ]
+  },
+  {
+   "issuer": "ABN AMRO BANK",
+   "isin": "XS3083189319",
+   "type": "Green bond",
+   "issue_date": "2025-06-04",
+   "maturity_date": "2029-06-04",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The proceeds of the Senior Preferred Notes will be fully allocated towards Eligible Assets at the time of issuance.",
+     "document": "Final terms, ESMA prospectus register, file 41181565",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=41181565&checksum=e1da5065580aedc52bd4446dfac106bd",
+     "page": "7"
+    }
+   ]
+  },
+  {
+   "issuer": "ABN AMRO BANK",
+   "isin": "XS3185662676",
+   "type": "Green bond",
+   "issue_date": "2025-09-22",
+   "maturity_date": "2032-09-22",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The proceeds of the Senior Preferred Notes will be fully allocated towards Eligible Assets at the time of issuance.",
+     "document": "Final terms, ESMA prospectus register, file 43490393",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=43490393&checksum=6dc191773199ed5a495833554bfe8497",
+     "page": "7"
+    }
+   ]
+  },
+  {
+   "issuer": "ABN AMRO BANK",
+   "isin": "XS3351011039",
+   "type": "Green bond",
+   "issue_date": "2026-04-21",
+   "maturity_date": "2032-12-21",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The proceeds of the Senior Non-Preferred Notes will be fully allocated towards Eligible Assets at the time of issuance.",
+     "document": "Final terms, ESMA prospectus register, file 48324606",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=48324606&checksum=cac7a900e73f66a637b109b94be4eb77",
+     "page": "8"
+    }
+   ]
+  },
+  {
+   "issuer": "ABN AMRO BANK",
+   "isin": "XS3388145263",
+   "type": "Green bond",
+   "issue_date": "2026-05-27",
+   "maturity_date": "",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The proceeds of the Senior Preferred Notes will be fully allocated towards Eligible Assets at the time of issuance.",
+     "document": "Final terms, ESMA prospectus register, file 49145843",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=49145843&checksum=3f8fceb863d160050285e2d9f2be2884",
+     "page": "9"
+    }
+   ]
+  },
+  {
+   "issuer": "ABN AMRO BANK",
+   "isin": "XS3479597745",
+   "type": "Green bond",
+   "issue_date": "2026-08-24",
+   "maturity_date": "2033-08-24",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The proceeds of the Senior Preferred MREL Notes will be fully allocated towards Eligible Assets at the time of issuance.",
+     "document": "Final terms, ESMA prospectus register, file 51598042",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=51598042&checksum=a09dc64ecbb980f1f9c0ebef114c93d6",
+     "page": "7"
+    }
+   ]
+  },
+  {
+   "issuer": "ABN AMRO BANK",
+   "isin": "XS3479599444",
+   "type": "Green bond",
+   "issue_date": "2026-08-24",
+   "maturity_date": "2029-08-24",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The proceeds of the Senior Preferred MREL Notes will be fully allocated towards Eligible Assets at the time of issuance.",
+     "document": "Final terms, ESMA prospectus register, file 51597976",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=51597976&checksum=36b66ec73ac39e95084fd7200eed222d",
+     "page": "7"
+    }
+   ]
+  },
+  {
+   "issuer": "ACCIONA",
+   "isin": "XS2610209129",
+   "type": "Green bond",
+   "issue_date": "2023-04-25",
+   "maturity_date": "2030-04-25",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "Use of Proceeds: To finance or refinance, in whole or in part, eligible green projects under the Green Financing Framework.",
+     "document": "Final terms, ESMA prospectus register, file 26485164",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=26485164&checksum=de01a7fd6cba02727890ed6b749820c4",
+     "page": "6"
+    }
+   ]
+  },
+  {
+   "issuer": "ACCIONA",
+   "isin": "XS2785673117",
+   "type": "Green bond",
+   "issue_date": "2024-03-13",
+   "maturity_date": "2026-03-13",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "Use of Proceeds: To finance or refinance green projects as per the Green Financing Framework of the Group.",
+     "document": "Final terms, ESMA prospectus register, file 32074616",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=32074616&checksum=72c83916c46e0715bb5ca4ccce7562c0",
+     "page": "6"
+    }
+   ]
+  },
+  {
+   "issuer": "AGENCE FRANCE LOCALE",
+   "isin": "FR0014007RX5",
+   "type": "Sustainability bond",
+   "issue_date": "",
+   "maturity_date": "",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "Un montant équivalent au produit net issu de l'émission d’Obligations Durables sera exclusivement utilisé pour financer ou refinancer, en tout en ou partie, les dépenses éligibles qui relèvent des Catégories Eligibles",
+     "document": "Final terms, ESMA prospectus register, file 17625673",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=17625673&checksum=47ac86b098d181b28e07382eab5bcb0e",
+     "page": "8"
+    }
+   ]
+  },
+  {
+   "issuer": "AGENCE FRANCE LOCALE",
+   "isin": "FR001401AN14",
+   "type": "Sustainability bond",
+   "issue_date": "",
+   "maturity_date": "",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "Un montant équivalent au produit net issu de l’émission des Titres sera exclusivement utilisé pour financer ou refinancer, en tout en ou partie, les dépenses éligibles qui relèvent des Catégories Eligibles",
+     "document": "Final terms, ESMA prospectus register, file 51894013",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=51894013&checksum=0ff74cfc4d2ecd0de632653d4831a447",
+     "page": "9"
+    },
+    {
+     "subject": "External review",
+     "basis": "base prospectus the final terms refer to, per the readings",
+     "observation_date": "",
+     "quote": "L'Emetteur rend public sur son site internet le rapport annuel exprimant une assurance modérée ou raisonnable, fourni par son commissaire aux comptes externe ou par tout autre organisme indépendant qu’il aura mandaté.",
+     "document": "Base prospectus, ESMA prospectus register, file 50841517",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=50841517&checksum=d32b71d22fed2cb6eba7a160c5e81e15",
+     "page": "135"
+    },
+    {
+     "subject": "Report on impact",
+     "basis": "base prospectus the final terms refer to, per the readings",
+     "observation_date": "",
+     "quote": "L'AFL produit un reporting d'affectation et d'impact au moins une fois par an, jusqu’à la maturité des Obligations Durables.",
+     "document": "Base prospectus, ESMA prospectus register, file 50841517",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=50841517&checksum=d32b71d22fed2cb6eba7a160c5e81e15",
+     "page": "135"
+    }
+   ]
+  },
+  {
+   "issuer": "AGENCE FSE DE DEVELOPPEMENT",
+   "isin": "FR001400C2D1",
+   "type": "Sustainability bond",
+   "issue_date": "2022-08-02",
+   "maturity_date": "2025-03-25",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The net proceeds of the Notes will be used by the Issuer to finance eligible climate, social and/or sustainable projects",
+     "document": "Final terms, ESMA prospectus register, file 23562669",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=23562669&checksum=28f53722ecf73e7cec252c17b4a89453",
+     "page": "7"
+    }
+   ]
+  },
+  {
+   "issuer": "AGENCE FSE DE DEVELOPPEMENT",
+   "isin": "FR001400SD82",
+   "type": "Sustainability bond",
+   "issue_date": "2024-09-04",
+   "maturity_date": "2027-06-15",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The net proceeds of the Notes will be allocated by the Issuer to a portfolio of eligible loans",
+     "document": "Final terms, ESMA prospectus register, file 35370954",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=35370954&checksum=943e3495a907f7f3ac093eb59c107bd6",
+     "page": "6"
+    }
+   ]
+  },
+  {
+   "issuer": "AGENCE FSE DE DEVELOPPEMENT",
+   "isin": "FR001400WMI1",
+   "type": "Sustainability bond",
+   "issue_date": "2025-04-10",
+   "maturity_date": "2030-01-16",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The net proceeds of the Notes will be allocated by the Issuer to a portfolio of eligible loans",
+     "document": "Final terms, ESMA prospectus register, file 39971356",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=39971356&checksum=8a3d9d6e4df429d218dd812cca1f0391",
+     "page": "6"
+    }
+   ]
+  },
+  {
+   "issuer": "AIB GROUP",
+   "isin": "XS2464405229",
+   "type": "Social bond",
+   "issue_date": "2022-04-04",
+   "maturity_date": "2028-04-04",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "An amount equal to the net proceeds from the issue of the Notes will (subject as set out below) be allocated to an Eligible Social Project Portfolio",
+     "document": "Final terms, ESMA prospectus register, file 19259843",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=19259843&checksum=f87c4fd447960d0c671c7ce15603e6bb",
+     "page": "6"
+    }
+   ]
+  },
+  {
+   "issuer": "AIB GROUP",
+   "isin": "XS3035911760",
+   "type": "Green bond",
+   "issue_date": "2025-03-26",
+   "maturity_date": "2036-03-26",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "An amount equal to the net proceeds from the issue of the Green Bonds will (subject as set out below) be allocated to an Eligible Green Loan Portfolio",
+     "document": "Final terms, ESMA prospectus register, file 39634896",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=39634896&checksum=0e6f0cf5f9b833c709b38112180e4c1e",
+     "page": "6"
+    }
+   ]
+  },
+  {
+   "issuer": "ALLIANDER N.V.",
+   "isin": "XS2829852842",
+   "type": "Green bond",
+   "issue_date": "2024-06-27",
+   "maturity_date": "",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "External review",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "In addition, the allocation of each Green Bond’s proceeds will be reviewed by the Auditors.",
+     "document": "Prospectus, ESMA prospectus register, file 33929139",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=33929139&checksum=e207824a2111c4f868f346c9192eb07a",
+     "page": "71"
+    }
+   ]
+  },
+  {
+   "issuer": "Aker",
+   "isin": "NO0010923220",
+   "type": "Green bond",
+   "issue_date": "2021-02-15",
+   "maturity_date": "2025-08-15",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The Issuer will use the net proceeds (net of legal costs, fees to the Managers and the Bond Trustee and any other agreed costs and expenses) from the issuance of the Bonds towards eligible green projects, including acquisitions",
+     "document": "Final terms, ESMA prospectus register, file 16472589",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=16472589&checksum=d85e33f019e9a274417317a95b2812bb",
+     "page": "25"
+    }
+   ]
+  },
+  {
+   "issuer": "Alerion Clean Power S.p.A.",
+   "isin": "XS2455938212",
+   "type": "Green bond",
+   "issue_date": "2022-05-17",
+   "maturity_date": "",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Report on impact",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "An annual report will be prepared and made available on the Issuer’s website https://www.alerion.it/en/home/ with the status of the Notes’ proceeds allocation, overview of the projects financed and/or refinanced, and the environmental impact, until full allocation of the proceeds.",
+     "document": "Prospectus, ESMA prospectus register, file 19523354",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=19523354&checksum=8e833d192aae903db32564b673ea8567",
+     "page": "58"
+    }
+   ]
+  },
+  {
+   "issuer": "Alerion Clean Power S.p.A.",
+   "isin": "XS3213330791",
+   "type": "Green bond",
+   "issue_date": "2026-02-06",
+   "maturity_date": "2032-02-06",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Report on impact",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "An annual report will be prepared and made available on the Issuer’s website https://www.alerion.it/en/ with the status of the Notes’ proceeds allocation, overview of the projects financed and/or refinanced, and the environmental impact, until full allocation of the proceeds.",
+     "document": "Prospectus, ESMA prospectus register, file 45958523",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=45958523&checksum=389ba046aabf29a3889ae03202a46253",
+     "page": "64"
+    }
+   ]
+  },
+  {
+   "issuer": "Alperia S.p.A",
+   "isin": "IT0005595373",
+   "type": "Green bond",
+   "issue_date": "",
+   "maturity_date": "2029-06-05",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "An amount equivalent to the net proceeds of the Offering will be used by the Issuer to finance or refinance, in whole or in part, Eligible Green Projects.",
+     "document": "Prospectus, ESMA prospectus register, file 33131579",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=33131579&checksum=220f3994e109bba1b2f7ff4a0a1d34ab",
+     "page": "50"
+    }
+   ]
+  },
+  {
+   "issuer": "BANQUE POSTALE (LA)",
+   "isin": "FR00140044X1",
+   "type": "Green bond",
+   "issue_date": "2021-06-23",
+   "maturity_date": "2031-06-23",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "the net proceeds will be used to finance and/or refinance, in whole or in part, one or more of the projects included in the Eligible Loan Portfolio",
+     "document": "Final terms, ESMA prospectus register, file 14515052",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=14515052&checksum=9dc4411985b1ce5566ca12f97cbe2a9d",
+     "page": "6"
+    }
+   ]
+  },
+  {
+   "issuer": "BANQUE POSTALE (LA)",
+   "isin": "FR001400NGT9",
+   "type": "Green bond",
+   "issue_date": "2024-01-29",
+   "maturity_date": "2034-01-29",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "External review",
+     "basis": "base prospectus the final terms refer to, per the readings",
+     "observation_date": "",
+     "quote": "La Banque Postale will request, on an annual basis, a limited assurance report of the Eligible Loan Portfolio’s outstanding amount and of the impact reporting.",
+     "document": "Base prospectus, ESMA prospectus register, file 29436820",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=29436820&checksum=8240c3952418d3291c43c81dde315fd1",
+     "page": "49"
+    }
+   ]
+  },
+  {
+   "issuer": "BANQUE POSTALE (LA)",
+   "isin": "FR001400QXZ4",
+   "type": "Green bond",
+   "issue_date": "",
+   "maturity_date": "",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "Les Titres Financiers constituent des Titres Financiers Verts et le produit net de l’émission sera utilisé afin de financer et/ou refinancer en tout ou partie un ou plusieurs Prêts Verts Eligibles",
+     "document": "Final terms, ESMA prospectus register, file 33881501",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=33881501&checksum=e1f7e6aba2c8a0a91dbef7e1943a7503",
+     "page": "8"
+    }
+   ]
+  },
+  {
+   "issuer": "BNP entities",
+   "isin": "FR0014012PH2",
+   "type": "Green bond",
+   "issue_date": "2025-09-17",
+   "maturity_date": "2033-09-17",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The Notes constitute Green Bonds and the net proceeds will be applied to Eligible Green Assets as defined in the Green Bond Framework",
+     "document": "Final terms, ESMA prospectus register, file 43242846",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=43242846&checksum=d7d65b2ff8ea98c9ba22b96442e2a257",
+     "page": "11"
+    }
+   ]
+  },
+  {
+   "issuer": "Bonheur ASA",
+   "isin": "NO0011044067",
+   "type": "Green bond",
+   "issue_date": "2021-07-13",
+   "maturity_date": "2026-07-13",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The Issuer will use an amount equal to the net proceeds of the Bonds and any Additional Bonds for green projects as further defined by the Green Finance Framework",
+     "document": "Final terms, ESMA prospectus register, file 17325697",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=17325697&checksum=149156555a642ca1498702c07baeff8f",
+     "page": "10"
+    }
+   ]
+  },
+  {
+   "issuer": "CAISSE FSE FINANCEMENT LOCAL",
+   "isin": "FR001400M1S9",
+   "type": "Social bond",
+   "issue_date": "2023-11-20",
+   "maturity_date": "2029-03-20",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "net proceeds will be used to finance and/or refinance, in whole or in part, Eligible Health Loan Portfolio",
+     "document": "Final terms, ESMA prospectus register, file 29884692",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=29884692&checksum=b5de817442330dbba8cf4cf52d24c2f9",
+     "page": "9"
+    }
+   ]
+  },
+  {
+   "issuer": "CAISSE FSE FINANCEMENT LOCAL",
+   "isin": "FR001400ZR04",
+   "type": "Social bond",
+   "issue_date": "2025-05-22",
+   "maturity_date": "2037-05-22",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "net proceeds will be used to finance and/or refinance, in whole or in part, Eligible Social Loans as defined in the Sfil Group Green, Social and Sustainability Bond Framework",
+     "document": "Final terms, ESMA prospectus register, file 40828423",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=40828423&checksum=5ae22da6182021dbc36b0d418d40a464",
+     "page": "8"
+    }
+   ]
+  },
+  {
+   "issuer": "CAISSE FSE FINANCEMENT LOCAL",
+   "isin": "FR0014018ML8",
+   "type": "Green bond",
+   "issue_date": "2026-05-27",
+   "maturity_date": "2036-05-27",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "net proceeds will be used to finance and/or refinance, in whole or in part, Eligible Green Loans",
+     "document": "Final terms, ESMA prospectus register, file 48811977",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=48811977&checksum=6f181895f92d8eab70efa6252dbf813f",
+     "page": "8"
+    },
+    {
+     "subject": "External review",
+     "basis": "base prospectus the final terms refer to, per the readings",
+     "observation_date": "",
+     "quote": "An independent third party will verify the allocation of the net proceeds of the Green Obligations Foncières",
+     "document": "Base prospectus, ESMA prospectus register, file 41305952",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=41305952&checksum=2ff8139af5991f4d0b6c3170ecfed168",
+     "page": "101"
+    }
+   ]
+  },
+  {
+   "issuer": "CASSA DEPOSITI E PRESTITI",
+   "isin": "IT0005508954",
+   "type": "Sustainability bond",
+   "issue_date": "2022-09-19",
+   "maturity_date": "2027-09-19",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The proceeds received from the issuance of the Notes will be used by the Issuer to finance or refinance, in whole or in part, new and/or existing loans/projects in the Eligible Categories that meet the Eligibility Criteria",
+     "document": "Final terms, ESMA prospectus register, file 22458282",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=22458282&checksum=f18e007a45c86e93efa1955aeb5b1e63",
+     "page": "7"
+    }
+   ]
+  },
+  {
+   "issuer": "CITIGROUP",
+   "isin": "XS2110085805",
+   "type": "Green bond",
+   "issue_date": "2024-04-10",
+   "maturity_date": "2036-04-10",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "An amount equal to the net proceeds of the sale of the Notes will be allocated exclusively to finance or refinance, in whole or in part, \"Eligible Green Assets\"",
+     "document": "Final terms, ESMA prospectus register, file 32608661",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=32608661&checksum=fff7c1fa8158569725e234864426a75c",
+     "page": "11"
+    },
+    {
+     "subject": "External review",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The Issuer has engaged external independent accountants to review that the assets included in the Green Bond Asset Portfolio meet the Green Bond Eligibility Criteria and are not invested in assets as defined by the Exclusionary Criteria.",
+     "document": "Final terms, ESMA prospectus register, file 32608661",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=32608661&checksum=fff7c1fa8158569725e234864426a75c",
+     "page": "13"
+    }
+   ]
+  },
+  {
+   "issuer": "CITIGROUP",
+   "isin": "XS2110094542",
+   "type": "Green bond",
+   "issue_date": "2022-02-10",
+   "maturity_date": "2037-02-10",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "An amount equal to the net proceeds of the sale of the Notes will be allocated by the Issuer exclusively to fund the financing or refinancing of \"Eligible Green Assets\"",
+     "document": "Final terms, ESMA prospectus register, file 18014554",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=18014554&checksum=785b40edd6eb20b41b85add07f1b7de2",
+     "page": "11"
+    }
+   ]
+  },
+  {
+   "issuer": "CITIGROUP",
+   "isin": "XS2752768981",
+   "type": "Green bond",
+   "issue_date": "2024-03-01",
+   "maturity_date": "2039-03-01",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "An amount equal to the net proceeds of the sale of the Notes will be allocated exclusively to finance or refinance, in whole or in part, \"Eligible Green Assets\"",
+     "document": "Final terms, ESMA prospectus register, file 33363225",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=33363225&checksum=13dec4efb26aa93f214b622c60fa3006",
+     "page": "13"
+    },
+    {
+     "subject": "External review",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The Issuer has engaged external independent accountants to review that the assets included in the Green Bond Asset Portfolio meet the Green Bond Eligibility Criteria and are not invested in assets as defined by the Exclusionary Criteria.",
+     "document": "Final terms, ESMA prospectus register, file 33363225",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=33363225&checksum=13dec4efb26aa93f214b622c60fa3006",
+     "page": "16"
+    }
+   ]
+  },
+  {
+   "issuer": "CITIGROUP",
+   "isin": "XS2782927896",
+   "type": "Green bond",
+   "issue_date": "2024-03-28",
+   "maturity_date": "2039-03-28",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "External review",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The Issuer has engaged external independent accountants to review that the assets included in the Green Bond Asset Portfolio meet the Green Bond Eligibility Criteria and are not invested in assets as defined by the Exclusionary Criteria.",
+     "document": "Final terms, ESMA prospectus register, file 32420829",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=32420829&checksum=03e1e1e5e93083b0026d26995d0dc978",
+     "page": "16"
+    }
+   ]
+  },
+  {
+   "issuer": "COLRUYT",
+   "isin": "BE0002920016",
+   "type": "Green bond",
+   "issue_date": "2023-02-21",
+   "maturity_date": "2028-02-21",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "External review",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "an external party (which can be the auditor of the Issuer) will be appointed to verify the internal tracking method and allocation of the amounts, providing a limited assurance report",
+     "document": "Prospectus, ESMA prospectus register, file 25132555",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=25132555&checksum=3756dd0366412d1603134f3e0b1011df",
+     "page": "105"
+    }
+   ]
+  },
+  {
+   "issuer": "CPI PROPERTY GROUP",
+   "isin": "XS2815976126",
+   "type": "Green bond",
+   "issue_date": "2024-05-07",
+   "maturity_date": "2029-05-07",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "an amount equivalent to the net proceeds from the issuer of the Senior Notes will be allocated to finance or refinance, in whole or in part, projects or equity investments that meet the Eligible Criteria",
+     "document": "Final terms, ESMA prospectus register, file 33057760",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=33057760&checksum=2321ca402b4120b22f1918dadd206390",
+     "page": "8"
+    }
+   ]
+  },
+  {
+   "issuer": "CREDITO EMILIANO",
+   "isin": "XS3395932489",
+   "type": "Green bond",
+   "issue_date": "2026-06-03",
+   "maturity_date": "2032-06-03",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "An amount equivalent to the net proceeds of the issue of Notes will be allocated by the Issuer to finance or refinance, in whole or in part, Eligible Green Assets.",
+     "document": "Final terms, ESMA prospectus register, file 48903710",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=48903710&checksum=8a2f19069f270b50013ebab96653b300",
+     "page": "9"
+    }
+   ]
+  },
+  {
+   "issuer": "Credit Agricole Entities",
+   "isin": "FR001400XO25",
+   "type": "Green bond",
+   "issue_date": "2025-02-26",
+   "maturity_date": "2032-02-26",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The Notes constitute Green Notes and an amount equal or equivalent to the net proceeds will be used to finance and/or refinance one or more of the Eligible Green Assets described in the Green Bond Framework of the Issuer.",
+     "document": "Final terms, ESMA prospectus register, file 38977095",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=38977095&checksum=93eb44f90c21644a2ca8eb213e9b249c",
+     "page": "8"
+    }
+   ]
+  },
+  {
+   "issuer": "Credit Agricole Entities",
+   "isin": "FR0014012AJ0",
+   "type": "Green bond",
+   "issue_date": "2025-08-25",
+   "maturity_date": "2032-08-25",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "an amount equal or equivalent to the net proceeds will be used to finance and/or refinance one or more of the Eligible Green Assets",
+     "document": "Final terms, ESMA prospectus register, file 42873703",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=42873703&checksum=25d344370e0fc5eb927674c27e056b1b",
+     "page": "10"
+    }
+   ]
+  },
+  {
+   "issuer": "Credit Agricole Entities",
+   "isin": "FR0014014P49",
+   "type": "Social bond",
+   "issue_date": "2025-12-03",
+   "maturity_date": "2031-07-03",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "an amount equal or equivalent to the net proceeds will be used to finance and/or refinance one or more of the Eligible Social Assets described in the Social Financing Framework",
+     "document": "Final terms, ESMA prospectus register, file 44916278",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=44916278&checksum=5794e246e5d594a4562d66cbd2da2e25",
+     "page": "10"
+    }
+   ]
+  },
+  {
+   "issuer": "Credit Agricole Entities",
+   "isin": "FR0014015QG5",
+   "type": "Green bond",
+   "issue_date": "2026-02-16",
+   "maturity_date": "2038-02-16",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "an amount equal or equivalent to the net proceeds will be used to finance and/or refinance one or more of the Eligible Green Assets",
+     "document": "Final terms, ESMA prospectus register, file 46449435",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=46449435&checksum=6ff9cba77758b26ad6d00685813e9ce1",
+     "page": "8"
+    }
+   ]
+  },
+  {
+   "issuer": "Credit Agricole Entities",
+   "isin": "FR001401AM80",
+   "type": "Green bond",
+   "issue_date": "2026-08-28",
+   "maturity_date": "2036-08-28",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "an amount equal or equivalent to the proceeds will be used to finance and/or refinance, in whole or in part, new or existing Eligible Green Assets",
+     "document": "Final terms, ESMA prospectus register, file 51760944",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=51760944&checksum=71ad2f9e9f3631505fc77d5573bf22be",
+     "page": "9"
+    }
+   ]
+  },
+  {
+   "issuer": "Credit Agricole Entities",
+   "isin": "FR4CIBFS8129",
+   "type": "Green bond",
+   "issue_date": "",
+   "maturity_date": "",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "le produit net sera utilisé pour financer et/ou refinancer, en totalité ou en partie, des Actifs Verts Eligibles existants ou nouveaux tels que décrit dans le Cadre des Obligations Vertes du Groupe Crédit Agricole de novembre 2023",
+     "document": "Final terms, ESMA prospectus register, file 43807426",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=43807426&checksum=caa48f39a6faaf44722fb54702c0f846",
+     "page": "9"
+    },
+    {
+     "subject": "External review",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "L’Émetteur demandera également à un auditeur externe de fournir un rapport d’assurance limité portant sur les caractéristiques principales de ses Obligations Vertes dans le but de préparer le document d’enregistrement universel de Crédit Agricole S.A.",
+     "document": "Final terms, ESMA prospectus register, file 43807426",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=43807426&checksum=caa48f39a6faaf44722fb54702c0f846",
+     "page": "10"
+    }
+   ]
+  },
+  {
+   "issuer": "Credit Agricole Entities",
+   "isin": "FRCASA010571",
+   "type": "Green bond",
+   "issue_date": "",
+   "maturity_date": "",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "un montant égal ou équivalent au produit net sera utilisé pour financer et/ou refinancer un ou plusieurs des Actifs Verts Eligibles décrits dans le Green Bond Framework de l’Émetteur.",
+     "document": "Final terms, ESMA prospectus register, file 37809689",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=37809689&checksum=2644594938ebab69ba5a78139a6dc9a2",
+     "page": "10"
+    }
+   ]
+  },
+  {
+   "issuer": "Credit Agricole Entities",
+   "isin": "FRCASA010589",
+   "type": "Social bond",
+   "issue_date": "",
+   "maturity_date": "",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "un montant égal ou équivalent au produit net sera utilisé pour financer et/ou refinancer un ou plusieurs des Actifs Sociaux Eligibles",
+     "document": "Final terms, ESMA prospectus register, file 37809714",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=37809714&checksum=cf9686c257784dbb0a80d3c5a0e9f18b",
+     "page": "8"
+    },
+    {
+     "subject": "Report on the allocation",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "Crédit Agricole S.A. publiera un rapport annuel sur le site Internet du groupe Crédit Agricole S.A. détaillant l’allocation du revenu net des Titres Sociaux",
+     "document": "Final terms, ESMA prospectus register, file 37809714",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=37809714&checksum=cf9686c257784dbb0a80d3c5a0e9f18b",
+     "page": "8"
+    }
+   ]
+  },
+  {
+   "issuer": "Credit Agricole Entities",
+   "isin": "FRCASA010597",
+   "type": "Green bond",
+   "issue_date": "",
+   "maturity_date": "",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "un montant égal ou équivalent au produit net sera utilisé pour financer et/ou refinancer un ou plusieurs des Actifs Verts Eligibles décrits dans le Green Bond Framework de l’Émetteur.",
+     "document": "Final terms, ESMA prospectus register, file 37809709",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=37809709&checksum=a7bf495bfda19b71ea404c4aae4054f3",
+     "page": "10"
+    },
+    {
+     "subject": "Report on impact",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "Crédit Agricole S.A. publiera un rapport annuel sur le site Internet du groupe Crédit Agricole S.A. détaillant l’allocation du revenu net des Obligations Vertes et l’impact environnemental des Actifs Verts Eligibles compris dans son portefeuille vert.",
+     "document": "Final terms, ESMA prospectus register, file 37809709",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=37809709&checksum=a7bf495bfda19b71ea404c4aae4054f3",
+     "page": "10"
+    }
+   ]
+  },
+  {
+   "issuer": "Credit Agricole Entities",
+   "isin": "XS2707001017",
+   "type": "Green bond",
+   "issue_date": "2024-05-29",
+   "maturity_date": "2027-05-31",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "External review",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The Crédit Agricole Group will also have an external auditor provide a limited assurance report on the main features of its Green Bonds for the purposes of the preparation of its universal registration document.",
+     "document": "Final terms, ESMA prospectus register, file 33130839",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=33130839&checksum=b0e4ae1e803da53e4d78de12eccd3977",
+     "page": "11"
+    },
+    {
+     "subject": "Report on impact",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The Crédit Agricole Group will publish an annual report on the Credit Agricole Group’s website detailing the allocation of net Green Bond proceeds and the environmental impact of the Eligible Green Assets included in its green portfolio.",
+     "document": "Final terms, ESMA prospectus register, file 33130839",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=33130839&checksum=b0e4ae1e803da53e4d78de12eccd3977",
+     "page": "10"
+    }
+   ]
+  },
+  {
+   "issuer": "ELLEVIO AB",
+   "isin": "XS2748854242",
+   "type": "Green bond",
+   "issue_date": "2024-01-16",
+   "maturity_date": "2032-01-16",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "Net proceeds from the issue of the Green Bonds will be allocated to part of or the whole of the financing or refinancing of, and/or investment in, the Eligible Green Portfolio meeting the Eligibility Criteria (both as defined above).",
+     "document": "Final terms, ESMA prospectus register, file 30938613",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=30938613&checksum=2bdeb74c9e8c4845d3e5f18c65a3f74d",
+     "page": "8"
+    }
+   ]
+  },
+  {
+   "issuer": "ELLEVIO AB",
+   "isin": "XS2748854671",
+   "type": "Green bond",
+   "issue_date": "2024-01-16",
+   "maturity_date": "",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "Net proceeds from the issue of the Green Bonds will be allocated to part of or the whole of the financing or refinancing of, and/or investment in, the Eligible Green Portfolio meeting the Eligibility Criteria",
+     "document": "Final terms, ESMA prospectus register, file 30938614",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=30938614&checksum=efaf4171b96993d44d8bf9592d4decf3",
+     "page": "9"
+    }
+   ]
+  },
+  {
+   "issuer": "ELLEVIO AB",
+   "isin": "XS2777383840",
+   "type": "Green bond",
+   "issue_date": "2024-03-07",
+   "maturity_date": "2034-03-07",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "Net proceeds from the issue of the Green Bonds will be allocated to part of or the whole of the financing or refinancing of, and/or investment in, the Eligible Green Portfolio meeting the Eligibility Criteria",
+     "document": "Final terms, ESMA prospectus register, file 31933937",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=31933937&checksum=03d0aca4dffc9003c34a044d6b37084a",
+     "page": "10"
+    }
+   ]
+  },
+  {
+   "issuer": "ELLEVIO AB",
+   "isin": "XS3087209931",
+   "type": "Green bond",
+   "issue_date": "2025-07-10",
+   "maturity_date": "2037-06-10",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "Net proceeds from the issue of the Green Bonds will be allocated to part of or the whole of the financing or refinancing of, and/or investment in, the Eligible Green Portfolio meeting the Eligibility Criteria",
+     "document": "Final terms, ESMA prospectus register, file 41833289",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=41833289&checksum=a311facfd07e47713a7236f3caa5c2a8",
+     "page": "7"
+    }
+   ]
+  },
+  {
+   "issuer": "ENEL FINANCE INTERNATIONAL",
+   "isin": "XS3008888953",
+   "type": "Sustainability-linked bond",
+   "issue_date": "2025-02-24",
+   "maturity_date": "2028-02-24",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Target",
+     "basis": "document names the ISIN",
+     "observation_date": "2025-12-31",
+     "quote": "KPI#1 - Scope 1 GHG Emissions Intensity relating to Power Generation Step Up Target: 130 grams of CO2eq per kWh",
+     "document": "Final terms, ESMA prospectus register, file 38882313",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=38882313&checksum=9c96b88958534d1c6fbaf95d4b11f3d6",
+     "page": "5"
+    },
+    {
+     "subject": "Target",
+     "basis": "document names the ISIN",
+     "observation_date": "2025-12-31",
+     "quote": "KPI#5 - Proportion of CAPEX aligned to the EU Taxonomy Percentage Step Up Target: 80% (accounted over 2023-2025)",
+     "document": "Final terms, ESMA prospectus register, file 38882313",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=38882313&checksum=9c96b88958534d1c6fbaf95d4b11f3d6",
+     "page": "6"
+    }
+   ]
+  },
+  {
+   "issuer": "ENEL FINANCE INTERNATIONAL",
+   "isin": "XS3008889175",
+   "type": "Sustainability-linked bond",
+   "issue_date": "2025-02-24",
+   "maturity_date": "2036-02-24",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Target",
+     "basis": "document names the ISIN",
+     "observation_date": "2030-12-31",
+     "quote": "KPI#1 - Scope 1 GHG Emissions Intensity relating to Power Generation Step Up Target: 72 grams of CO2eq per kWh",
+     "document": "Final terms, ESMA prospectus register, file 38882562",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=38882562&checksum=3e64d5d98b497dfb5831f5836a69dda2",
+     "page": "5"
+    },
+    {
+     "subject": "Target",
+     "basis": "document names the ISIN",
+     "observation_date": "2030-12-31",
+     "quote": "KPI#4 - Renewable Installed Capacity Percentage Step Up Target: 80%",
+     "document": "Final terms, ESMA prospectus register, file 38882562",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=38882562&checksum=3e64d5d98b497dfb5831f5836a69dda2",
+     "page": "6"
+    }
+   ]
+  },
+  {
+   "issuer": "ENEXIS HOLDING NV",
+   "isin": "XS2831084657",
+   "type": "Green bond",
+   "issue_date": "2024-05-30",
+   "maturity_date": "2036-05-30",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Report on impact",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The Issuer will disclose the impact of its portfolio of Eligible Green Assets in accordance with its Green Finance Framework dated April 2023 and this impact analysis will be available within one year from the issuance of the Notes",
+     "document": "Final terms, ESMA prospectus register, file 33452974",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=33452974&checksum=f52a3a58ed45721697476ba8f615c0f5",
+     "page": "6"
+    }
+   ]
+  },
+  {
+   "issuer": "Eidsiva Energi AS",
+   "isin": "NO0013334219",
+   "type": "Green bond",
+   "issue_date": "",
+   "maturity_date": "",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The Issuer will use the net proceeds from the issuance of the Bonds for its financing and refinancing of eligible projects as defined in and otherwise in accordance with the Issuer's green finance framework",
+     "document": "Final terms, ESMA prospectus register, file 35724544",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=35724544&checksum=9c48d8b24bc70f4e867ac2a24badf925",
+     "page": "16"
+    }
+   ]
+  },
+  {
+   "issuer": "Elkem ASA",
+   "isin": "NO0013005306",
+   "type": "Green bond",
+   "issue_date": "2023-08-31",
+   "maturity_date": "2028-08-31",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The Issuer will use the proceeds from the Initial Bond Issue – NOK 650 000 000 - for green projects as further defined by the Green Bond Framework",
+     "document": "Final terms, ESMA prospectus register, file 31291559",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=31291559&checksum=6f3345f4af40a90429a7f5773223eb9f",
+     "page": "8"
+    }
+   ]
+  },
+  {
+   "issuer": "Elopak",
+   "isin": "NO0013234534",
+   "type": "Green bond",
+   "issue_date": "",
+   "maturity_date": "2031-05-28",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The Issuer will use the Net Proceeds – NOK 498,750,000 – from the Initial Bond Issue and from issuance of any Additional Bonds in accordance with the Green Bond Framework.",
+     "document": "Final terms, ESMA prospectus register, file 37413588",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=37413588&checksum=be199e4e1fada2857dd74b6e0c8f24d2",
+     "page": "8"
+    }
+   ]
+  },
+  {
+   "issuer": "Entra ASA",
+   "isin": "NO0010895964",
+   "type": "Green bond",
+   "issue_date": "2020-10-21",
+   "maturity_date": "2028-04-21",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The purpose of the issue is financing of Eligible Projects as defined in and otherwise in accordance with the Issuer’s Green Bonds Framework.",
+     "document": "Final terms, ESMA prospectus register, file 16470884",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=16470884&checksum=057d2dc5994a7cfe7ca538795ad95ed5",
+     "page": "10"
+    }
+   ]
+  },
+  {
+   "issuer": "Entra ASA",
+   "isin": "NO0011011256",
+   "type": "Green bond",
+   "issue_date": "",
+   "maturity_date": "",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The purpose of the issue is financing of Eligible Projects as defined in and otherwise in accordance with Entra’s Green Bond Framework.",
+     "document": "Final terms, ESMA prospectus register, file 16472518",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=16472518&checksum=104b1200c5f6fa5eeaaf11ee26d03fab",
+     "page": "1"
+    }
+   ]
+  },
+  {
+   "issuer": "Entra ASA",
+   "isin": "NO0011094641",
+   "type": "Green bond",
+   "issue_date": "2021-09-10",
+   "maturity_date": "2029-09-10",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The purpose of the issue is financing of Eligible Projects as defined in and otherwise in accordance with the Issuer’s Green Bonds Framework.",
+     "document": "Final terms, ESMA prospectus register, file 16472598",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=16472598&checksum=bde5be0b33346ece4662e01698e3e5d2",
+     "page": "7"
+    }
+   ]
+  },
+  {
+   "issuer": "GREEN STORM",
+   "isin": "XS2775024610",
+   "type": "Green bond",
+   "issue_date": "2024-03-27",
+   "maturity_date": "",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The Issuer will apply the net proceeds from the issue of the Notes (other than the Class C Notes) on the Closing Date towards payment of part of the Initial Purchase Price for the Mortgage Receivables",
+     "document": "Prospectus, ESMA prospectus register, file 32265467",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=32265467&checksum=8ebd75d3ef0c9e18a2bd1e0a26b39d83",
+     "page": "40"
+    },
+    {
+     "subject": "Report on impact",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "the Seller confirms that it shall publish on a quarterly basis information on the environmental performance of the Mortgage Receivables",
+     "document": "Prospectus, ESMA prospectus register, file 32265467",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=32265467&checksum=8ebd75d3ef0c9e18a2bd1e0a26b39d83",
+     "page": "107"
+    }
+   ]
+  },
+  {
+   "issuer": "GREEN STORM",
+   "isin": "XS3004238419",
+   "type": "Green bond",
+   "issue_date": "2025-03-27",
+   "maturity_date": "",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The net proceeds of the issue of the Notes (other than the Class C Notes) will be applied on the Closing Date to pay part of the Initial Purchase Price for the Mortgage Receivables",
+     "document": "Prospectus, ESMA prospectus register, file 39545381",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=39545381&checksum=95d6d5ead420d2b0f9e322dfdeccd26e",
+     "page": "113"
+    }
+   ]
+  },
+  {
+   "issuer": "GREENVOLT",
+   "isin": "PTGNVKOM0008",
+   "type": "Green bond",
+   "issue_date": "",
+   "maturity_date": "",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "uma vez que as receitas da Oferta serão utilizadas no financiamento e/ou refinanciamento de projetos verdes elegíveis ao abrigo do Green Bond Framework.",
+     "document": "Prospectus, ESMA prospectus register, file 35957156",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=35957156&checksum=eebccecacbcdfdd7b3e916e36439c878",
+     "page": "25"
+    },
+    {
+     "subject": "External review",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "Um Verificador Externo procederá à verificação do processo interno ligado ao controlo da aplicação dos fundos das Obrigações Verdes Greenvolt 2029 até à sua total alocação ao abrigo do Green Bond Framework.",
+     "document": "Prospectus, ESMA prospectus register, file 35957156",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=35957156&checksum=eebccecacbcdfdd7b3e916e36439c878",
+     "page": "85"
+    }
+   ]
+  },
+  {
+   "issuer": "Greenalia S.A.",
+   "isin": "NO0013684563",
+   "type": "Green bond",
+   "issue_date": "2025-11-20",
+   "maturity_date": "",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The Net Proceeds from the Initial Bond Issue and the proceeds from any Tap Issue (net of fees) shall be used towards financing or refinancing projects in line with the Green Financing Framework.",
+     "document": "Securities note, ESMA prospectus register, file 47885689",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=47885689&checksum=1b4d15fa9d8c1d595cd93ef63c233503",
+     "page": "40"
+    }
+   ]
+  },
+  {
+   "issuer": "Grieg Seafood ASA",
+   "isin": "NO0010885007",
+   "type": "Green bond",
+   "issue_date": "2020-06-25",
+   "maturity_date": "2025-06-25",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The Issuer will use the net proceeds from the Initial Bond Issue and from the issuance of any Additional Bonds for green projects as further defined in the Green Bond Framework",
+     "document": "Final terms, ESMA prospectus register, file 16469618",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=16469618&checksum=561b39d952f6a88a204d0fe4e7b249b4",
+     "page": "11"
+    }
+   ]
+  },
+  {
+   "issuer": "HEMSÖ FASTIGHETS AB",
+   "isin": "XS3472754251",
+   "type": "Green bond",
+   "issue_date": "2026-08-18",
+   "maturity_date": "2031-08-18",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "External review",
+     "basis": "base prospectus the final terms refer to, per the readings",
+     "observation_date": "",
+     "quote": "Hemsö has appointed an external independent auditor to annually perform a limited assurance on the selection process for the financing of Eligible Projects and Assets and that the allocation of the net proceeds for such Notes is carried out",
+     "document": "Base prospectus, ESMA prospectus register, file 44173768",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=44173768&checksum=176d2563a713e53c82e41690f28c8f91",
+     "page": "105"
+    }
+   ]
+  },
+  {
+   "issuer": "HERA",
+   "isin": "XS2485360981",
+   "type": "Green bond",
+   "issue_date": "2022-05-25",
+   "maturity_date": "2029-05-25",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The net proceeds of the issuance of Notes will be applied by the Issuer to finance and/or refinance Eligible Green Projects",
+     "document": "Final terms, ESMA prospectus register, file 20289890",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=20289890&checksum=83d537ca1df0b0d4f58eda07f1b694bb",
+     "page": "8"
+    }
+   ]
+  },
+  {
+   "issuer": "ILE-DE-FRANCE MOBILITES",
+   "isin": "FR001400OQE8",
+   "type": "Green bond",
+   "issue_date": "",
+   "maturity_date": "",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "Un montant équivalent au produit net de l’émission sera affecté par l’Émetteur, en partie ou en totalité, au financement ou au refinancement de Projets Verts Eligibles",
+     "document": "Final terms, ESMA prospectus register, file 32179675",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=32179675&checksum=c648531b57634b8707e1cc566515cd2d",
+     "page": "9"
+    },
+    {
+     "subject": "Report on impact",
+     "basis": "base prospectus the final terms refer to, per the readings",
+     "observation_date": "",
+     "quote": "L’Émetteur s’engage à publier sur son site internet (dans la section \"Informations Investisseurs\"), un rapport d’allocation et un rapport d’impact (le Rapport sur les Financements Verts)",
+     "document": "Base prospectus, ESMA prospectus register, file 31902923",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=31902923&checksum=c240501a67a0190b4aad1440a12e0ac4",
+     "page": "132"
+    }
+   ]
+  },
+  {
+   "issuer": "ILE-DE-FRANCE MOBILITES",
+   "isin": "FR001400X2F1",
+   "type": "Green bond",
+   "issue_date": "",
+   "maturity_date": "",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "External review",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "Le rapport annuel d’affectation établi après que l’intégralité du produit des Obligations Vertes Européennes a été affecté fera l’objet d’un document d’examen post-émission établi par l’Examinateur Externe.",
+     "document": "Prospectus, ESMA prospectus register, file 38355276",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=38355276&checksum=fefa17c01ea75e84c6c5c53fee60fc18",
+     "page": "85"
+    }
+   ]
+  },
+  {
+   "issuer": "ING",
+   "isin": "XS2764264789",
+   "type": "Green bond",
+   "issue_date": "2024-02-12",
+   "maturity_date": "",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "An amount equal to the net proceeds from the issue of the Notes will be used by the Issuer to finance and/or refinance, in part or in whole, a portfolio of green loans and/or projects",
+     "document": "Final terms, ESMA prospectus register, file 31634990",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=31634990&checksum=4b8f88c1df206a28efa75eb1162e4e19",
+     "page": "8"
+    },
+    {
+     "subject": "Report on impact",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "For as long as the Notes are outstanding, ING will publish allocation and impact reports annually, at least until full allocation.",
+     "document": "Final terms, ESMA prospectus register, file 31634990",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=31634990&checksum=4b8f88c1df206a28efa75eb1162e4e19",
+     "page": "10"
+    }
+   ]
+  },
+  {
+   "issuer": "ING",
+   "isin": "XS3371718266",
+   "type": "Green bond",
+   "issue_date": "2026-05-12",
+   "maturity_date": "",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "An amount equal to the net proceeds from the issue of the Notes will be used by the Issuer to finance and/or refinance, in part or in whole, a portfolio of green loans",
+     "document": "Final terms, ESMA prospectus register, file 48866577",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=48866577&checksum=4de6720dfa4800dd67a13b57d572b599",
+     "page": "7"
+    }
+   ]
+  },
+  {
+   "issuer": "ING",
+   "isin": "XS3371718340",
+   "type": "Green bond",
+   "issue_date": "2026-05-12",
+   "maturity_date": "2033-05-12",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "An amount equal to the net proceeds from the issue of the Notes will be used by the Issuer to finance and/or refinance, in part or in whole, a portfolio of green loans",
+     "document": "Final terms, ESMA prospectus register, file 48867961",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=48867961&checksum=3f36015769db07641d7a435de01fd874",
+     "page": "7"
+    }
+   ]
+  },
+  {
+   "issuer": "INTESA SANPAOLO",
+   "isin": "XS2804485915",
+   "type": "Green bond",
+   "issue_date": "2024-04-16",
+   "maturity_date": "2030-10-16",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "An amount equal to the net proceeds of the Notes will be allocated to finance or refinance Green Categories",
+     "document": "Final terms, ESMA prospectus register, file 32688030",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=32688030&checksum=a890f8e4f3652be5a3102f7a6c9862af",
+     "page": "5"
+    }
+   ]
+  },
+  {
+   "issuer": "IREN",
+   "isin": "XS2275029085",
+   "type": "Green bond",
+   "issue_date": "2020-12-17",
+   "maturity_date": "2031-01-17",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The net proceeds of the issue of Notes will be applied by the Issuer to finance or refinance, in whole or in part, Eligible Green Projects",
+     "document": "Final terms, ESMA prospectus register, file 13646898",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=13646898&checksum=3935566ad92256a375694a2b45c8d9ca",
+     "page": "5"
+    }
+   ]
+  },
+  {
+   "issuer": "IREN",
+   "isin": "XS2752472436",
+   "type": "Green bond",
+   "issue_date": "2024-01-22",
+   "maturity_date": "2032-07-22",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The net proceeds of the issue of Notes will be applied by the Issuer to finance and/or refinance, in whole or in part, existing and/or future Eligible Green Projects",
+     "document": "Final terms, ESMA prospectus register, file 31004559",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=31004559&checksum=9c179ef951fd5a58ad5cfea7aef08b1c",
+     "page": "6"
+    }
+   ]
+  },
+  {
+   "issuer": "KT21 T2 COMPANY LIMITED",
+   "isin": "XS2384355520",
+   "type": "Sustainability bond",
+   "issue_date": "2021-09-16",
+   "maturity_date": "",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Report on the allocation",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "This reporting will be updated annually until full allocation of the net proceeds of any Green, Social or Sustainability Certificates/Financing issued, or until no further Green, Social, or Sustainability Certificates/Financing is outstanding.",
+     "document": "Prospectus, ESMA prospectus register, file 15608627",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=15608627&checksum=6f505d9f197c1d76c5461d25b14b8e77",
+     "page": "96"
+    },
+    {
+     "subject": "Report on impact",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "an allocation report and an impact report will be published by Kuveyt Türk's with respect to the Certificates within 12 months following the Closing Date",
+     "document": "Prospectus, ESMA prospectus register, file 15608627",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=15608627&checksum=6f505d9f197c1d76c5461d25b14b8e77",
+     "page": "96"
+    }
+   ]
+  },
+  {
+   "issuer": "MEDIOBANCA",
+   "isin": "IT0005640260",
+   "type": "Sustainability bond",
+   "issue_date": "2025-03-18",
+   "maturity_date": "2035-09-18",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The net proceeds of the issue of Notes will be applied by the Issuer to finance or refinance, in whole or in part, Eligible Sustainability Assets.",
+     "document": "Final terms, ESMA prospectus register, file 39356202",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=39356202&checksum=b8f63c31c9f0508c9f2d202c9fa8ef7b",
+     "page": "10"
+    }
+   ]
+  },
+  {
+   "issuer": "NGE",
+   "isin": "FR0014006WA5",
+   "type": "Sustainability-linked bond",
+   "issue_date": "2021-12-08",
+   "maturity_date": "2029-12-08",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Target",
+     "basis": "document names the ISIN",
+     "observation_date": "2022-12-31",
+     "quote": "on the Valuation Date falling on 31 December 2022, to an Accident Frequency Rate less than or equal to 12.06%",
+     "document": "Prospectus, ESMA prospectus register, file 16916562",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=16916562&checksum=2076be31253eee3f09c80c2d16904e00",
+     "page": "59"
+    },
+    {
+     "subject": "Target",
+     "basis": "document names the ISIN",
+     "observation_date": "2023-12-31",
+     "quote": "on the Valuation Date falling on 31 December 2023, to an Accident Frequency Rate less than or equal to 11.34%",
+     "document": "Prospectus, ESMA prospectus register, file 16916562",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=16916562&checksum=2076be31253eee3f09c80c2d16904e00",
+     "page": "59"
+    },
+    {
+     "subject": "Target",
+     "basis": "document names the ISIN",
+     "observation_date": "2024-12-31",
+     "quote": "on the Valuation Date falling on 31 December 2024, to an Accident Frequency Rate less than or equal to 10.66%",
+     "document": "Prospectus, ESMA prospectus register, file 16916562",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=16916562&checksum=2076be31253eee3f09c80c2d16904e00",
+     "page": "59"
+    },
+    {
+     "subject": "Target",
+     "basis": "document names the ISIN",
+     "observation_date": "2025-12-31",
+     "quote": "on the Valuation Date falling on 31 December 2025, to an Accident Frequency Rate less than or equal to 10.02%",
+     "document": "Prospectus, ESMA prospectus register, file 16916562",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=16916562&checksum=2076be31253eee3f09c80c2d16904e00",
+     "page": "59"
+    },
+    {
+     "subject": "Target",
+     "basis": "document names the ISIN",
+     "observation_date": "2026-12-31",
+     "quote": "on the Valuation Date falling on 31 December 2026, to an Accident Frequency Rate less than or equal to 9.42%",
+     "document": "Prospectus, ESMA prospectus register, file 16916562",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=16916562&checksum=2076be31253eee3f09c80c2d16904e00",
+     "page": "59"
+    },
+    {
+     "subject": "Target",
+     "basis": "document names the ISIN",
+     "observation_date": "2027-12-31",
+     "quote": "on the Valuation Date falling on 31 December 2027, to an Accident Frequency Rate less than or equal to 8.85%",
+     "document": "Prospectus, ESMA prospectus register, file 16916562",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=16916562&checksum=2076be31253eee3f09c80c2d16904e00",
+     "page": "59"
+    },
+    {
+     "subject": "Target",
+     "basis": "document names the ISIN",
+     "observation_date": "2028-12-31",
+     "quote": "on the Valuation Date falling on 31 December 2028, to an Accident Frequency Rate less than or equal to 8.32%",
+     "document": "Prospectus, ESMA prospectus register, file 16916562",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=16916562&checksum=2076be31253eee3f09c80c2d16904e00",
+     "page": "59"
+    },
+    {
+     "subject": "Target",
+     "basis": "document names the ISIN",
+     "observation_date": "2022-12-31",
+     "quote": "on the Valuation Date falling on 31 December 2022, to GreenHouse Gas emissions less than or equal to 162,226 tCO2eq",
+     "document": "Prospectus, ESMA prospectus register, file 16916562",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=16916562&checksum=2076be31253eee3f09c80c2d16904e00",
+     "page": "59"
+    },
+    {
+     "subject": "Target",
+     "basis": "document names the ISIN",
+     "observation_date": "2023-12-31",
+     "quote": "on the Valuation Date falling on 31 December 2023, to GreenHouse Gas emissions less than or equal to 155,737 tCO2eq",
+     "document": "Prospectus, ESMA prospectus register, file 16916562",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=16916562&checksum=2076be31253eee3f09c80c2d16904e00",
+     "page": "59"
+    },
+    {
+     "subject": "Target",
+     "basis": "document names the ISIN",
+     "observation_date": "2024-12-31",
+     "quote": "on the Valuation Date falling on 31 December 2024, to GreenHouse Gas emissions less than or equal to 149,507 tCO2eq",
+     "document": "Prospectus, ESMA prospectus register, file 16916562",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=16916562&checksum=2076be31253eee3f09c80c2d16904e00",
+     "page": "59"
+    },
+    {
+     "subject": "Target",
+     "basis": "document names the ISIN",
+     "observation_date": "2025-12-31",
+     "quote": "on the Valuation Date falling on 31 December 2025, to GreenHouse Gas emissions less than or equal to 143,527 tCO2eq",
+     "document": "Prospectus, ESMA prospectus register, file 16916562",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=16916562&checksum=2076be31253eee3f09c80c2d16904e00",
+     "page": "59"
+    },
+    {
+     "subject": "Target",
+     "basis": "document names the ISIN",
+     "observation_date": "2026-12-31",
+     "quote": "on the Valuation Date falling on 31 December 2026, to GreenHouse Gas emissions less than or equal to 137,786 tCO2eq",
+     "document": "Prospectus, ESMA prospectus register, file 16916562",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=16916562&checksum=2076be31253eee3f09c80c2d16904e00",
+     "page": "59"
+    },
+    {
+     "subject": "Target",
+     "basis": "document names the ISIN",
+     "observation_date": "2027-12-31",
+     "quote": "on the Valuation Date falling on 31 December 2027, to GreenHouse Gas emissions less than or equal to 132,274 tCO2eq",
+     "document": "Prospectus, ESMA prospectus register, file 16916562",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=16916562&checksum=2076be31253eee3f09c80c2d16904e00",
+     "page": "59"
+    },
+    {
+     "subject": "Target",
+     "basis": "document names the ISIN",
+     "observation_date": "2028-12-31",
+     "quote": "on the Valuation Date falling on 31 December 2028, to GreenHouse Gas emissions less than or equal to 126,983 tCO2eq",
+     "document": "Prospectus, ESMA prospectus register, file 16916562",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=16916562&checksum=2076be31253eee3f09c80c2d16904e00",
+     "page": "59"
+    },
+    {
+     "subject": "Target",
+     "basis": "document names the ISIN",
+     "observation_date": "2022-12-31",
+     "quote": "on the Valuation Date falling on 31 December 2022, at least two hundred (200) women hired among building site managers",
+     "document": "Prospectus, ESMA prospectus register, file 16916562",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=16916562&checksum=2076be31253eee3f09c80c2d16904e00",
+     "page": "60"
+    },
+    {
+     "subject": "Target",
+     "basis": "document names the ISIN",
+     "observation_date": "2023-12-31",
+     "quote": "on the Valuation Date falling on 31 December 2023, at least two hundred and twenty-five (225) women hired among building site managers",
+     "document": "Prospectus, ESMA prospectus register, file 16916562",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=16916562&checksum=2076be31253eee3f09c80c2d16904e00",
+     "page": "60"
+    },
+    {
+     "subject": "Target",
+     "basis": "document names the ISIN",
+     "observation_date": "2024-12-31",
+     "quote": "on the Valuation Date falling on 31 December 2024, at least two hundred and sixty (260) women hired among building site managers",
+     "document": "Prospectus, ESMA prospectus register, file 16916562",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=16916562&checksum=2076be31253eee3f09c80c2d16904e00",
+     "page": "60"
+    },
+    {
+     "subject": "Target",
+     "basis": "document names the ISIN",
+     "observation_date": "2025-12-31",
+     "quote": "on the Valuation Date falling on 31 December 2025, at least two hundred and ninety (290) women hired among building site managers",
+     "document": "Prospectus, ESMA prospectus register, file 16916562",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=16916562&checksum=2076be31253eee3f09c80c2d16904e00",
+     "page": "60"
+    },
+    {
+     "subject": "Target",
+     "basis": "document names the ISIN",
+     "observation_date": "2026-12-31",
+     "quote": "on the Valuation Date falling on 31 December 2026, at least three hundred and thirty (330) women hired among building site managers",
+     "document": "Prospectus, ESMA prospectus register, file 16916562",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=16916562&checksum=2076be31253eee3f09c80c2d16904e00",
+     "page": "60"
+    },
+    {
+     "subject": "Target",
+     "basis": "document names the ISIN",
+     "observation_date": "2027-12-31",
+     "quote": "on the Valuation Date falling on 31 December 2027, at least three hundred and eighty (380) women hired among building site managers",
+     "document": "Prospectus, ESMA prospectus register, file 16916562",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=16916562&checksum=2076be31253eee3f09c80c2d16904e00",
+     "page": "60"
+    },
+    {
+     "subject": "Target",
+     "basis": "document names the ISIN",
+     "observation_date": "2028-12-31",
+     "quote": "on the Valuation Date falling on 31 December 2028, at least four hundred and thirty (430) women hired among building site managers",
+     "document": "Prospectus, ESMA prospectus register, file 16916562",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=16916562&checksum=2076be31253eee3f09c80c2d16904e00",
+     "page": "60"
+    }
+   ]
+  },
+  {
+   "issuer": "NORDEA",
+   "isin": "XS2561746855",
+   "type": "Green bond",
+   "issue_date": "2022-12-01",
+   "maturity_date": "2025-12-01",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "An amount equivalent to the net proceeds from the issue of the Green Covered Bonds will be applied to finance and/or refinance, in whole or in part, new or existing green loans (\"Eligible Green Loan Portfolio\")",
+     "document": "Final terms, ESMA prospectus register, file 23931693",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=23931693&checksum=c2203de73a57ab30de06ea58f3ed6147",
+     "page": "6"
+    }
+   ]
+  },
+  {
+   "issuer": "NRC GROUP ASA",
+   "isin": "NO0013049403",
+   "type": "Green bond",
+   "issue_date": "2023-10-25",
+   "maturity_date": "2027-10-25",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The Issuer will use the Net Proceeds from the Initial Bond Issue in accordance with the Green Finance Framework.",
+     "document": "Securities note, ESMA prospectus register, file 32267378",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=32267378&checksum=d11dabb17298edb175cf081c12730085",
+     "page": "39"
+    }
+   ]
+  },
+  {
+   "issuer": "Norwegian Property ASA",
+   "isin": "NO0013770123",
+   "type": "Green bond",
+   "issue_date": "2026-09-18",
+   "maturity_date": "2031-09-18",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The Issuer will use the net proceeds – 648,700,000 - from the issuance of the Bonds for financing and/or refinancing of Eligible Projects as defined in and otherwise in accordance with the Green Bond Framework.",
+     "document": "Final terms, ESMA prospectus register, file 52534149",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=52534149&checksum=0a531fec91d894c63d358ad747552731",
+     "page": "8"
+    }
+   ]
+  },
+  {
+   "issuer": "OP CORPORATE BANK",
+   "isin": "XS2794477518",
+   "type": "Green bond",
+   "issue_date": "2024-03-28",
+   "maturity_date": "2027-03-28",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "An amount equivalent to the net proceeds of the issue of the Instruments (being Green Bonds) will be used in accordance with the Green Bond Framework",
+     "document": "Final terms, ESMA prospectus register, file 32388413",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=32388413&checksum=b89b91718775c8781f97f9d89d0e3bc6",
+     "page": "7"
+    }
+   ]
+  },
+  {
+   "issuer": "POSTNL",
+   "isin": "XS2803804314",
+   "type": "Sustainability-linked bond",
+   "issue_date": "2024-06-12",
+   "maturity_date": "2031-06-12",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Target",
+     "basis": "document names the ISIN",
+     "observation_date": "2030-12-31",
+     "quote": "the Group’s target Scope 1 and 2 GHG Emissions Reduction Percentage for the financial year ended 31 December 2030 as compared to the Scope 1 and 2 GHG Emissions Baseline Year is over 90%, subject to any Recalculation",
+     "document": "Prospectus, ESMA prospectus register, file 33625576",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=33625576&checksum=d1d8d78ac658cf01cb767fb6e286d0cc",
+     "page": "25"
+    },
+    {
+     "subject": "Target",
+     "basis": "document names the ISIN",
+     "observation_date": "2030-12-31",
+     "quote": "the Group’s target Scope 3 GHG Emissions Reduction Percentage for the financial year ended 31 December 2030 as compared to the Scope 3 GHG Emissions Baseline Year is 45%, subject to any Recalculation",
+     "document": "Prospectus, ESMA prospectus register, file 33625576",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=33625576&checksum=d1d8d78ac658cf01cb767fb6e286d0cc",
+     "page": "25"
+    }
+   ]
+  },
+  {
+   "issuer": "PRODEA",
+   "isin": "GRC5091217D9",
+   "type": "Green bond",
+   "issue_date": "",
+   "maturity_date": "",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "External review",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "η κατανομή των αντληθέντων κεφαλαίων θα ελέγχεται από τον τακτικό ελεγκτή της Εταιρείας σε εξαμηνιαία βάση, στο πλαίσιο της σύνταξης της έκθεσης αντληθέντων κεφαλαίων",
+     "document": "Prospectus, ESMA prospectus register, file 15950005",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=15950005&checksum=9769e1cd89a351670a099c4e9e01bb03",
+     "page": "61"
+    }
+   ]
+  },
+  {
+   "issuer": "Posten Bring AS",
+   "isin": "NO0013019786",
+   "type": "Green bond",
+   "issue_date": "2023-09-22",
+   "maturity_date": "2028-09-22",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "Proceeds from the Bond Issue shall be used for financing and refinancing of eligible projects in and otherwise in accordance with the Issuer’s green bond framework",
+     "document": "Securities note, ESMA prospectus register, file 31382364",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=31382364&checksum=f81714ee56a065fda1d606d032668bd7",
+     "page": "24"
+    }
+   ]
+  },
+  {
+   "issuer": "Posten Bring AS",
+   "isin": "NO0013019844",
+   "type": "Green bond",
+   "issue_date": "2023-09-22",
+   "maturity_date": "2031-09-22",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "Proceeds from the Bond Issue, net amount MNOK 550 shall be used for financing and refinancing of eligible projects in and otherwise in accordance with the Issuer's Green Finance Framework",
+     "document": "Securities note, ESMA prospectus register, file 31382660",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=31382660&checksum=fd074c0b122d7f12761d12070aa09baf",
+     "page": "14"
+    },
+    {
+     "subject": "Report on impact",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "A yearly rapport will be published on this site to show allocation and impact of these funds.",
+     "document": "Securities note, ESMA prospectus register, file 31382660",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=31382660&checksum=fd074c0b122d7f12761d12070aa09baf",
+     "page": "14"
+    }
+   ]
+  },
+  {
+   "issuer": "RIKSHEM AB",
+   "isin": "XS2827775847",
+   "type": "Green bond",
+   "issue_date": "2024-05-27",
+   "maturity_date": "2026-05-27",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Report on the allocation",
+     "basis": "base prospectus the final terms refer to, per the readings",
+     "observation_date": "",
+     "quote": "The Issuer will report on the use of proceeds of Green Bonds and adherence to the Green Bonds Framework as part of its annual financial and sustainability reporting with relevant information available on the Issuer's website.",
+     "document": "Base prospectus, ESMA prospectus register, file 32901638",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=32901638&checksum=9460bd5b4174278eff89b7b466a716e1",
+     "page": "97"
+    }
+   ]
+  },
+  {
+   "issuer": "RTE",
+   "isin": "FR0014007LP4",
+   "type": "Green bond",
+   "issue_date": "2022-01-12",
+   "maturity_date": "2034-01-12",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The net proceeds will be allocated by the Issuer towards the financing or refinancing of Eligible Green Projects as defined in the Issuer's Green Financing Framework",
+     "document": "Final terms, ESMA prospectus register, file 17413060",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=17413060&checksum=9574de540169336d372fcfab2c841480",
+     "page": "7"
+    }
+   ]
+  },
+  {
+   "issuer": "SBAB BANK AB",
+   "isin": "XS3076318149",
+   "type": "Green bond",
+   "issue_date": "2025-05-21",
+   "maturity_date": "",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "An amount equal to the net proceeds of the issue of the Notes will be allocated to the financing and/or refinancing, in whole or in part, of Green Loans or to repay Green Bonds",
+     "document": "Final terms, ESMA prospectus register, file 40726026",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=40726026&checksum=5455b70911d3e95e7241a74a5b530d1e",
+     "page": "7"
+    }
+   ]
+  },
+  {
+   "issuer": "SBAB BANK AB",
+   "isin": "XS3353858379",
+   "type": "Green bond",
+   "issue_date": "2026-04-24",
+   "maturity_date": "",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "An amount equal to the net proceeds of the issue of the Notes will be allocated to the financing and/or refinancing, in whole or in part, of Green Loans or to repay Green Bonds",
+     "document": "Final terms, ESMA prospectus register, file 48154838",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=48154838&checksum=8e9850374a05fe27d583eeab190692a5",
+     "page": "6"
+    }
+   ]
+  },
+  {
+   "issuer": "SBAB BANK AB",
+   "isin": "XS3382576190",
+   "type": "Green bond",
+   "issue_date": "2026-05-20",
+   "maturity_date": "",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "An amount equal to the net proceeds of the issue of the Notes will be allocated to the financing and/or refinancing, in whole or in part, of Green Loans or to repay Green Bonds",
+     "document": "Final terms, ESMA prospectus register, file 48712450",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=48712450&checksum=c996a7cedb1b753c5e6b9031533830c0",
+     "page": "6"
+    }
+   ]
+  },
+  {
+   "issuer": "SNCF",
+   "isin": "FR00140036W9",
+   "type": "Green bond",
+   "issue_date": "2021-04-27",
+   "maturity_date": "2029-11-27",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "base prospectus the final terms refer to, per the readings",
+     "observation_date": "",
+     "quote": "All the net proceeds will ultimately be allocated to the identified Eligible Green Projects",
+     "document": "Base prospectus, ESMA prospectus register, file 13066178",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=13066178&checksum=131aa656dcdf278f5b55aaeaaf11c055",
+     "page": "129"
+    },
+    {
+     "subject": "Report on the allocation",
+     "basis": "base prospectus the final terms refer to, per the readings",
+     "observation_date": "",
+     "quote": "until the full allocation of an amount equal to the net proceeds of the relevant tranche of Green Bonds issued, the Issuer will provide to investors: o annual updates on the website (https://www.sncf.com) on the amounts allocated",
+     "document": "Base prospectus, ESMA prospectus register, file 13066178",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=13066178&checksum=131aa656dcdf278f5b55aaeaaf11c055",
+     "page": "129"
+    },
+    {
+     "subject": "External review",
+     "basis": "base prospectus the final terms refer to, per the readings",
+     "observation_date": "",
+     "quote": "Use and management of proceeds will be verified, ex post, by an auditing company (currently KPMG France).",
+     "document": "Base prospectus, ESMA prospectus register, file 13066178",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=13066178&checksum=131aa656dcdf278f5b55aaeaaf11c055",
+     "page": "129"
+    }
+   ]
+  },
+  {
+   "issuer": "STATNETT SF",
+   "isin": "XS2768793676",
+   "type": "Green bond",
+   "issue_date": "2024-02-26",
+   "maturity_date": "2036-02-26",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "base prospectus the final terms refer to, per the readings",
+     "observation_date": "",
+     "quote": "Any proceeds raised from the issue of Green Bonds will be held in a dedicated account that will support the funding of projects and activities that promote climate friendly and other environmental purposes",
+     "document": "Base prospectus, ESMA prospectus register, file 26950470",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=26950470&checksum=98a989e60578571563b005c9abad5fd2",
+     "page": "28"
+    }
+   ]
+  },
+  {
+   "issuer": "STELLANTIS",
+   "isin": "XS2787827604",
+   "type": "Green bond",
+   "issue_date": "2024-03-19",
+   "maturity_date": "2036-03-19",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Report on the allocation",
+     "basis": "base prospectus the final terms refer to, per the readings",
+     "observation_date": "",
+     "quote": "the allocation reporting will be available to investors solely once per year and will only produce the total amount allocated to the categories of projects included in the Eligible Green Projects",
+     "document": "Base prospectus, ESMA prospectus register, file 26226023",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=26226023&checksum=2f0107b691d1278dc13547cc173649b5",
+     "page": "46"
+    }
+   ]
+  },
+  {
+   "issuer": "SalMar ASA",
+   "isin": "NO0013636480",
+   "type": "Green bond",
+   "issue_date": "2025-08-22",
+   "maturity_date": "2033-08-22",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The Issuer will use the Net Proceeds for eligible green projects as further defined by the Issuer’s Green Bond Framework.",
+     "document": "Securities note, ESMA prospectus register, file 43830794",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=43830794&checksum=5354a5c32755044444374637069cc72b",
+     "page": "25"
+    }
+   ]
+  },
+  {
+   "issuer": "SalMar ASA",
+   "isin": "NO0013735175",
+   "type": "Green bond",
+   "issue_date": "2026-02-25",
+   "maturity_date": "2036-02-25",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The Issuer will use the Net Proceeds for eligible green projects as further defined by the Issuer’s Green Bond Framework (as defined in the Bond Terms).",
+     "document": "Securities note, ESMA prospectus register, file 51900193",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=51900193&checksum=4a6073ea1080fc191def41ab501248bf",
+     "page": "10"
+    }
+   ]
+  },
+  {
+   "issuer": "SalMar ASA",
+   "isin": "NO0013755959",
+   "type": "Green bond",
+   "issue_date": "2026-06-18",
+   "maturity_date": "2029-06-18",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The Issuer will use the Net Proceeds for eligible green projects as further defined by the Issuer’s Green Bond Framework (as defined in the Bond Terms).",
+     "document": "Securities note, ESMA prospectus register, file 51900189",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=51900189&checksum=e7cbdc740e08e5dd52bd3c039eaa9cca",
+     "page": "10"
+    }
+   ]
+  },
+  {
+   "issuer": "TELECOM ITALIA CAPITAL",
+   "isin": "XS2288109676",
+   "type": "Sustainability bond",
+   "issue_date": "2021-01-18",
+   "maturity_date": "2029-01-18",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The net proceeds from the issue of the Notes will be used to finance or refinance, in whole or in part, existing and/or new Eligible Green and Social Projects in accordance with TIM Group Sustainability Financing Framework.",
+     "document": "Final terms, ESMA prospectus register, file 12478160",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=12478160&checksum=65b75fe1c9599f63e177093e6dead24e",
+     "page": "8"
+    }
+   ]
+  },
+  {
+   "issuer": "TELEFONAKTIEBOLAGET LM ERICSSON",
+   "isin": "XS3519606985",
+   "type": "Green bond",
+   "issue_date": "2026-09-29",
+   "maturity_date": "2033-02-28",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "External review",
+     "basis": "base prospectus the final terms refer to, per the readings",
+     "observation_date": "",
+     "quote": "The Issuer will appoint an external independent provider to annually assure that the selection process for the financing of Eligible Assets and that the allocation of the net proceeds of the Green Bonds is done in accordance with the Framework.",
+     "document": "Base prospectus, ESMA prospectus register, file 47480204",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=47480204&checksum=fc52d96eea21b7838f647d6bbf3b8247",
+     "page": "122"
+    }
+   ]
+  },
+  {
+   "issuer": "TELEFONICA",
+   "isin": "XS2753310825",
+   "type": "Green bond",
+   "issue_date": "2024-01-24",
+   "maturity_date": "2032-01-24",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "An amount equal to the net proceeds of the issuance of the Instruments will be allocated to Eligible Green Projects as described in Telefónica's Sustainable Financing Framework",
+     "document": "Final terms, ESMA prospectus register, file 31154464",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=31154464&checksum=d757e6a62944758423aa62acfcb27a61",
+     "page": "7"
+    }
+   ]
+  },
+  {
+   "issuer": "TELEFONICA",
+   "isin": "XS2753311393",
+   "type": "Green bond",
+   "issue_date": "2024-01-24",
+   "maturity_date": "2036-01-24",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "An amount equal to the net proceeds of the issuance of the Instruments will be allocated to Eligible Green Projects as described in Telefónica's Sustainable Financing Framework",
+     "document": "Final terms, ESMA prospectus register, file 31154463",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=31154463&checksum=bc16130ddc0c193a8fb9543f94388ecd",
+     "page": "7"
+    }
+   ]
+  },
+  {
+   "issuer": "TENNET HOLDING B.V.",
+   "isin": "XS2783604742",
+   "type": "Green bond",
+   "issue_date": "2024-03-21",
+   "maturity_date": "",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "External review",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The report will be reviewed by a second-party opinion consultant or with limited assurance by an independent auditor.",
+     "document": "Prospectus, ESMA prospectus register, file 32179448",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=32179448&checksum=486fc19b81d12ab6af6ed996ec549cbf",
+     "page": "129"
+    }
+   ]
+  },
+  {
+   "issuer": "TENNET HOLDING B.V.",
+   "isin": "XS2783649176",
+   "type": "Green bond",
+   "issue_date": "2024-03-21",
+   "maturity_date": "",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "External review",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The report will be reviewed by a second-party opinion consultant or with limited assurance by an independent auditor.",
+     "document": "Prospectus, ESMA prospectus register, file 32179448",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=32179448&checksum=486fc19b81d12ab6af6ed996ec549cbf",
+     "page": "129"
+    }
+   ]
+  },
+  {
+   "issuer": "TERNA S.p.A.",
+   "isin": "XS2437854487",
+   "type": "Green bond",
+   "issue_date": "2022-02-09",
+   "maturity_date": "",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The proceeds of the issue of the Securities will be allocated by the Issuer in accordance with its Green Bond Framework (as defined below) to refinance and/or finance, in whole or in part, existing and/or future Eligible Green Projects which meet the Eligibility Criteria.",
+     "document": "Prospectus, ESMA prospectus register, file 17960804",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=17960804&checksum=9bdb88b0a8a8a71b2f9a83edf30553ad",
+     "page": "85"
+    },
+    {
+     "subject": "External review",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "An external auditor appointed by the Issuer will verify, on an annual basis, the allocation of proceeds to the Eligible Green Projects and the remaining balance of unallocated proceeds, until full allocation of the funds occurs.",
+     "document": "Prospectus, ESMA prospectus register, file 17960804",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=17960804&checksum=9bdb88b0a8a8a71b2f9a83edf30553ad",
+     "page": "86"
+    }
+   ]
+  },
+  {
+   "issuer": "TURKIYE VAKIFLAR BANKASI T.A.O",
+   "isin": "XS2767246817",
+   "type": "Sustainability bond",
+   "issue_date": "2024-02-14",
+   "maturity_date": "2025-02-15",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The net proceeds of the issue of the Notes will be applied by (or an equal amount will be applied by) the Issuer for Eligible Green Loans and/or Eligible Social Loans",
+     "document": "Final terms, ESMA prospectus register, file 31521881",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=31521881&checksum=a2402ebeb411b1c9d0c4df35b186b142",
+     "page": "5"
+    }
+   ]
+  },
+  {
+   "issuer": "Telefonaktiebolaget LM Ericsson",
+   "isin": "XS2725836410",
+   "type": "Green bond",
+   "issue_date": "2023-11-29",
+   "maturity_date": "2028-05-29",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "External review",
+     "basis": "base prospectus the final terms refer to, per the readings",
+     "observation_date": "",
+     "quote": "The Issuer will appoint an external independent provider to annually assure that the selection process for the financing of Eligible Assets and that the allocation of the net proceeds of the Green Bonds is done in accordance with the Framework.",
+     "document": "Base prospectus, ESMA prospectus register, file 29412145",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=29412145&checksum=5668b348864e98df961f0bc7e6700500",
+     "page": "116"
+    }
+   ]
+  },
+  {
+   "issuer": "Tomra Systems ASA",
+   "isin": "NO0012739491",
+   "type": "Green bond",
+   "issue_date": "2022-11-04",
+   "maturity_date": "2025-11-04",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The Issuer will use the net proceeds from the Initial Bond Issue and the net proceeds from the issuance of any Additional Bonds for financing and refinancing of Eligible Projects",
+     "document": "Final terms, ESMA prospectus register, file 24823782",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=24823782&checksum=0e9b7c5efcdf26c05072e5b5d82653af",
+     "page": "11"
+    }
+   ]
+  },
+  {
+   "issuer": "Tomra Systems ASA",
+   "isin": "NO0013684720",
+   "type": "Green bond",
+   "issue_date": "2025-11-03",
+   "maturity_date": "2032-11-03",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The Issuer will use the net proceeds from the Initial Bond Issue for financing and refinancing of Eligible Projects, however, a failure to comply with the Green Financing Framework shall not constitute an Event of Default.",
+     "document": "Final terms, ESMA prospectus register, file 49584777",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=49584777&checksum=94d6940e3d6a419ca77a1e2e4b139883",
+     "page": "8"
+    }
+   ]
+  },
+  {
+   "issuer": "Vasakronan AB",
+   "isin": "XS2714447021",
+   "type": "Green bond",
+   "issue_date": "2023-11-07",
+   "maturity_date": "2028-11-07",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Report on the allocation",
+     "basis": "base prospectus the final terms refer to, per the readings",
+     "observation_date": "",
+     "quote": "The Issuer will report on the use of proceeds of the Green Bonds and adherence to the Green Finance Framework as part of its annual financial and sustainability reporting",
+     "document": "Base prospectus, ESMA prospectus register, file 26500894",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=26500894&checksum=04acfe98926d6e39a93f5d9894867f7c",
+     "page": "86"
+    },
+    {
+     "subject": "External review",
+     "basis": "base prospectus the final terms refer to, per the readings",
+     "observation_date": "",
+     "quote": "the allocation of the net proceeds of Green Bonds will be verified by the Issuer’s external auditor.",
+     "document": "Base prospectus, ESMA prospectus register, file 26500894",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=26500894&checksum=04acfe98926d6e39a93f5d9894867f7c",
+     "page": "86"
+    }
+   ]
+  },
+  {
+   "issuer": "Vasakronan AB",
+   "isin": "XS3058828792",
+   "type": "Green bond",
+   "issue_date": "2025-04-23",
+   "maturity_date": "2028-04-21",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "External review",
+     "basis": "base prospectus the final terms refer to, per the readings",
+     "observation_date": "",
+     "quote": "the allocation of the net proceeds of Green Bonds will be verified by the Issuer’s external auditor",
+     "document": "Base prospectus, ESMA prospectus register, file 32851634",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=32851634&checksum=022ce46dbda1d0a498192da0c110beb4",
+     "page": "101"
+    },
+    {
+     "subject": "Report on impact",
+     "basis": "base prospectus the final terms refer to, per the readings",
+     "observation_date": "",
+     "quote": "The report will include details of the Green Projects, including information on certain key environmental indicators (such as energy performance, CO2 emissions, waste data and water intensity)",
+     "document": "Base prospectus, ESMA prospectus register, file 32851634",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=32851634&checksum=022ce46dbda1d0a498192da0c110beb4",
+     "page": "101"
+    }
+   ]
+  },
+  {
+   "issuer": "Vasakronan AB",
+   "isin": "XS3273013220",
+   "type": "Green bond",
+   "issue_date": "2026-01-19",
+   "maturity_date": "2033-01-19",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "External review",
+     "basis": "base prospectus the final terms refer to, per the readings",
+     "observation_date": "",
+     "quote": "the allocation of the net proceeds of Green Bonds will be verified by the Issuer's external auditor.",
+     "document": "Base prospectus, ESMA prospectus register, file 40392457",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=40392457&checksum=ac197dc161aebc70919756827c3213cf",
+     "page": "101"
+    },
+    {
+     "subject": "Report on impact",
+     "basis": "base prospectus the final terms refer to, per the readings",
+     "observation_date": "",
+     "quote": "The report will include details of the Green Projects, including information on certain key environmental indicators (such as energy performance, CO2 emissions, waste data and water intensity)",
+     "document": "Base prospectus, ESMA prospectus register, file 40392457",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=40392457&checksum=ac197dc161aebc70919756827c3213cf",
+     "page": "101"
+    }
+   ]
+  },
+  {
+   "issuer": "Yara",
+   "isin": "NO0013261057",
+   "type": "Green bond",
+   "issue_date": "2024-06-20",
+   "maturity_date": "2029-06-20",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The net proceeds of the Bonds will be employed towards Eligible Green Projects as defined in the Green Financing Framework.",
+     "document": "Securities note, ESMA prospectus register, file 37356836",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=37356836&checksum=29f28e8a69e2067c80328cfca4df3d20",
+     "page": "23"
+    }
+   ]
+  },
+  {
+   "issuer": "Yara",
+   "isin": "NO0013261065",
+   "type": "Green bond",
+   "issue_date": "2024-06-20",
+   "maturity_date": "2029-06-20",
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The net proceeds of the Bonds will be employed towards Eligible Green Projects as defined in the Green Financing Framework.",
+     "document": "Securities note, ESMA prospectus register, file 38402946",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=38402946&checksum=e5768d60e1bf2ff0538dd27e08ddc501",
+     "page": "24"
+    }
+   ]
+  }
+ ]
+}

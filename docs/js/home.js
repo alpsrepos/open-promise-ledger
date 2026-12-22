@@ -52,6 +52,9 @@
   }
 
   if (!byId("home-rows") || !window.fetch) return;
+  if (byId("n-ai")) fetch("data/ai-read.json").then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (d) { if (d && d.bonds && d.bonds.length) byId("n-ai").textContent = d.bonds.length; })
+    .catch(function () { /* the number written into the page stays */ });
   fetch("data/bonds.json").then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(function (d) { if (d && d.bonds && d.bonds.length) start(d.bonds); })
     .catch(function () { /* the numbers and rows written into the page stay as they are */ });
