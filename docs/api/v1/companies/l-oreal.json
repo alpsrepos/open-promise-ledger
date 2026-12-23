@@ -1,0 +1,79 @@
+{
+ "version": 1,
+ "licence": "Project data: CC BY 4.0, cite Ismet Alp Ceylan, Open Promise Ledger, https://openpromise.org. Quotes from issuer documents stay with their rights holders. Company profile data from GLEIF and Wikidata is CC0; chief executive names were looked up on company websites, each with its source.",
+ "status_note": "Statuses are published with Release 2027.1, planned for 18 January 2027, after issuers have had 15 working days to reply.",
+ "profile_note": "Company profiles are outside data from GLEIF, Wikidata and, for chief executive names, company websites. They are not part of the Ledger's records and the editor has not checked them. Employee counts and names can be out of date, and a count can cover the parent company only or the whole group. A profile describes the legal entity named in legal_name, which can be a subsidiary of the company.",
+ "ai_read_note": "Wording quoted from the documents of each bond, with document and page. Only documents in the ESMA prospectus register that name the ISIN, or the base prospectus its final terms refer to (field basis). Two AI readings agree on the substance of each line; the quote is from one of them and was found on the page by a script. The documents can say more than is quoted. Not checked by the editor. No statuses.",
+ "id": "l-oreal",
+ "name": "L'Oréal",
+ "countries": [
+  "France"
+ ],
+ "profile": {
+  "lei": "529900JI1GG6F7RKVI53",
+  "legal_name": "L'OREAL",
+  "summary": {
+   "text": "international cosmetics and beauty company",
+   "source": "https://www.wikidata.org/wiki/Q156077"
+  },
+  "headquarters": {
+   "city": "PARIS",
+   "country_code": "FR",
+   "source": "https://search.gleif.org/#/record/529900JI1GG6F7RKVI53"
+  },
+  "sector": {
+   "names": [
+    "cosmetics industry",
+    "fast-moving consumer goods",
+    "personal care product"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q156077"
+  },
+  "website": {
+   "url": "http://www.loreal.com",
+   "source": "https://www.wikidata.org/wiki/Q156077"
+  },
+  "employees": null,
+  "ceo": {
+   "name": "Nicolas Hieronimus",
+   "source": "https://www.loreal-finance.com/eng/2025-universal-registration-document/en/article/12",
+   "checked": "2026-12-23"
+  },
+  "retrieved": "2026-12-23"
+ },
+ "summary_of_promises": {
+  "bonds": 1,
+  "targets": 3,
+  "quoted_lines": 0
+ },
+ "bonds": [
+  {
+   "isin": "FR0014009EJ8",
+   "company_id": "l-oreal",
+   "issuer": "L'Oréal",
+   "type": "Sustainability-linked bond",
+   "country": "France",
+   "issue_date": null,
+   "maturity_date": null,
+   "stage": "Recorded; issuer notice sent 2 December 2026",
+   "read_by": "Phase 1 records",
+   "checked_by_editor": null,
+   "status": null,
+   "targets": [
+    {
+     "measure": "Carbon neutral sites",
+     "observation_date": "2025-12-31"
+    },
+    {
+     "measure": "Cradle-to-shelf emissions per product",
+     "observation_date": "2025-12-31"
+    },
+    {
+     "measure": "Plastic packaging",
+     "observation_date": "2025-12-31"
+    }
+   ],
+   "quoted_lines": []
+  }
+ ]
+}

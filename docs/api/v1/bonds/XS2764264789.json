@@ -1,0 +1,39 @@
+{
+ "version": 1,
+ "licence": "Project data: CC BY 4.0, cite Ismet Alp Ceylan, Open Promise Ledger, https://openpromise.org. Quotes from issuer documents stay with their rights holders. Company profile data from GLEIF and Wikidata is CC0; chief executive names were looked up on company websites, each with its source.",
+ "status_note": "Statuses are published with Release 2027.1, planned for 18 January 2027, after issuers have had 15 working days to reply.",
+ "profile_note": "Company profiles are outside data from GLEIF, Wikidata and, for chief executive names, company websites. They are not part of the Ledger's records and the editor has not checked them. Employee counts and names can be out of date, and a count can cover the parent company only or the whole group. A profile describes the legal entity named in legal_name, which can be a subsidiary of the company.",
+ "ai_read_note": "Wording quoted from the documents of each bond, with document and page. Only documents in the ESMA prospectus register that name the ISIN, or the base prospectus its final terms refer to (field basis). Two AI readings agree on the substance of each line; the quote is from one of them and was found on the page by a script. The documents can say more than is quoted. Not checked by the editor. No statuses.",
+ "isin": "XS2764264789",
+ "company_id": "ing",
+ "issuer": "ING",
+ "type": "Green bond",
+ "country": null,
+ "stage": "Read by an AI system; not yet checked by the editor",
+ "read_by": "AI system",
+ "checked_by_editor": false,
+ "status": null,
+ "targets": [],
+ "quoted_lines": [
+  {
+   "subject": "Allocation of the proceeds",
+   "basis": "document names the ISIN",
+   "observation_date": "",
+   "quote": "An amount equal to the net proceeds from the issue of the Notes will be used by the Issuer to finance and/or refinance, in part or in whole, a portfolio of green loans and/or projects",
+   "document": "Final terms, ESMA prospectus register, file 31634990",
+   "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=31634990&checksum=4b8f88c1df206a28efa75eb1162e4e19",
+   "page": "8"
+  },
+  {
+   "subject": "Report on impact",
+   "basis": "document names the ISIN",
+   "observation_date": "",
+   "quote": "For as long as the Notes are outstanding, ING will publish allocation and impact reports annually, at least until full allocation.",
+   "document": "Final terms, ESMA prospectus register, file 31634990",
+   "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=31634990&checksum=4b8f88c1df206a28efa75eb1162e4e19",
+   "page": "10"
+  }
+ ],
+ "issue_date": "2024-02-12",
+ "maturity_date": ""
+}

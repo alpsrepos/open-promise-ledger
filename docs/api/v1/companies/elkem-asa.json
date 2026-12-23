@@ -1,0 +1,72 @@
+{
+ "version": 1,
+ "licence": "Project data: CC BY 4.0, cite Ismet Alp Ceylan, Open Promise Ledger, https://openpromise.org. Quotes from issuer documents stay with their rights holders. Company profile data from GLEIF and Wikidata is CC0; chief executive names were looked up on company websites, each with its source.",
+ "status_note": "Statuses are published with Release 2027.1, planned for 18 January 2027, after issuers have had 15 working days to reply.",
+ "profile_note": "Company profiles are outside data from GLEIF, Wikidata and, for chief executive names, company websites. They are not part of the Ledger's records and the editor has not checked them. Employee counts and names can be out of date, and a count can cover the parent company only or the whole group. A profile describes the legal entity named in legal_name, which can be a subsidiary of the company.",
+ "ai_read_note": "Wording quoted from the documents of each bond, with document and page. Only documents in the ESMA prospectus register that name the ISIN, or the base prospectus its final terms refer to (field basis). Two AI readings agree on the substance of each line; the quote is from one of them and was found on the page by a script. The documents can say more than is quoted. Not checked by the editor. No statuses.",
+ "id": "elkem-asa",
+ "name": "Elkem ASA",
+ "countries": [],
+ "profile": {
+  "lei": "549300CVBE06T0SH6T76",
+  "legal_name": "ELKEM ASA",
+  "summary": {
+   "text": "company",
+   "source": "https://www.wikidata.org/wiki/Q1331615"
+  },
+  "headquarters": {
+   "city": "OSLO",
+   "country_code": "NO",
+   "source": "https://search.gleif.org/#/record/549300CVBE06T0SH6T76"
+  },
+  "sector": {
+   "names": [
+    "metal industry"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q1331615"
+  },
+  "website": {
+   "url": "https://elkem.com",
+   "source": "https://www.wikidata.org/wiki/Q1331615"
+  },
+  "employees": {
+   "count": 7262,
+   "as_of": "2024-01-01",
+   "source": "https://www.wikidata.org/wiki/Q1331615"
+  },
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "summary_of_promises": {
+  "bonds": 1,
+  "targets": 0,
+  "quoted_lines": 1
+ },
+ "bonds": [
+  {
+   "isin": "NO0013005306",
+   "company_id": "elkem-asa",
+   "issuer": "Elkem ASA",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The Issuer will use the proceeds from the Initial Bond Issue – NOK 650 000 000 - for green projects as further defined by the Green Bond Framework",
+     "document": "Final terms, ESMA prospectus register, file 31291559",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=31291559&checksum=6f3345f4af40a90429a7f5773223eb9f",
+     "page": "8"
+    }
+   ],
+   "issue_date": "2023-08-31",
+   "maturity_date": "2028-08-31"
+  }
+ ]
+}

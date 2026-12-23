@@ -1,0 +1,787 @@
+{
+ "version": 1,
+ "licence": "Project data: CC BY 4.0, cite Ismet Alp Ceylan, Open Promise Ledger, https://openpromise.org. Quotes from issuer documents stay with their rights holders. Company profile data from GLEIF and Wikidata is CC0; chief executive names were looked up on company websites, each with its source.",
+ "status_note": "Statuses are published with Release 2027.1, planned for 18 January 2027, after issuers have had 15 working days to reply.",
+ "profile_note": "Company profiles are outside data from GLEIF, Wikidata and, for chief executive names, company websites. They are not part of the Ledger's records and the editor has not checked them. Employee counts and names can be out of date, and a count can cover the parent company only or the whole group. A profile describes the legal entity named in legal_name, which can be a subsidiary of the company.",
+ "ai_read_note": "Wording quoted from the documents of each bond, with document and page. Only documents in the ESMA prospectus register that name the ISIN, or the base prospectus its final terms refer to (field basis). Two AI readings agree on the substance of each line; the quote is from one of them and was found on the page by a script. The documents can say more than is quoted. Not checked by the editor. No statuses.",
+ "companies": [
+  {
+   "id": "a2a-s-p-a",
+   "name": "A2A S.p.A.",
+   "countries": [
+    "Italy"
+   ],
+   "bonds": 2,
+   "targets": 2,
+   "quoted_lines": 0,
+   "url": "companies/a2a-s-p-a.json"
+  },
+  {
+   "id": "abn-amro-bank",
+   "name": "ABN AMRO BANK",
+   "countries": [],
+   "bonds": 7,
+   "targets": 0,
+   "quoted_lines": 7,
+   "url": "companies/abn-amro-bank.json"
+  },
+  {
+   "id": "acciona",
+   "name": "ACCIONA",
+   "countries": [],
+   "bonds": 2,
+   "targets": 0,
+   "quoted_lines": 2,
+   "url": "companies/acciona.json"
+  },
+  {
+   "id": "accor",
+   "name": "Accor",
+   "countries": [
+    "France"
+   ],
+   "bonds": 1,
+   "targets": 2,
+   "quoted_lines": 0,
+   "url": "companies/accor.json"
+  },
+  {
+   "id": "agence-france-locale",
+   "name": "AGENCE FRANCE LOCALE",
+   "countries": [],
+   "bonds": 2,
+   "targets": 0,
+   "quoted_lines": 4,
+   "url": "companies/agence-france-locale.json"
+  },
+  {
+   "id": "agence-fse-de-developpement",
+   "name": "AGENCE FSE DE DEVELOPPEMENT",
+   "countries": [],
+   "bonds": 3,
+   "targets": 0,
+   "quoted_lines": 3,
+   "url": "companies/agence-fse-de-developpement.json"
+  },
+  {
+   "id": "aib-group",
+   "name": "AIB GROUP",
+   "countries": [],
+   "bonds": 2,
+   "targets": 0,
+   "quoted_lines": 2,
+   "url": "companies/aib-group.json"
+  },
+  {
+   "id": "air-france-klm",
+   "name": "Air France-KLM",
+   "countries": [
+    "France"
+   ],
+   "bonds": 2,
+   "targets": 2,
+   "quoted_lines": 0,
+   "url": "companies/air-france-klm.json"
+  },
+  {
+   "id": "aker",
+   "name": "Aker",
+   "countries": [],
+   "bonds": 1,
+   "targets": 0,
+   "quoted_lines": 1,
+   "url": "companies/aker.json"
+  },
+  {
+   "id": "alerion-clean-power-s-p-a",
+   "name": "Alerion Clean Power S.p.A.",
+   "countries": [],
+   "bonds": 2,
+   "targets": 0,
+   "quoted_lines": 2,
+   "url": "companies/alerion-clean-power-s-p-a.json"
+  },
+  {
+   "id": "alliander-n-v",
+   "name": "ALLIANDER N.V.",
+   "countries": [],
+   "bonds": 1,
+   "targets": 0,
+   "quoted_lines": 1,
+   "url": "companies/alliander-n-v.json"
+  },
+  {
+   "id": "alperia-s-p-a",
+   "name": "Alperia S.p.A",
+   "countries": [],
+   "bonds": 1,
+   "targets": 0,
+   "quoted_lines": 1,
+   "url": "companies/alperia-s-p-a.json"
+  },
+  {
+   "id": "astm-s-p-a",
+   "name": "ASTM S.p.A.",
+   "countries": [
+    "Italy"
+   ],
+   "bonds": 3,
+   "targets": 5,
+   "quoted_lines": 0,
+   "url": "companies/astm-s-p-a.json"
+  },
+  {
+   "id": "banque-postale-la",
+   "name": "BANQUE POSTALE (LA)",
+   "countries": [],
+   "bonds": 3,
+   "targets": 0,
+   "quoted_lines": 3,
+   "url": "companies/banque-postale-la.json"
+  },
+  {
+   "id": "bnp-entities",
+   "name": "BNP entities",
+   "countries": [],
+   "bonds": 1,
+   "targets": 0,
+   "quoted_lines": 1,
+   "url": "companies/bnp-entities.json"
+  },
+  {
+   "id": "bonheur-asa",
+   "name": "Bonheur ASA",
+   "countries": [],
+   "bonds": 1,
+   "targets": 0,
+   "quoted_lines": 1,
+   "url": "companies/bonheur-asa.json"
+  },
+  {
+   "id": "caisse-fse-financement-local",
+   "name": "CAISSE FSE FINANCEMENT LOCAL",
+   "countries": [],
+   "bonds": 3,
+   "targets": 0,
+   "quoted_lines": 4,
+   "url": "companies/caisse-fse-financement-local.json"
+  },
+  {
+   "id": "cassa-depositi-e-prestiti",
+   "name": "CASSA DEPOSITI E PRESTITI",
+   "countries": [],
+   "bonds": 1,
+   "targets": 0,
+   "quoted_lines": 1,
+   "url": "companies/cassa-depositi-e-prestiti.json"
+  },
+  {
+   "id": "citigroup",
+   "name": "CITIGROUP",
+   "countries": [],
+   "bonds": 4,
+   "targets": 0,
+   "quoted_lines": 6,
+   "url": "companies/citigroup.json"
+  },
+  {
+   "id": "colruyt",
+   "name": "COLRUYT",
+   "countries": [],
+   "bonds": 1,
+   "targets": 0,
+   "quoted_lines": 1,
+   "url": "companies/colruyt.json"
+  },
+  {
+   "id": "cpi-property-group",
+   "name": "CPI PROPERTY GROUP",
+   "countries": [],
+   "bonds": 1,
+   "targets": 0,
+   "quoted_lines": 1,
+   "url": "companies/cpi-property-group.json"
+  },
+  {
+   "id": "credit-agricole-entities",
+   "name": "Credit Agricole Entities",
+   "countries": [],
+   "bonds": 10,
+   "targets": 0,
+   "quoted_lines": 14,
+   "url": "companies/credit-agricole-entities.json"
+  },
+  {
+   "id": "credito-emiliano",
+   "name": "CREDITO EMILIANO",
+   "countries": [],
+   "bonds": 1,
+   "targets": 0,
+   "quoted_lines": 1,
+   "url": "companies/credito-emiliano.json"
+  },
+  {
+   "id": "eidsiva-energi-as",
+   "name": "Eidsiva Energi AS",
+   "countries": [],
+   "bonds": 1,
+   "targets": 0,
+   "quoted_lines": 1,
+   "url": "companies/eidsiva-energi-as.json"
+  },
+  {
+   "id": "elkem-asa",
+   "name": "Elkem ASA",
+   "countries": [],
+   "bonds": 1,
+   "targets": 0,
+   "quoted_lines": 1,
+   "url": "companies/elkem-asa.json"
+  },
+  {
+   "id": "ellevio-ab",
+   "name": "ELLEVIO AB",
+   "countries": [],
+   "bonds": 4,
+   "targets": 0,
+   "quoted_lines": 4,
+   "url": "companies/ellevio-ab.json"
+  },
+  {
+   "id": "elopak",
+   "name": "Elopak",
+   "countries": [],
+   "bonds": 1,
+   "targets": 0,
+   "quoted_lines": 1,
+   "url": "companies/elopak.json"
+  },
+  {
+   "id": "enel-finance-international",
+   "name": "ENEL FINANCE INTERNATIONAL",
+   "countries": [],
+   "bonds": 2,
+   "targets": 0,
+   "quoted_lines": 4,
+   "url": "companies/enel-finance-international.json"
+  },
+  {
+   "id": "enexis-holding-nv",
+   "name": "ENEXIS HOLDING NV",
+   "countries": [],
+   "bonds": 1,
+   "targets": 0,
+   "quoted_lines": 1,
+   "url": "companies/enexis-holding-nv.json"
+  },
+  {
+   "id": "entra-asa",
+   "name": "Entra ASA",
+   "countries": [],
+   "bonds": 3,
+   "targets": 0,
+   "quoted_lines": 3,
+   "url": "companies/entra-asa.json"
+  },
+  {
+   "id": "eramet",
+   "name": "Eramet",
+   "countries": [
+    "France"
+   ],
+   "bonds": 1,
+   "targets": 2,
+   "quoted_lines": 0,
+   "url": "companies/eramet.json"
+  },
+  {
+   "id": "gek-terna",
+   "name": "GEK TERNA",
+   "countries": [
+    "Greece"
+   ],
+   "bonds": 1,
+   "targets": 1,
+   "quoted_lines": 0,
+   "url": "companies/gek-terna.json"
+  },
+  {
+   "id": "green-storm",
+   "name": "GREEN STORM",
+   "countries": [],
+   "bonds": 2,
+   "targets": 0,
+   "quoted_lines": 3,
+   "url": "companies/green-storm.json"
+  },
+  {
+   "id": "greenalia-s-a",
+   "name": "Greenalia S.A.",
+   "countries": [],
+   "bonds": 1,
+   "targets": 0,
+   "quoted_lines": 1,
+   "url": "companies/greenalia-s-a.json"
+  },
+  {
+   "id": "greenvolt",
+   "name": "GREENVOLT",
+   "countries": [],
+   "bonds": 1,
+   "targets": 0,
+   "quoted_lines": 2,
+   "url": "companies/greenvolt.json"
+  },
+  {
+   "id": "grieg-seafood-asa",
+   "name": "Grieg Seafood ASA",
+   "countries": [],
+   "bonds": 1,
+   "targets": 0,
+   "quoted_lines": 1,
+   "url": "companies/grieg-seafood-asa.json"
+  },
+  {
+   "id": "h-m-finance-b-v",
+   "name": "H&M Finance B.V.",
+   "countries": [
+    "Sweden"
+   ],
+   "bonds": 1,
+   "targets": 3,
+   "quoted_lines": 0,
+   "url": "companies/h-m-finance-b-v.json"
+  },
+  {
+   "id": "hemso-fastighets-ab",
+   "name": "HEMSÖ FASTIGHETS AB",
+   "countries": [],
+   "bonds": 1,
+   "targets": 0,
+   "quoted_lines": 1,
+   "url": "companies/hemso-fastighets-ab.json"
+  },
+  {
+   "id": "hera",
+   "name": "HERA",
+   "countries": [],
+   "bonds": 1,
+   "targets": 0,
+   "quoted_lines": 1,
+   "url": "companies/hera.json"
+  },
+  {
+   "id": "ile-de-france-mobilites",
+   "name": "ILE-DE-FRANCE MOBILITES",
+   "countries": [],
+   "bonds": 2,
+   "targets": 0,
+   "quoted_lines": 3,
+   "url": "companies/ile-de-france-mobilites.json"
+  },
+  {
+   "id": "ing",
+   "name": "ING",
+   "countries": [],
+   "bonds": 3,
+   "targets": 0,
+   "quoted_lines": 4,
+   "url": "companies/ing.json"
+  },
+  {
+   "id": "intesa-sanpaolo",
+   "name": "INTESA SANPAOLO",
+   "countries": [],
+   "bonds": 1,
+   "targets": 0,
+   "quoted_lines": 1,
+   "url": "companies/intesa-sanpaolo.json"
+  },
+  {
+   "id": "iren",
+   "name": "IREN",
+   "countries": [],
+   "bonds": 2,
+   "targets": 0,
+   "quoted_lines": 2,
+   "url": "companies/iren.json"
+  },
+  {
+   "id": "kt21-t2-company-limited",
+   "name": "KT21 T2 COMPANY LIMITED",
+   "countries": [],
+   "bonds": 1,
+   "targets": 0,
+   "quoted_lines": 2,
+   "url": "companies/kt21-t2-company-limited.json"
+  },
+  {
+   "id": "l-oreal",
+   "name": "L'Oréal",
+   "countries": [
+    "France"
+   ],
+   "bonds": 1,
+   "targets": 3,
+   "quoted_lines": 0,
+   "url": "companies/l-oreal.json"
+  },
+  {
+   "id": "legrand",
+   "name": "Legrand",
+   "countries": [
+    "France"
+   ],
+   "bonds": 2,
+   "targets": 5,
+   "quoted_lines": 0,
+   "url": "companies/legrand.json"
+  },
+  {
+   "id": "mediobanca",
+   "name": "MEDIOBANCA",
+   "countries": [],
+   "bonds": 1,
+   "targets": 0,
+   "quoted_lines": 1,
+   "url": "companies/mediobanca.json"
+  },
+  {
+   "id": "mota-engil-sgps-s-a",
+   "name": "Mota-Engil, SGPS, S.A.",
+   "countries": [
+    "Portugal"
+   ],
+   "bonds": 1,
+   "targets": 1,
+   "quoted_lines": 0,
+   "url": "companies/mota-engil-sgps-s-a.json"
+  },
+  {
+   "id": "nge",
+   "name": "NGE",
+   "countries": [],
+   "bonds": 1,
+   "targets": 0,
+   "quoted_lines": 21,
+   "url": "companies/nge.json"
+  },
+  {
+   "id": "nordea",
+   "name": "NORDEA",
+   "countries": [],
+   "bonds": 1,
+   "targets": 0,
+   "quoted_lines": 1,
+   "url": "companies/nordea.json"
+  },
+  {
+   "id": "norsk-hydro-asa",
+   "name": "Norsk Hydro ASA",
+   "countries": [
+    "Norway"
+   ],
+   "bonds": 2,
+   "targets": 4,
+   "quoted_lines": 0,
+   "url": "companies/norsk-hydro-asa.json"
+  },
+  {
+   "id": "norwegian-property-asa",
+   "name": "Norwegian Property ASA",
+   "countries": [],
+   "bonds": 1,
+   "targets": 0,
+   "quoted_lines": 1,
+   "url": "companies/norwegian-property-asa.json"
+  },
+  {
+   "id": "nrc-group-asa",
+   "name": "NRC GROUP ASA",
+   "countries": [],
+   "bonds": 1,
+   "targets": 0,
+   "quoted_lines": 1,
+   "url": "companies/nrc-group-asa.json"
+  },
+  {
+   "id": "odfjell-se",
+   "name": "Odfjell SE",
+   "countries": [
+    "Norway"
+   ],
+   "bonds": 1,
+   "targets": 1,
+   "quoted_lines": 0,
+   "url": "companies/odfjell-se.json"
+  },
+  {
+   "id": "op-corporate-bank",
+   "name": "OP CORPORATE BANK",
+   "countries": [],
+   "bonds": 1,
+   "targets": 0,
+   "quoted_lines": 1,
+   "url": "companies/op-corporate-bank.json"
+  },
+  {
+   "id": "ovs-s-p-a",
+   "name": "OVS S.p.A.",
+   "countries": [
+    "Italy"
+   ],
+   "bonds": 1,
+   "targets": 4,
+   "quoted_lines": 0,
+   "url": "companies/ovs-s-p-a.json"
+  },
+  {
+   "id": "pandora-a-s",
+   "name": "Pandora A/S",
+   "countries": [
+    "Denmark"
+   ],
+   "bonds": 2,
+   "targets": 5,
+   "quoted_lines": 0,
+   "url": "companies/pandora-a-s.json"
+  },
+  {
+   "id": "pernod-ricard",
+   "name": "Pernod Ricard",
+   "countries": [
+    "France"
+   ],
+   "bonds": 3,
+   "targets": 8,
+   "quoted_lines": 0,
+   "url": "companies/pernod-ricard.json"
+  },
+  {
+   "id": "posten-bring-as",
+   "name": "Posten Bring AS",
+   "countries": [],
+   "bonds": 2,
+   "targets": 0,
+   "quoted_lines": 3,
+   "url": "companies/posten-bring-as.json"
+  },
+  {
+   "id": "postnl",
+   "name": "POSTNL",
+   "countries": [],
+   "bonds": 1,
+   "targets": 0,
+   "quoted_lines": 2,
+   "url": "companies/postnl.json"
+  },
+  {
+   "id": "prodea",
+   "name": "PRODEA",
+   "countries": [],
+   "bonds": 1,
+   "targets": 0,
+   "quoted_lines": 1,
+   "url": "companies/prodea.json"
+  },
+  {
+   "id": "rikshem-ab",
+   "name": "RIKSHEM AB",
+   "countries": [],
+   "bonds": 1,
+   "targets": 0,
+   "quoted_lines": 1,
+   "url": "companies/rikshem-ab.json"
+  },
+  {
+   "id": "rte",
+   "name": "RTE",
+   "countries": [],
+   "bonds": 1,
+   "targets": 0,
+   "quoted_lines": 1,
+   "url": "companies/rte.json"
+  },
+  {
+   "id": "salmar-asa",
+   "name": "SalMar ASA",
+   "countries": [],
+   "bonds": 3,
+   "targets": 0,
+   "quoted_lines": 3,
+   "url": "companies/salmar-asa.json"
+  },
+  {
+   "id": "sbab-bank-ab",
+   "name": "SBAB BANK AB",
+   "countries": [],
+   "bonds": 3,
+   "targets": 0,
+   "quoted_lines": 3,
+   "url": "companies/sbab-bank-ab.json"
+  },
+  {
+   "id": "schneider-electric-se",
+   "name": "Schneider Electric SE",
+   "countries": [
+    "France"
+   ],
+   "bonds": 1,
+   "targets": 1,
+   "quoted_lines": 0,
+   "url": "companies/schneider-electric-se.json"
+  },
+  {
+   "id": "snam-s-p-a",
+   "name": "Snam S.p.A.",
+   "countries": [
+    "Italy"
+   ],
+   "bonds": 2,
+   "targets": 3,
+   "quoted_lines": 0,
+   "url": "companies/snam-s-p-a.json"
+  },
+  {
+   "id": "sncf",
+   "name": "SNCF",
+   "countries": [],
+   "bonds": 1,
+   "targets": 0,
+   "quoted_lines": 3,
+   "url": "companies/sncf.json"
+  },
+  {
+   "id": "statnett-sf",
+   "name": "STATNETT SF",
+   "countries": [],
+   "bonds": 1,
+   "targets": 0,
+   "quoted_lines": 1,
+   "url": "companies/statnett-sf.json"
+  },
+  {
+   "id": "stellantis",
+   "name": "STELLANTIS",
+   "countries": [],
+   "bonds": 1,
+   "targets": 0,
+   "quoted_lines": 1,
+   "url": "companies/stellantis.json"
+  },
+  {
+   "id": "telecom-italia-capital",
+   "name": "TELECOM ITALIA CAPITAL",
+   "countries": [],
+   "bonds": 1,
+   "targets": 0,
+   "quoted_lines": 1,
+   "url": "companies/telecom-italia-capital.json"
+  },
+  {
+   "id": "telefonaktiebolaget-lm-ericsson",
+   "name": "Telefonaktiebolaget LM Ericsson",
+   "countries": [],
+   "bonds": 2,
+   "targets": 0,
+   "quoted_lines": 2,
+   "url": "companies/telefonaktiebolaget-lm-ericsson.json"
+  },
+  {
+   "id": "telefonica",
+   "name": "TELEFONICA",
+   "countries": [],
+   "bonds": 2,
+   "targets": 0,
+   "quoted_lines": 2,
+   "url": "companies/telefonica.json"
+  },
+  {
+   "id": "tennet-holding-b-v",
+   "name": "TENNET HOLDING B.V.",
+   "countries": [],
+   "bonds": 2,
+   "targets": 0,
+   "quoted_lines": 2,
+   "url": "companies/tennet-holding-b-v.json"
+  },
+  {
+   "id": "terna-s-p-a",
+   "name": "TERNA S.p.A.",
+   "countries": [],
+   "bonds": 1,
+   "targets": 0,
+   "quoted_lines": 2,
+   "url": "companies/terna-s-p-a.json"
+  },
+  {
+   "id": "tomra-systems-asa",
+   "name": "Tomra Systems ASA",
+   "countries": [],
+   "bonds": 2,
+   "targets": 0,
+   "quoted_lines": 2,
+   "url": "companies/tomra-systems-asa.json"
+  },
+  {
+   "id": "turkiye-vakiflar-bankasi-t-a-o",
+   "name": "TURKIYE VAKIFLAR BANKASI T.A.O",
+   "countries": [],
+   "bonds": 1,
+   "targets": 0,
+   "quoted_lines": 1,
+   "url": "companies/turkiye-vakiflar-bankasi-t-a-o.json"
+  },
+  {
+   "id": "vasakronan-ab",
+   "name": "Vasakronan AB",
+   "countries": [],
+   "bonds": 3,
+   "targets": 0,
+   "quoted_lines": 6,
+   "url": "companies/vasakronan-ab.json"
+  },
+  {
+   "id": "verallia",
+   "name": "Verallia",
+   "countries": [
+    "France"
+   ],
+   "bonds": 2,
+   "targets": 4,
+   "quoted_lines": 0,
+   "url": "companies/verallia.json"
+  },
+  {
+   "id": "wallenius-wilhelmsen-asa",
+   "name": "Wallenius Wilhelmsen ASA",
+   "countries": [
+    "Norway"
+   ],
+   "bonds": 1,
+   "targets": 1,
+   "quoted_lines": 0,
+   "url": "companies/wallenius-wilhelmsen-asa.json"
+  },
+  {
+   "id": "webuild-s-p-a",
+   "name": "Webuild S.p.A.",
+   "countries": [
+    "Italy"
+   ],
+   "bonds": 1,
+   "targets": 1,
+   "quoted_lines": 0,
+   "url": "companies/webuild-s-p-a.json"
+  },
+  {
+   "id": "yara",
+   "name": "Yara",
+   "countries": [],
+   "bonds": 2,
+   "targets": 0,
+   "quoted_lines": 2,
+   "url": "companies/yara.json"
+  }
+ ]
+}

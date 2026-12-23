@@ -1,0 +1,103 @@
+{
+ "version": 1,
+ "licence": "Project data: CC BY 4.0, cite Ismet Alp Ceylan, Open Promise Ledger, https://openpromise.org. Quotes from issuer documents stay with their rights holders. Company profile data from GLEIF and Wikidata is CC0; chief executive names were looked up on company websites, each with its source.",
+ "status_note": "Statuses are published with Release 2027.1, planned for 18 January 2027, after issuers have had 15 working days to reply.",
+ "profile_note": "Company profiles are outside data from GLEIF, Wikidata and, for chief executive names, company websites. They are not part of the Ledger's records and the editor has not checked them. Employee counts and names can be out of date, and a count can cover the parent company only or the whole group. A profile describes the legal entity named in legal_name, which can be a subsidiary of the company.",
+ "ai_read_note": "Wording quoted from the documents of each bond, with document and page. Only documents in the ESMA prospectus register that name the ISIN, or the base prospectus its final terms refer to (field basis). Two AI readings agree on the substance of each line; the quote is from one of them and was found on the page by a script. The documents can say more than is quoted. Not checked by the editor. No statuses.",
+ "id": "agence-france-locale",
+ "name": "AGENCE FRANCE LOCALE",
+ "countries": [],
+ "profile": {
+  "lei": "969500NMI4UP00IO8G47",
+  "legal_name": "AGENCE FRANCE LOCALE",
+  "summary": null,
+  "headquarters": {
+   "city": "LYON",
+   "country_code": "FR",
+   "source": "https://search.gleif.org/#/record/969500NMI4UP00IO8G47"
+  },
+  "sector": null,
+  "website": {
+   "url": "http://www.agence-france-locale.fr",
+   "source": "https://www.wikidata.org/wiki/Q22976644"
+  },
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "summary_of_promises": {
+  "bonds": 2,
+  "targets": 0,
+  "quoted_lines": 4
+ },
+ "bonds": [
+  {
+   "isin": "FR0014007RX5",
+   "company_id": "agence-france-locale",
+   "issuer": "AGENCE FRANCE LOCALE",
+   "type": "Sustainability bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "Un montant équivalent au produit net issu de l'émission d’Obligations Durables sera exclusivement utilisé pour financer ou refinancer, en tout en ou partie, les dépenses éligibles qui relèvent des Catégories Eligibles",
+     "document": "Final terms, ESMA prospectus register, file 17625673",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=17625673&checksum=47ac86b098d181b28e07382eab5bcb0e",
+     "page": "8"
+    }
+   ],
+   "issue_date": "",
+   "maturity_date": ""
+  },
+  {
+   "isin": "FR001401AN14",
+   "company_id": "agence-france-locale",
+   "issuer": "AGENCE FRANCE LOCALE",
+   "type": "Sustainability bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "Un montant équivalent au produit net issu de l’émission des Titres sera exclusivement utilisé pour financer ou refinancer, en tout en ou partie, les dépenses éligibles qui relèvent des Catégories Eligibles",
+     "document": "Final terms, ESMA prospectus register, file 51894013",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=51894013&checksum=0ff74cfc4d2ecd0de632653d4831a447",
+     "page": "9"
+    },
+    {
+     "subject": "External review",
+     "basis": "base prospectus the final terms refer to, per the readings",
+     "observation_date": "",
+     "quote": "L'Emetteur rend public sur son site internet le rapport annuel exprimant une assurance modérée ou raisonnable, fourni par son commissaire aux comptes externe ou par tout autre organisme indépendant qu’il aura mandaté.",
+     "document": "Base prospectus, ESMA prospectus register, file 50841517",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=50841517&checksum=d32b71d22fed2cb6eba7a160c5e81e15",
+     "page": "135"
+    },
+    {
+     "subject": "Report on impact",
+     "basis": "base prospectus the final terms refer to, per the readings",
+     "observation_date": "",
+     "quote": "L'AFL produit un reporting d'affectation et d'impact au moins une fois par an, jusqu’à la maturité des Obligations Durables.",
+     "document": "Base prospectus, ESMA prospectus register, file 50841517",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=50841517&checksum=d32b71d22fed2cb6eba7a160c5e81e15",
+     "page": "135"
+    }
+   ],
+   "issue_date": "",
+   "maturity_date": ""
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data API | Open Promise Ledger</title>
+<meta name="description" content="The Open Promise Ledger data as plain JSON files that other apps can read.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://openpromise.org/api/">
+<link rel="stylesheet" href="../css/site.css?v=20261221b">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<script src="../js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+ <div class="mast-top"><div class="wrap">
+  <p class="draft-note"><strong>Draft.</strong> Two student editors, not yet independent. No records published yet.</p>
+ </div></div>
+ <div class="wrap mast-row">
+  <a class="brand" href="../index.html"><svg class="brand-mark" aria-hidden="true" width="56" height="56" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="3"><circle cx="100" cy="100" r="92" stroke-width="5.5"/><ellipse cx="100" cy="100" rx="31" ry="92"/><ellipse cx="100" cy="100" rx="64" ry="92"/><path d="M100 8v184M8 100h184M20.5 54Q100 40 179.5 54M20.5 146Q100 160 179.5 146"/></svg><span class="brand-text"><span class="brand-name">Open Promise</span> <span class="brand-sub">Ledger</span></span></a>
+  <nav class="site-nav" aria-label="Main"><ul><li><a href="../index.html">Home</a></li><li><a href="../bonds.html">Bonds</a></li><li><a href="../method.html">Method</a></li><li><a href="../faq.html">Questions</a></li><li><a href="../updates.html">Updates</a></li><li><a href="../about.html">Who makes this</a></li><li><a href="../contact.html">Corrections and contact</a></li></ul></nav>
+ </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../index.html">Home</a></li><li aria-current="page">Data API</li></ol></nav>
+<h1>Data API</h1>
+<p>Plain JSON files that any app can read. No key and no sign-up. They hold what this site already lists, plus company profiles. No statuses: those come with Release 2027.1.</p>
+<h2>Files</h2>
+<ul>
+<li><a href="v1/index.json">v1/index.json</a>: what is in this version</li>
+<li><a href="v1/companies.json">v1/companies.json</a>: every company, with counts</li>
+<li>v1/companies/{id}.json: one company with its profile, bonds and promises, for example <a href="v1/companies/a2a-s-p-a.json">v1/companies/a2a-s-p-a.json</a></li>
+<li>v1/bonds/{isin}.json: one bond, for example <a href="v1/bonds/XS2364001078.json">v1/bonds/XS2364001078.json</a></li>
+<li><a href="v1/all.json">v1/all.json</a>: everything in one file, to ship inside an app that works offline</li>
+<li><a href="v1/companies.csv" download>v1/companies.csv</a>: one row per company</li>
+</ul>
+<h2>What to keep in mind</h2>
+<p>Each bond says how it was read. Bonds marked <code>"checked_by_editor": false</code> were read by an AI system and have not been checked by the editor. On the other bonds that field is <code>null</code>: not stated. <code>country</code> is the country of the reporting entity and is <code>null</code> for AI-read bonds. Elsewhere, <code>null</code> means the Ledger has no value.</p>
+<p>Company profiles are outside data from <a href="https://www.gleif.org">GLEIF</a>, <a href="https://www.wikidata.org">Wikidata</a> and, for chief executive names, company websites. They are not part of the Ledger's records and have not been checked. Employee counts and names can be out of date, and a count can cover the parent company only or the whole group. Not every company has a profile. A chief executive is named only where the name was looked up on the company's own website, with the date. A profile describes the legal entity named in it, which can be a subsidiary.</p>
+<h2>Licence</h2>
+<p>Project data: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Quotes from issuer documents stay with their rights holders. GLEIF and Wikidata data: CC0. Chief executive names were looked up on company websites, each with its source.</p>
+</div>
+</main>
+<footer class="site-footer">
+ <div class="wrap">
+  <p class="foot-rule">The Ledger does not rate, score or rank issuers or instruments, and does not propose or suggest any investment decision.</p>
+  <dl class="foot-fields">
+   <div><dt>Licence</dt><dd>Text and data: <a href="https://github.com/alpsrepos/open-promise-ledger/blob/main/LICENSE-DATA.md">CC BY 4.0</a>. Code: <a href="https://github.com/alpsrepos/open-promise-ledger/blob/main/LICENSE">MIT</a>. Quotes from issuer documents stay with their rights holders.</dd></div>
+   <div><dt>Method</dt><dd><a href="../downloads/Open-Promise-Ledger-Method-1.0.pdf">Method 1.0 (PDF)</a>. <a href="https://doi.org/10.5281/zenodo.24626289">Registered protocol</a>, DOI <span class="mono">10.5281/zenodo.24626289</span>.</dd></div>
+   <div><dt>Citing</dt><dd><a href="../faq.html#cite">How do I cite the Ledger?</a></dd></div>
+   <div><dt>Source</dt><dd><a href="https://github.com/alpsrepos/open-promise-ledger">Source on GitHub</a></dd></div>
+   <div><dt>Contact</dt><dd><a href="mailto:editor@openpromise.org">editor@openpromise.org</a>. <a href="../contact.html">Report an error</a>.</dd></div>
+  </dl>
+ </div>
+</footer>
+</body>
+</html>

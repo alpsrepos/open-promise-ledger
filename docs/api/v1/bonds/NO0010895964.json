@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "licence": "Project data: CC BY 4.0, cite Ismet Alp Ceylan, Open Promise Ledger, https://openpromise.org. Quotes from issuer documents stay with their rights holders. Company profile data from GLEIF and Wikidata is CC0; chief executive names were looked up on company websites, each with its source.",
+ "status_note": "Statuses are published with Release 2027.1, planned for 18 January 2027, after issuers have had 15 working days to reply.",
+ "profile_note": "Company profiles are outside data from GLEIF, Wikidata and, for chief executive names, company websites. They are not part of the Ledger's records and the editor has not checked them. Employee counts and names can be out of date, and a count can cover the parent company only or the whole group. A profile describes the legal entity named in legal_name, which can be a subsidiary of the company.",
+ "ai_read_note": "Wording quoted from the documents of each bond, with document and page. Only documents in the ESMA prospectus register that name the ISIN, or the base prospectus its final terms refer to (field basis). Two AI readings agree on the substance of each line; the quote is from one of them and was found on the page by a script. The documents can say more than is quoted. Not checked by the editor. No statuses.",
+ "isin": "NO0010895964",
+ "company_id": "entra-asa",
+ "issuer": "Entra ASA",
+ "type": "Green bond",
+ "country": null,
+ "stage": "Read by an AI system; not yet checked by the editor",
+ "read_by": "AI system",
+ "checked_by_editor": false,
+ "status": null,
+ "targets": [],
+ "quoted_lines": [
+  {
+   "subject": "Allocation of the proceeds",
+   "basis": "document names the ISIN",
+   "observation_date": "",
+   "quote": "The purpose of the issue is financing of Eligible Projects as defined in and otherwise in accordance with the Issuer’s Green Bonds Framework.",
+   "document": "Final terms, ESMA prospectus register, file 16470884",
+   "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=16470884&checksum=057d2dc5994a7cfe7ca538795ad95ed5",
+   "page": "10"
+  }
+ ],
+ "issue_date": "2020-10-21",
+ "maturity_date": "2028-04-21"
+}

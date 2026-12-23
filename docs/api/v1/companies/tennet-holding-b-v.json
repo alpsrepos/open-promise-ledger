@@ -1,0 +1,93 @@
+{
+ "version": 1,
+ "licence": "Project data: CC BY 4.0, cite Ismet Alp Ceylan, Open Promise Ledger, https://openpromise.org. Quotes from issuer documents stay with their rights holders. Company profile data from GLEIF and Wikidata is CC0; chief executive names were looked up on company websites, each with its source.",
+ "status_note": "Statuses are published with Release 2027.1, planned for 18 January 2027, after issuers have had 15 working days to reply.",
+ "profile_note": "Company profiles are outside data from GLEIF, Wikidata and, for chief executive names, company websites. They are not part of the Ledger's records and the editor has not checked them. Employee counts and names can be out of date, and a count can cover the parent company only or the whole group. A profile describes the legal entity named in legal_name, which can be a subsidiary of the company.",
+ "ai_read_note": "Wording quoted from the documents of each bond, with document and page. Only documents in the ESMA prospectus register that name the ISIN, or the base prospectus its final terms refer to (field basis). Two AI readings agree on the substance of each line; the quote is from one of them and was found on the page by a script. The documents can say more than is quoted. Not checked by the editor. No statuses.",
+ "id": "tennet-holding-b-v",
+ "name": "TENNET HOLDING B.V.",
+ "countries": [],
+ "profile": {
+  "lei": "724500LTUWK3JQG63903",
+  "legal_name": "TenneT Holding B.V.",
+  "summary": {
+   "text": "holding company of transmission system operators",
+   "source": "https://www.wikidata.org/wiki/Q1127569"
+  },
+  "headquarters": {
+   "city": "Arnhem",
+   "country_code": "NL",
+   "source": "https://search.gleif.org/#/record/724500LTUWK3JQG63903"
+  },
+  "sector": {
+   "names": [
+    "electric power industry"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q1127569"
+  },
+  "website": {
+   "url": "https://www.tennet.eu/",
+   "source": "https://www.wikidata.org/wiki/Q1127569"
+  },
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "summary_of_promises": {
+  "bonds": 2,
+  "targets": 0,
+  "quoted_lines": 2
+ },
+ "bonds": [
+  {
+   "isin": "XS2783604742",
+   "company_id": "tennet-holding-b-v",
+   "issuer": "TENNET HOLDING B.V.",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "External review",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The report will be reviewed by a second-party opinion consultant or with limited assurance by an independent auditor.",
+     "document": "Prospectus, ESMA prospectus register, file 32179448",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=32179448&checksum=486fc19b81d12ab6af6ed996ec549cbf",
+     "page": "129"
+    }
+   ],
+   "issue_date": "2024-03-21",
+   "maturity_date": ""
+  },
+  {
+   "isin": "XS2783649176",
+   "company_id": "tennet-holding-b-v",
+   "issuer": "TENNET HOLDING B.V.",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "External review",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The report will be reviewed by a second-party opinion consultant or with limited assurance by an independent auditor.",
+     "document": "Prospectus, ESMA prospectus register, file 32179448",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=32179448&checksum=486fc19b81d12ab6af6ed996ec549cbf",
+     "page": "129"
+    }
+   ],
+   "issue_date": "2024-03-21",
+   "maturity_date": ""
+  }
+ ]
+}

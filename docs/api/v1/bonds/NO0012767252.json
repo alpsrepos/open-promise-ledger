@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "licence": "Project data: CC BY 4.0, cite Ismet Alp Ceylan, Open Promise Ledger, https://openpromise.org. Quotes from issuer documents stay with their rights holders. Company profile data from GLEIF and Wikidata is CC0; chief executive names were looked up on company websites, each with its source.",
+ "status_note": "Statuses are published with Release 2027.1, planned for 18 January 2027, after issuers have had 15 working days to reply.",
+ "profile_note": "Company profiles are outside data from GLEIF, Wikidata and, for chief executive names, company websites. They are not part of the Ledger's records and the editor has not checked them. Employee counts and names can be out of date, and a count can cover the parent company only or the whole group. A profile describes the legal entity named in legal_name, which can be a subsidiary of the company.",
+ "ai_read_note": "Wording quoted from the documents of each bond, with document and page. Only documents in the ESMA prospectus register that name the ISIN, or the base prospectus its final terms refer to (field basis). Two AI readings agree on the substance of each line; the quote is from one of them and was found on the page by a script. The documents can say more than is quoted. Not checked by the editor. No statuses.",
+ "isin": "NO0012767252",
+ "company_id": "norsk-hydro-asa",
+ "issuer": "Norsk Hydro ASA",
+ "type": "Sustainability-linked bond",
+ "country": "Norway",
+ "issue_date": null,
+ "maturity_date": null,
+ "stage": "Recorded; issuer notice sent 2 December 2026",
+ "read_by": "Phase 1 records",
+ "checked_by_editor": null,
+ "status": null,
+ "targets": [
+  {
+   "measure": "Post-consumer scrap recycling capacity",
+   "observation_date": "2025-12-31"
+  },
+  {
+   "measure": "Scope 1 and 2 emissions",
+   "observation_date": "2025-12-31"
+  }
+ ],
+ "quoted_lines": []
+}

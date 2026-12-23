@@ -1,0 +1,1722 @@
+{
+ "A2A S.p.A.": {
+  "lei": "81560076E3944316DB24",
+  "legal_name": "A2A S.P.A.",
+  "summary": {
+   "text": "Italian utility company",
+   "source": "https://www.wikidata.org/wiki/Q279978"
+  },
+  "headquarters": {
+   "city": "BRESCIA",
+   "country_code": "IT",
+   "source": "https://search.gleif.org/#/record/81560076E3944316DB24"
+  },
+  "sector": {
+   "names": [
+    "energy industry",
+    "mobility industry",
+    "waste management industry"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q279978"
+  },
+  "website": {
+   "url": "https://www.gruppoa2a.it/",
+   "source": "https://www.wikidata.org/wiki/Q279978"
+  },
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "ABN AMRO BANK": {
+  "lei": "BFXS5XCH7N0Y05NIXW11",
+  "legal_name": "ABN AMRO Bank N.V.",
+  "summary": {
+   "text": "Dutch bank",
+   "source": "https://www.wikidata.org/wiki/Q287471"
+  },
+  "headquarters": {
+   "city": "Amsterdam",
+   "country_code": "NL",
+   "source": "https://search.gleif.org/#/record/BFXS5XCH7N0Y05NIXW11"
+  },
+  "sector": {
+   "names": [
+    "economics of banking",
+    "financial sector",
+    "financial services"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q287471"
+  },
+  "website": {
+   "url": "http://www.abnamro.com/",
+   "source": "https://www.wikidata.org/wiki/Q287471"
+  },
+  "employees": {
+   "count": 20872,
+   "as_of": "2023-12-31",
+   "source": "https://www.wikidata.org/wiki/Q287471"
+  },
+  "ceo": {
+   "name": "Marguerite Bérard",
+   "source": "https://www.abnamro.com/en/news/decisions-agm-2025-marguerite-berard-appointed-ceo-capital-markets-day-in",
+   "checked": "2026-12-23"
+  },
+  "retrieved": "2026-12-23"
+ },
+ "AGENCE FRANCE LOCALE": {
+  "lei": "969500NMI4UP00IO8G47",
+  "legal_name": "AGENCE FRANCE LOCALE",
+  "summary": null,
+  "headquarters": {
+   "city": "LYON",
+   "country_code": "FR",
+   "source": "https://search.gleif.org/#/record/969500NMI4UP00IO8G47"
+  },
+  "sector": null,
+  "website": {
+   "url": "http://www.agence-france-locale.fr",
+   "source": "https://www.wikidata.org/wiki/Q22976644"
+  },
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "AGENCE FSE DE DEVELOPPEMENT": {
+  "lei": "9695008K5N8MKIT4XJ91",
+  "legal_name": "AGENCE FRANCAISE DE DEVELOPPEMENT",
+  "summary": {
+   "text": "international-development financial agency of the French Government",
+   "source": "https://www.wikidata.org/wiki/Q2826643"
+  },
+  "headquarters": {
+   "city": "PARIS",
+   "country_code": "FR",
+   "source": "https://search.gleif.org/#/record/9695008K5N8MKIT4XJ91"
+  },
+  "sector": {
+   "names": [
+    "official development assistance"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q2826643"
+  },
+  "website": {
+   "url": "https://www.afd.fr/en",
+   "source": "https://www.wikidata.org/wiki/Q2826643"
+  },
+  "employees": null,
+  "ceo": {
+   "name": "Christophe Lecourtier",
+   "source": "https://www.afd.fr/en/profiles/christophe-lecourtier",
+   "checked": "2026-12-23"
+  },
+  "retrieved": "2026-12-23"
+ },
+ "ALLIANDER N.V.": {
+  "lei": "724500XBZ9QOPTI11U82",
+  "legal_name": "Alliander N.V.",
+  "summary": {
+   "text": "Dutch utility company",
+   "source": "https://www.wikidata.org/wiki/Q2656614"
+  },
+  "headquarters": {
+   "city": "Arnhem",
+   "country_code": "NL",
+   "source": "https://search.gleif.org/#/record/724500XBZ9QOPTI11U82"
+  },
+  "sector": null,
+  "website": {
+   "url": "https://www.alliander.com/",
+   "source": "https://www.wikidata.org/wiki/Q2656614"
+  },
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "ASTM S.p.A.": {
+  "lei": "8156003F2286CFA55E20",
+  "legal_name": "ASTM S.P.A.",
+  "summary": null,
+  "headquarters": {
+   "city": "TORINO",
+   "country_code": "IT",
+   "source": "https://search.gleif.org/#/record/8156003F2286CFA55E20"
+  },
+  "sector": null,
+  "website": null,
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "Accor": {
+  "lei": "969500QZC2Q0TK11NV07",
+  "legal_name": "ACCOR",
+  "summary": {
+   "text": "French hotel group",
+   "source": "https://www.wikidata.org/wiki/Q212599"
+  },
+  "headquarters": {
+   "city": "ISSY LES MOULINEAUX",
+   "country_code": "FR",
+   "source": "https://search.gleif.org/#/record/969500QZC2Q0TK11NV07"
+  },
+  "sector": {
+   "names": [
+    "hospitality industry"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q212599"
+  },
+  "website": {
+   "url": "https://all.accor.com/",
+   "source": "https://www.wikidata.org/wiki/Q212599"
+  },
+  "employees": {
+   "count": 19198,
+   "as_of": "2023-01-01",
+   "source": "https://www.wikidata.org/wiki/Q212599"
+  },
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "Air France-KLM": {
+  "lei": "969500AQW31GYO8JZD66",
+  "legal_name": "AIR FRANCE - KLM",
+  "summary": {
+   "text": "airline holding company in Europe",
+   "source": "https://www.wikidata.org/wiki/Q407237"
+  },
+  "headquarters": {
+   "city": "PARIS",
+   "country_code": "FR",
+   "source": "https://search.gleif.org/#/record/969500AQW31GYO8JZD66"
+  },
+  "sector": {
+   "names": [
+    "holding company activities"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q407237"
+  },
+  "website": {
+   "url": "http://www.airfranceklm.com",
+   "source": "https://www.wikidata.org/wiki/Q407237"
+  },
+  "employees": {
+   "count": 80730,
+   "as_of": "2024-01-01",
+   "source": "https://www.wikidata.org/wiki/Q407237"
+  },
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "Aker": {
+  "lei": "549300SX4Z9T612Q0N59",
+  "legal_name": "AKER HORIZONS ASA",
+  "summary": null,
+  "headquarters": {
+   "city": "Fornebu",
+   "country_code": "NO",
+   "source": "https://search.gleif.org/#/record/549300SX4Z9T612Q0N59"
+  },
+  "sector": null,
+  "website": null,
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "Alerion Clean Power S.p.A.": {
+  "lei": "81560090173FFC67B069",
+  "legal_name": "ALERION CLEAN POWER S.P.A. IN FORMA ABBREVIATA ALERION S.P.A.",
+  "summary": null,
+  "headquarters": {
+   "city": "MILANO",
+   "country_code": "IT",
+   "source": "https://search.gleif.org/#/record/81560090173FFC67B069"
+  },
+  "sector": null,
+  "website": null,
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "Alperia S.p.A": {
+  "lei": "815600117D7977461B75",
+  "legal_name": "ALPERIA SPA",
+  "summary": null,
+  "headquarters": {
+   "city": "BOLZANO",
+   "country_code": "IT",
+   "source": "https://search.gleif.org/#/record/815600117D7977461B75"
+  },
+  "sector": null,
+  "website": null,
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "Bonheur ASA": {
+  "lei": "213800HOQE1B34SUA323",
+  "legal_name": "Bonheur ASA",
+  "summary": null,
+  "headquarters": {
+   "city": "OSLO",
+   "country_code": "NO",
+   "source": "https://search.gleif.org/#/record/213800HOQE1B34SUA323"
+  },
+  "sector": null,
+  "website": null,
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "CAISSE FSE FINANCEMENT LOCAL": {
+  "lei": "549300E6W08778I4OW85",
+  "legal_name": "CAISSE FRANCAISE DE FINANCEMENT LOCAL",
+  "summary": null,
+  "headquarters": {
+   "city": "PARIS",
+   "country_code": "FR",
+   "source": "https://search.gleif.org/#/record/549300E6W08778I4OW85"
+  },
+  "sector": null,
+  "website": {
+   "url": "https://caissefrancaisedefinancementlocal.fr/",
+   "source": "https://www.wikidata.org/wiki/Q110022395"
+  },
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "CASSA DEPOSITI E PRESTITI": {
+  "lei": "81560029E2CE4D14F425",
+  "legal_name": "\"CASSA DEPOSITI E PRESTITI SOCIETA' PER AZIONI\" (DENOMINATA ANCHE : \"CDP S.P.A.)",
+  "summary": null,
+  "headquarters": {
+   "city": "ROMA",
+   "country_code": "IT",
+   "source": "https://search.gleif.org/#/record/81560029E2CE4D14F425"
+  },
+  "sector": null,
+  "website": null,
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "COLRUYT": {
+  "lei": "5493000O0NZ1BCXO8K39",
+  "legal_name": "Colruyt Group",
+  "summary": {
+   "text": "Belgian company",
+   "source": "https://www.wikidata.org/wiki/Q1111963"
+  },
+  "headquarters": {
+   "city": "Halle",
+   "country_code": "BE",
+   "source": "https://search.gleif.org/#/record/5493000O0NZ1BCXO8K39"
+  },
+  "sector": {
+   "names": [
+    "retail sale in non-specialised stores with food, beverages or tobacco predominating"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q1111963"
+  },
+  "website": {
+   "url": "https://www.colruytgroup.com/",
+   "source": "https://www.wikidata.org/wiki/Q1111963"
+  },
+  "employees": {
+   "count": 29956,
+   "as_of": "2026-03-31",
+   "source": "https://www.wikidata.org/wiki/Q1111963"
+  },
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "CPI PROPERTY GROUP": {
+  "lei": "222100CO2ZOTEPGJO223",
+  "legal_name": "CPI PROPERTY GROUP",
+  "summary": {
+   "text": "real estate Company",
+   "source": "https://www.wikidata.org/wiki/Q25051733"
+  },
+  "headquarters": {
+   "city": "LUXEMBOURG",
+   "country_code": "LU",
+   "source": "https://search.gleif.org/#/record/222100CO2ZOTEPGJO223"
+  },
+  "sector": {
+   "names": [
+    "real estate developer"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q25051733"
+  },
+  "website": {
+   "url": "http://cpipg.com/",
+   "source": "https://www.wikidata.org/wiki/Q25051733"
+  },
+  "employees": {
+   "count": 4243,
+   "as_of": "2023-12-31",
+   "source": "https://www.wikidata.org/wiki/Q25051733"
+  },
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "CREDITO EMILIANO": {
+  "lei": "8156004B244AA70DE787",
+  "legal_name": "CREDITO EMILIANO S.P.A. ABBREVIABILE IN CREDEMBANCA E IN CREDEM",
+  "summary": null,
+  "headquarters": {
+   "city": "REGGIO EMILIA",
+   "country_code": "IT",
+   "source": "https://search.gleif.org/#/record/8156004B244AA70DE787"
+  },
+  "sector": null,
+  "website": null,
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "ELLEVIO AB": {
+  "lei": "635400VVAMAJWNK9IT79",
+  "legal_name": "Ellevio AB",
+  "summary": null,
+  "headquarters": {
+   "city": "Stockholm",
+   "country_code": "SE",
+   "source": "https://search.gleif.org/#/record/635400VVAMAJWNK9IT79"
+  },
+  "sector": null,
+  "website": null,
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "ENEL FINANCE INTERNATIONAL": {
+  "lei": "0YQH6LCEF474UTUV4B96",
+  "legal_name": "ENEL FINANCE INTERNATIONAL N.V.",
+  "summary": null,
+  "headquarters": {
+   "city": "Amsterdam",
+   "country_code": "NL",
+   "source": "https://search.gleif.org/#/record/0YQH6LCEF474UTUV4B96"
+  },
+  "sector": null,
+  "website": null,
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "ENEXIS HOLDING NV": {
+  "lei": "7245009Q5867Q0YC9Q13",
+  "legal_name": "Enexis Holding N.V.",
+  "summary": null,
+  "headquarters": {
+   "city": "'s-Hertogenbosch",
+   "country_code": "NL",
+   "source": "https://search.gleif.org/#/record/7245009Q5867Q0YC9Q13"
+  },
+  "sector": null,
+  "website": null,
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "Eidsiva Energi AS": {
+  "lei": "5967007LIEEXZXJJIO72",
+  "legal_name": "EIDSIVA ENERGI AS",
+  "summary": {
+   "text": "Norwegian energy and ISP company",
+   "source": "https://www.wikidata.org/wiki/Q5348829"
+  },
+  "headquarters": {
+   "city": "HAMAR",
+   "country_code": "NO",
+   "source": "https://search.gleif.org/#/record/5967007LIEEXZXJJIO72"
+  },
+  "sector": {
+   "names": [
+    "district heating",
+    "internet service provider"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q5348829"
+  },
+  "website": {
+   "url": "http://www.eidsiva.no/",
+   "source": "https://www.wikidata.org/wiki/Q5348829"
+  },
+  "employees": {
+   "count": 101,
+   "as_of": "2026-01-01",
+   "source": "https://www.wikidata.org/wiki/Q5348829"
+  },
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "Elkem ASA": {
+  "lei": "549300CVBE06T0SH6T76",
+  "legal_name": "ELKEM ASA",
+  "summary": {
+   "text": "company",
+   "source": "https://www.wikidata.org/wiki/Q1331615"
+  },
+  "headquarters": {
+   "city": "OSLO",
+   "country_code": "NO",
+   "source": "https://search.gleif.org/#/record/549300CVBE06T0SH6T76"
+  },
+  "sector": {
+   "names": [
+    "metal industry"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q1331615"
+  },
+  "website": {
+   "url": "https://elkem.com",
+   "source": "https://www.wikidata.org/wiki/Q1331615"
+  },
+  "employees": {
+   "count": 7262,
+   "as_of": "2024-01-01",
+   "source": "https://www.wikidata.org/wiki/Q1331615"
+  },
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "Elopak": {
+  "lei": "529900BIDQN2AOKV6N08",
+  "legal_name": "ELOPAK ASA",
+  "summary": {
+   "text": "Norwegian company producing cartons for liquids",
+   "source": "https://www.wikidata.org/wiki/Q819899"
+  },
+  "headquarters": {
+   "city": "SPIKKESTAD",
+   "country_code": "NO",
+   "source": "https://search.gleif.org/#/record/529900BIDQN2AOKV6N08"
+  },
+  "sector": {
+   "names": [
+    "manufacture of paper and paperboard"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q819899"
+  },
+  "website": {
+   "url": "https://elopak.com",
+   "source": "https://www.wikidata.org/wiki/Q819899"
+  },
+  "employees": {
+   "count": 202,
+   "as_of": "2026-05-12",
+   "source": "https://www.wikidata.org/wiki/Q819899"
+  },
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "Entra ASA": {
+  "lei": "549300APU14LQKTYCH34",
+  "legal_name": "ENTRA ASA",
+  "summary": {
+   "text": "Norwegian real estate company",
+   "source": "https://www.wikidata.org/wiki/Q5380649"
+  },
+  "headquarters": {
+   "city": "Oslo",
+   "country_code": "NO",
+   "source": "https://search.gleif.org/#/record/549300APU14LQKTYCH34"
+  },
+  "sector": {
+   "names": [
+    "real estate industry"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q5380649"
+  },
+  "website": {
+   "url": "https://entra.no/",
+   "source": "https://www.wikidata.org/wiki/Q5380649"
+  },
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "Eramet": {
+  "lei": "549300LUH78PG2MP6N64",
+  "legal_name": "ERAMET",
+  "summary": {
+   "text": "French multinational mining and metallurgy company producing non-ferrous metals and derivatives, nickel alloys and superalloys",
+   "source": "https://www.wikidata.org/wiki/Q1347990"
+  },
+  "headquarters": {
+   "city": "PARIS",
+   "country_code": "FR",
+   "source": "https://search.gleif.org/#/record/549300LUH78PG2MP6N64"
+  },
+  "sector": {
+   "names": [
+    "Mining of other non-ferrous metal ores",
+    "metal industry",
+    "other non-ferrous metal production"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q1347990"
+  },
+  "website": {
+   "url": "https://www.eramet.com",
+   "source": "https://www.wikidata.org/wiki/Q1347990"
+  },
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "GEK TERNA": {
+  "lei": "2138003TO2MTRHWVP686",
+  "legal_name": "ΓΕΚ ΤΕΡΝΑ Α.Ε.",
+  "summary": null,
+  "headquarters": {
+   "city": "ATHENS",
+   "country_code": "GR",
+   "source": "https://search.gleif.org/#/record/2138003TO2MTRHWVP686"
+  },
+  "sector": null,
+  "website": null,
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "GREENVOLT": {
+  "lei": "549300ZSZ6VJXXCVUM49",
+  "legal_name": "GREENVOLT - ENERGIAS RENOVÁVEIS, S.A.",
+  "summary": {
+   "text": "Renewable energy producer",
+   "source": "https://www.wikidata.org/wiki/Q115167321"
+  },
+  "headquarters": {
+   "city": "LISBOA",
+   "country_code": "PT",
+   "source": "https://search.gleif.org/#/record/549300ZSZ6VJXXCVUM49"
+  },
+  "sector": null,
+  "website": {
+   "url": "https://greenvolt.com/",
+   "source": "https://www.wikidata.org/wiki/Q115167321"
+  },
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "Greenalia S.A.": {
+  "lei": "9598008M1AQYCAQ02G43",
+  "legal_name": "GREENALIA S.A",
+  "summary": null,
+  "headquarters": {
+   "city": "Coruña, A",
+   "country_code": "ES",
+   "source": "https://search.gleif.org/#/record/9598008M1AQYCAQ02G43"
+  },
+  "sector": null,
+  "website": null,
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "Grieg Seafood ASA": {
+  "lei": "5967007LIEEXZXH5VC37",
+  "legal_name": "GRIEG SEAFOOD ASA",
+  "summary": null,
+  "headquarters": {
+   "city": "BERGEN",
+   "country_code": "NO",
+   "source": "https://search.gleif.org/#/record/5967007LIEEXZXH5VC37"
+  },
+  "sector": null,
+  "website": null,
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "HEMSÖ FASTIGHETS AB": {
+  "lei": "549300VOTS5OZ82UTG69",
+  "legal_name": "Hemsö Fastighets AB",
+  "summary": null,
+  "headquarters": {
+   "city": "Stockholm",
+   "country_code": "SE",
+   "source": "https://search.gleif.org/#/record/549300VOTS5OZ82UTG69"
+  },
+  "sector": null,
+  "website": null,
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "HERA": {
+  "lei": "8156009414FD99443B48",
+  "legal_name": "HERA S.P.A.",
+  "summary": {
+   "text": "Italian multiutility company based in Bologna",
+   "source": "https://www.wikidata.org/wiki/Q3785095"
+  },
+  "headquarters": {
+   "city": "BOLOGNA",
+   "country_code": "IT",
+   "source": "https://search.gleif.org/#/record/8156009414FD99443B48"
+  },
+  "sector": {
+   "names": [
+    "energy industry",
+    "gas industry",
+    "service sector"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q3785095"
+  },
+  "website": {
+   "url": "https://www.gruppohera.it/",
+   "source": "https://www.wikidata.org/wiki/Q3785095"
+  },
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "ILE-DE-FRANCE MOBILITES": {
+  "lei": "969500A5KNK9VZQKNQ79",
+  "legal_name": "ILE-DE-FRANCE MOBILITES",
+  "summary": null,
+  "headquarters": {
+   "city": "PARIS",
+   "country_code": "FR",
+   "source": "https://search.gleif.org/#/record/969500A5KNK9VZQKNQ79"
+  },
+  "sector": null,
+  "website": null,
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "INTESA SANPAOLO": {
+  "lei": "2W8N8UU78PMDQKZENC08",
+  "legal_name": "INTESA SANPAOLO SPA",
+  "summary": {
+   "text": "Italian banking group",
+   "source": "https://www.wikidata.org/wiki/Q1343118"
+  },
+  "headquarters": {
+   "city": "TORINO",
+   "country_code": "IT",
+   "source": "https://search.gleif.org/#/record/2W8N8UU78PMDQKZENC08"
+  },
+  "sector": {
+   "names": [
+    "financial sector"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q1343118"
+  },
+  "website": {
+   "url": "https://www.intesasanpaolo.com/",
+   "source": "https://www.wikidata.org/wiki/Q1343118"
+  },
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "IREN": {
+  "lei": "8156001EBD33FD474E60",
+  "legal_name": "IREN S.P.A.",
+  "summary": {
+   "text": "Italian multi-utility company",
+   "source": "https://www.wikidata.org/wiki/Q3801865"
+  },
+  "headquarters": {
+   "city": "REGGIO EMILIA",
+   "country_code": "IT",
+   "source": "https://search.gleif.org/#/record/8156001EBD33FD474E60"
+  },
+  "sector": null,
+  "website": {
+   "url": "https://www.gruppoiren.it/",
+   "source": "https://www.wikidata.org/wiki/Q3801865"
+  },
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "KT21 T2 COMPANY LIMITED": {
+  "lei": "549300A7OP1JIVHGH118",
+  "legal_name": "KT21 T2 COMPANY LIMITED",
+  "summary": null,
+  "headquarters": {
+   "city": "George Town",
+   "country_code": "KY",
+   "source": "https://search.gleif.org/#/record/549300A7OP1JIVHGH118"
+  },
+  "sector": null,
+  "website": null,
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "L'Oréal": {
+  "lei": "529900JI1GG6F7RKVI53",
+  "legal_name": "L'OREAL",
+  "summary": {
+   "text": "international cosmetics and beauty company",
+   "source": "https://www.wikidata.org/wiki/Q156077"
+  },
+  "headquarters": {
+   "city": "PARIS",
+   "country_code": "FR",
+   "source": "https://search.gleif.org/#/record/529900JI1GG6F7RKVI53"
+  },
+  "sector": {
+   "names": [
+    "cosmetics industry",
+    "fast-moving consumer goods",
+    "personal care product"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q156077"
+  },
+  "website": {
+   "url": "http://www.loreal.com",
+   "source": "https://www.wikidata.org/wiki/Q156077"
+  },
+  "employees": null,
+  "ceo": {
+   "name": "Nicolas Hieronimus",
+   "source": "https://www.loreal-finance.com/eng/2025-universal-registration-document/en/article/12",
+   "checked": "2026-12-23"
+  },
+  "retrieved": "2026-12-23"
+ },
+ "Legrand": {
+  "lei": "969500XXRPGD7HCAFA90",
+  "legal_name": "LEGRAND",
+  "summary": {
+   "text": "French industrial group",
+   "source": "https://www.wikidata.org/wiki/Q636755"
+  },
+  "headquarters": {
+   "city": "LIMOGES",
+   "country_code": "FR",
+   "source": "https://search.gleif.org/#/record/969500XXRPGD7HCAFA90"
+  },
+  "sector": null,
+  "website": {
+   "url": "https://www.legrandgroup.com/en",
+   "source": "https://www.wikidata.org/wiki/Q636755"
+  },
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "MEDIOBANCA": {
+  "lei": "PSNL19R2RXX5U3QWHI44",
+  "legal_name": "MEDIOBANCA - BANCA DI CREDITO FINANZIARIO S.P.A.",
+  "summary": {
+   "text": "Italian investment bank",
+   "source": "https://www.wikidata.org/wiki/Q749034"
+  },
+  "headquarters": {
+   "city": "MILAN",
+   "country_code": "IT",
+   "source": "https://search.gleif.org/#/record/PSNL19R2RXX5U3QWHI44"
+  },
+  "sector": {
+   "names": [
+    "financial sector",
+    "financial services"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q749034"
+  },
+  "website": {
+   "url": "https://www.mediobanca.com/",
+   "source": "https://www.wikidata.org/wiki/Q749034"
+  },
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "Mota-Engil, SGPS, S.A.": {
+  "lei": "549300L6RR1203WN9F57",
+  "legal_name": "MOTA - ENGIL, SGPS S.A.",
+  "summary": null,
+  "headquarters": {
+   "city": "PORTO",
+   "country_code": "PT",
+   "source": "https://search.gleif.org/#/record/549300L6RR1203WN9F57"
+  },
+  "sector": null,
+  "website": null,
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "NGE": {
+  "lei": "969500B2FUJ5DH639689",
+  "legal_name": "NGE",
+  "summary": null,
+  "headquarters": {
+   "city": "SAINT-ETIENNE-DU-GRES",
+   "country_code": "FR",
+   "source": "https://search.gleif.org/#/record/969500B2FUJ5DH639689"
+  },
+  "sector": null,
+  "website": null,
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "NORDEA": {
+  "lei": "7437001LESKGLAEOEU84",
+  "legal_name": "Nordea Kiinnitysluottopankki Oyj",
+  "summary": null,
+  "headquarters": {
+   "city": "NORDEA",
+   "country_code": "FI",
+   "source": "https://search.gleif.org/#/record/7437001LESKGLAEOEU84"
+  },
+  "sector": null,
+  "website": null,
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "NRC GROUP ASA": {
+  "lei": "5967007LIEEXZXI5D463",
+  "legal_name": "NRC GROUP ASA",
+  "summary": null,
+  "headquarters": {
+   "city": "Lysaker",
+   "country_code": "NO",
+   "source": "https://search.gleif.org/#/record/5967007LIEEXZXI5D463"
+  },
+  "sector": null,
+  "website": null,
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "Norsk Hydro ASA": {
+  "lei": "549300N1SDN71ZZ8BO45",
+  "legal_name": "Norsk Hydro ASA",
+  "summary": {
+   "text": "Norwegian aluminum and renewable energy company",
+   "source": "https://www.wikidata.org/wiki/Q511031"
+  },
+  "headquarters": {
+   "city": "Oslo",
+   "country_code": "NO",
+   "source": "https://search.gleif.org/#/record/549300N1SDN71ZZ8BO45"
+  },
+  "sector": {
+   "names": [
+    "aluminium industry",
+    "energy industry"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q511031"
+  },
+  "website": {
+   "url": "https://hydro.com",
+   "source": "https://www.wikidata.org/wiki/Q511031"
+  },
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "Norwegian Property ASA": {
+  "lei": "5967007LIEEXZXGQFS44",
+  "legal_name": "NORWEGIAN PROPERTY ASA",
+  "summary": {
+   "text": "Norwegian real estate company",
+   "source": "https://www.wikidata.org/wiki/Q7061228"
+  },
+  "headquarters": {
+   "city": "OSLO",
+   "country_code": "NO",
+   "source": "https://search.gleif.org/#/record/5967007LIEEXZXGQFS44"
+  },
+  "sector": {
+   "names": [
+    "renting and operating of own or leased real estate"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q7061228"
+  },
+  "website": {
+   "url": "https://www.norwegianproperty.no/",
+   "source": "https://www.wikidata.org/wiki/Q7061228"
+  },
+  "employees": {
+   "count": 59,
+   "as_of": "2026-04-14",
+   "source": "https://www.wikidata.org/wiki/Q7061228"
+  },
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "OP CORPORATE BANK": {
+  "lei": "549300NQ588N7RWKBP98",
+  "legal_name": "OP Yrityspankki Oyj",
+  "summary": {
+   "text": "Finnish company",
+   "source": "https://www.wikidata.org/wiki/Q113465394"
+  },
+  "headquarters": {
+   "city": "Helsinki",
+   "country_code": "FI",
+   "source": "https://search.gleif.org/#/record/549300NQ588N7RWKBP98"
+  },
+  "sector": null,
+  "website": {
+   "url": "https://www.pohjola.fi",
+   "source": "https://www.wikidata.org/wiki/Q113465394"
+  },
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "OVS S.p.A.": {
+  "lei": "8156001A772766DCAA71",
+  "legal_name": "OVS SPA",
+  "summary": {
+   "text": "Italian clothing retailer",
+   "source": "https://www.wikidata.org/wiki/Q2042514"
+  },
+  "headquarters": {
+   "city": "VENEZIA",
+   "country_code": "IT",
+   "source": "https://search.gleif.org/#/record/8156001A772766DCAA71"
+  },
+  "sector": {
+   "names": [
+    "textile industry"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q2042514"
+  },
+  "website": {
+   "url": "https://www.ovs.it/it/it/",
+   "source": "https://www.wikidata.org/wiki/Q2042514"
+  },
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "Odfjell SE": {
+  "lei": "529900J8VSH14TP5VD23",
+  "legal_name": "ODFJELL SE",
+  "summary": {
+   "text": "Norwegian shipping company",
+   "source": "https://www.wikidata.org/wiki/Q1060378"
+  },
+  "headquarters": {
+   "city": "BERGEN",
+   "country_code": "NO",
+   "source": "https://search.gleif.org/#/record/529900J8VSH14TP5VD23"
+  },
+  "sector": {
+   "names": [
+    "freight transport"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q1060378"
+  },
+  "website": {
+   "url": "https://odfjell.com",
+   "source": "https://www.wikidata.org/wiki/Q1060378"
+  },
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "POSTNL": {
+  "lei": "724500Q41FHN0P1GPC53",
+  "legal_name": "PostNL N.V.",
+  "summary": {
+   "text": "Dutch multinational mail, parcel and e-commerce corporation",
+   "source": "https://www.wikidata.org/wiki/Q5921598"
+  },
+  "headquarters": {
+   "city": "'s-Gravenhage",
+   "country_code": "NL",
+   "source": "https://search.gleif.org/#/record/724500Q41FHN0P1GPC53"
+  },
+  "sector": {
+   "names": [
+    "logistics"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q5921598"
+  },
+  "website": {
+   "url": "https://www.postnl.nl/",
+   "source": "https://www.wikidata.org/wiki/Q5921598"
+  },
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "PRODEA": {
+  "lei": "549300XDXYOF57JOFT72",
+  "legal_name": "ΠΡΟΝΤΕΑ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ ΕΠΕΝΔΥΣΕΩΝ ΣΕ ΑΚΙΝΗΤΗ ΠΕΡΙΟΥΣΙΑ",
+  "summary": null,
+  "headquarters": {
+   "city": "ATHENS",
+   "country_code": "GR",
+   "source": "https://search.gleif.org/#/record/549300XDXYOF57JOFT72"
+  },
+  "sector": null,
+  "website": null,
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "Pandora A/S": {
+  "lei": "5299007OWYZ6I1E46843",
+  "legal_name": "Pandora A/S",
+  "summary": {
+   "text": "Danish multinational jewelry manufacturer and retail chain",
+   "source": "https://www.wikidata.org/wiki/Q2241604"
+  },
+  "headquarters": {
+   "city": "KØBENHAVN",
+   "country_code": "DK",
+   "source": "https://search.gleif.org/#/record/5299007OWYZ6I1E46843"
+  },
+  "sector": {
+   "names": [
+    "jewelry",
+    "retail"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q2241604"
+  },
+  "website": {
+   "url": "https://pandoragroup.com/",
+   "source": "https://www.wikidata.org/wiki/Q2241604"
+  },
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "Pernod Ricard": {
+  "lei": "52990097YFPX9J0H5D87",
+  "legal_name": "PERNOD RICARD",
+  "summary": {
+   "text": "French company that produces distilled beverages",
+   "source": "https://www.wikidata.org/wiki/Q837049"
+  },
+  "headquarters": {
+   "city": "PARIS",
+   "country_code": "FR",
+   "source": "https://search.gleif.org/#/record/52990097YFPX9J0H5D87"
+  },
+  "sector": {
+   "names": [
+    "activities of head offices",
+    "distilling, rectifying and blending of spirits",
+    "food and tobacco industry"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q837049"
+  },
+  "website": {
+   "url": "http://pernod-ricard.com/",
+   "source": "https://www.wikidata.org/wiki/Q837049"
+  },
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "Posten Bring AS": {
+  "lei": "213800TR2QUHTOHDPR41",
+  "legal_name": "POSTEN BRING AS",
+  "summary": {
+   "text": "Norwegian postal service",
+   "source": "https://www.wikidata.org/wiki/Q1815701"
+  },
+  "headquarters": {
+   "city": "OSLO",
+   "country_code": "NO",
+   "source": "https://search.gleif.org/#/record/213800TR2QUHTOHDPR41"
+  },
+  "sector": {
+   "names": [
+    "mail"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q1815701"
+  },
+  "website": {
+   "url": "https://www.postenbring.no/",
+   "source": "https://www.wikidata.org/wiki/Q1815701"
+  },
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "RIKSHEM AB": {
+  "lei": "529900AJTHH582JP6S77",
+  "legal_name": "Rikshem AB (publ)",
+  "summary": null,
+  "headquarters": {
+   "city": "Stockholm",
+   "country_code": "SE",
+   "source": "https://search.gleif.org/#/record/529900AJTHH582JP6S77"
+  },
+  "sector": null,
+  "website": null,
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "RTE": {
+  "lei": "969500JRJW0K2ET1UP76",
+  "legal_name": "RTE RESEAU DE TRANSPORT D ELECTRICITE",
+  "summary": {
+   "text": "electricity transmission system operator of France",
+   "source": "https://www.wikidata.org/wiki/Q2178795"
+  },
+  "headquarters": {
+   "city": "PUTEAUX",
+   "country_code": "FR",
+   "source": "https://search.gleif.org/#/record/969500JRJW0K2ET1UP76"
+  },
+  "sector": {
+   "names": [
+    "electric power industry"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q2178795"
+  },
+  "website": {
+   "url": "https://www.rte-france.com",
+   "source": "https://www.wikidata.org/wiki/Q2178795"
+  },
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "SBAB BANK AB": {
+  "lei": "H0YX5LBGKDVOWCXBZ594",
+  "legal_name": "SBAB Bank AB (publ)",
+  "summary": {
+   "text": "Swedish state-owned bank",
+   "source": "https://www.wikidata.org/wiki/Q62233"
+  },
+  "headquarters": {
+   "city": "Stockholm",
+   "country_code": "SE",
+   "source": "https://search.gleif.org/#/record/H0YX5LBGKDVOWCXBZ594"
+  },
+  "sector": {
+   "names": [
+    "financial sector",
+    "financial services",
+    "housing"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q62233"
+  },
+  "website": {
+   "url": "https://www.sbab.se",
+   "source": "https://www.wikidata.org/wiki/Q62233"
+  },
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "SNCF": {
+  "lei": "969500A4MXJ3ESPHK698",
+  "legal_name": "SOCIETE NATIONALE SNCF",
+  "summary": {
+   "text": "national state-owned railway company of France",
+   "source": "https://www.wikidata.org/wiki/Q13646"
+  },
+  "headquarters": {
+   "city": "SAINT-DENIS",
+   "country_code": "FR",
+   "source": "https://search.gleif.org/#/record/969500A4MXJ3ESPHK698"
+  },
+  "sector": {
+   "names": [
+    "rail transport industry"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q13646"
+  },
+  "website": {
+   "url": "https://www.groupe-sncf.com/",
+   "source": "https://www.wikidata.org/wiki/Q13646"
+  },
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "STATNETT SF": {
+  "lei": "5967007LIEEXZXHAI017",
+  "legal_name": "STATNETT SF",
+  "summary": {
+   "text": "Norwegian transmission system operator",
+   "source": "https://www.wikidata.org/wiki/Q602621"
+  },
+  "headquarters": {
+   "city": "Oslo",
+   "country_code": "NO",
+   "source": "https://search.gleif.org/#/record/5967007LIEEXZXHAI017"
+  },
+  "sector": {
+   "names": [
+    "electric power generation, transmission and distribution",
+    "electric power industry"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q602621"
+  },
+  "website": {
+   "url": "https://statnett.no",
+   "source": "https://www.wikidata.org/wiki/Q602621"
+  },
+  "employees": {
+   "count": 2372,
+   "as_of": "2025-12-31",
+   "source": "https://www.wikidata.org/wiki/Q602621"
+  },
+  "ceo": {
+   "name": "Elisabeth Vike Vardheim",
+   "source": "https://www.statnett.no/en/about-statnett/get-to-know-statnett-better/group-management/",
+   "checked": "2026-12-23"
+  },
+  "retrieved": "2026-12-23"
+ },
+ "STELLANTIS": {
+  "lei": "549300LKT9PW7ZIBDF31",
+  "legal_name": "STELLANTIS N.V.",
+  "summary": {
+   "text": "Franco-Italian-American multinational automotive manufacturer",
+   "source": "https://www.wikidata.org/wiki/Q97439162"
+  },
+  "headquarters": {
+   "city": "HOOFDDORP",
+   "country_code": "NL",
+   "source": "https://search.gleif.org/#/record/549300LKT9PW7ZIBDF31"
+  },
+  "sector": {
+   "names": [
+    "automotive industry"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q97439162"
+  },
+  "website": {
+   "url": "https://www.stellantis.com/",
+   "source": "https://www.wikidata.org/wiki/Q97439162"
+  },
+  "employees": {
+   "count": 258275,
+   "as_of": "2023-12-31",
+   "source": "https://www.wikidata.org/wiki/Q97439162"
+  },
+  "ceo": {
+   "name": "Antonio Filosa",
+   "source": "https://www.stellantis.com/en/company/governance/stellantis-leadership-team/antonio-filosa",
+   "checked": "2026-12-23"
+  },
+  "retrieved": "2026-12-23"
+ },
+ "SalMar ASA": {
+  "lei": "5967007LIEEXZXGDBK67",
+  "legal_name": "SALMAR ASA",
+  "summary": {
+   "text": "Norwegian stock company, specialized in fish farming of salmon",
+   "source": "https://www.wikidata.org/wiki/Q7403259"
+  },
+  "headquarters": {
+   "city": "KVERVA",
+   "country_code": "NO",
+   "source": "https://search.gleif.org/#/record/5967007LIEEXZXGDBK67"
+  },
+  "sector": {
+   "names": [
+    "aquaculture"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q7403259"
+  },
+  "website": {
+   "url": "http://www.salmar.no",
+   "source": "https://www.wikidata.org/wiki/Q7403259"
+  },
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "Schneider Electric SE": {
+  "lei": "969500A1YF1XUYYXS284",
+  "legal_name": "SCHNEIDER ELECTRIC SE",
+  "summary": {
+   "text": "France-based multinational corporation",
+   "source": "https://www.wikidata.org/wiki/Q49053"
+  },
+  "headquarters": {
+   "city": "Paris",
+   "country_code": "FR",
+   "source": "https://search.gleif.org/#/record/969500A1YF1XUYYXS284"
+  },
+  "sector": {
+   "names": [
+    "electrical industry",
+    "production of electrical distribution and control equipment"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q49053"
+  },
+  "website": {
+   "url": "https://www.se.com",
+   "source": "https://www.wikidata.org/wiki/Q49053"
+  },
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "Snam S.p.A.": {
+  "lei": "8156002278562044AF79",
+  "legal_name": "SNAM S.P.A.",
+  "summary": {
+   "text": "Italian natural gas infrastructure company",
+   "source": "https://www.wikidata.org/wiki/Q583247"
+  },
+  "headquarters": {
+   "city": "MILANO",
+   "country_code": "IT",
+   "source": "https://search.gleif.org/#/record/8156002278562044AF79"
+  },
+  "sector": {
+   "names": [
+    "gas industry"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q583247"
+  },
+  "website": {
+   "url": "http://www.snam.it",
+   "source": "https://www.wikidata.org/wiki/Q583247"
+  },
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "TELECOM ITALIA CAPITAL": {
+  "lei": "549300W384M3RI3VXU42",
+  "legal_name": "TELECOM ITALIA SPA O TIM S.P.A.",
+  "summary": {
+   "text": "Italian telecommunications company",
+   "source": "https://www.wikidata.org/wiki/Q144617"
+  },
+  "headquarters": {
+   "city": "MILANO",
+   "country_code": "IT",
+   "source": "https://search.gleif.org/#/record/549300W384M3RI3VXU42"
+  },
+  "sector": {
+   "names": [
+    "telecommunications industry"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q144617"
+  },
+  "website": {
+   "url": "https://www.gruppotim.it/",
+   "source": "https://www.wikidata.org/wiki/Q144617"
+  },
+  "employees": {
+   "count": 26874,
+   "as_of": "2024-01-01",
+   "source": "https://www.wikidata.org/wiki/Q144617"
+  },
+  "ceo": {
+   "name": "Pietro Labriola",
+   "source": "https://www.gruppotim.it/en/group/organization/chief-executive-officer.html",
+   "checked": "2026-12-23"
+  },
+  "retrieved": "2026-12-23"
+ },
+ "TELEFONAKTIEBOLAGET LM ERICSSON": {
+  "lei": "549300W9JLPW15XIFM52",
+  "legal_name": "Telefonaktiebolaget LM Ericsson",
+  "summary": {
+   "text": "Swedish provider of communications technology and services",
+   "source": "https://www.wikidata.org/wiki/Q52618"
+  },
+  "headquarters": {
+   "city": "Stockholm",
+   "country_code": "SE",
+   "source": "https://search.gleif.org/#/record/549300W9JLPW15XIFM52"
+  },
+  "sector": {
+   "names": [
+    "information and communications technology"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q52618"
+  },
+  "website": {
+   "url": "https://www.ericsson.com/",
+   "source": "https://www.wikidata.org/wiki/Q52618"
+  },
+  "employees": null,
+  "ceo": {
+   "name": "Per Narvinger",
+   "source": "https://www.ericsson.com/en/press-releases/2026/6/per-narvinger-appointed-new-president-and-ceo-of-ericsson-as-borje-ekholm-steps-down",
+   "checked": "2026-12-23"
+  },
+  "retrieved": "2026-12-23"
+ },
+ "TELEFONICA": {
+  "lei": "549300Y5MFC4SW5Z3K71",
+  "legal_name": "TELEFONICA EMISIONES SA",
+  "summary": null,
+  "headquarters": {
+   "city": "MADRID",
+   "country_code": "ES",
+   "source": "https://search.gleif.org/#/record/549300Y5MFC4SW5Z3K71"
+  },
+  "sector": null,
+  "website": null,
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "TENNET HOLDING B.V.": {
+  "lei": "724500LTUWK3JQG63903",
+  "legal_name": "TenneT Holding B.V.",
+  "summary": {
+   "text": "holding company of transmission system operators",
+   "source": "https://www.wikidata.org/wiki/Q1127569"
+  },
+  "headquarters": {
+   "city": "Arnhem",
+   "country_code": "NL",
+   "source": "https://search.gleif.org/#/record/724500LTUWK3JQG63903"
+  },
+  "sector": {
+   "names": [
+    "electric power industry"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q1127569"
+  },
+  "website": {
+   "url": "https://www.tennet.eu/",
+   "source": "https://www.wikidata.org/wiki/Q1127569"
+  },
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "TERNA S.p.A.": {
+  "lei": "8156009E94ED54DE7C31",
+  "legal_name": "\"TERNA - RETE ELETTRICA NAZIONALE SOCIETA' PER AZIONI\" (IN FORMA ABBREVIATA \"TERNA S.P.A.\")",
+  "summary": {
+   "text": "transmission system operator based in Rome",
+   "source": "https://www.wikidata.org/wiki/Q936325"
+  },
+  "headquarters": {
+   "city": "ROMA",
+   "country_code": "IT",
+   "source": "https://search.gleif.org/#/record/8156009E94ED54DE7C31"
+  },
+  "sector": {
+   "names": [
+    "electric power industry"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q936325"
+  },
+  "website": {
+   "url": "http://www.terna.it/",
+   "source": "https://www.wikidata.org/wiki/Q936325"
+  },
+  "employees": null,
+  "ceo": {
+   "name": "Pasqualino Monti",
+   "source": "https://www.terna.it/en/about-us/managers/pasqualino-monti-chief-executive-officer",
+   "checked": "2026-12-23"
+  },
+  "retrieved": "2026-12-23"
+ },
+ "TURKIYE VAKIFLAR BANKASI T.A.O": {
+  "lei": "789000KAIHOLSQKQ9858",
+  "legal_name": "TÜRKİYE VAKIFLAR BANKASI TÜRK ANONİM ORTAKLIĞI",
+  "summary": {
+   "text": "Turkish public sector bank",
+   "source": "https://www.wikidata.org/wiki/Q1148521"
+  },
+  "headquarters": {
+   "city": "İSTANBUL",
+   "country_code": "TR",
+   "source": "https://search.gleif.org/#/record/789000KAIHOLSQKQ9858"
+  },
+  "sector": {
+   "names": [
+    "financial services"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q1148521"
+  },
+  "website": {
+   "url": "http://www.vakifbank.com.tr/",
+   "source": "https://www.wikidata.org/wiki/Q1148521"
+  },
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "Telefonaktiebolaget LM Ericsson": {
+  "lei": "549300W9JLPW15XIFM52",
+  "legal_name": "Telefonaktiebolaget LM Ericsson",
+  "summary": {
+   "text": "Swedish provider of communications technology and services",
+   "source": "https://www.wikidata.org/wiki/Q52618"
+  },
+  "headquarters": {
+   "city": "Stockholm",
+   "country_code": "SE",
+   "source": "https://search.gleif.org/#/record/549300W9JLPW15XIFM52"
+  },
+  "sector": {
+   "names": [
+    "information and communications technology"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q52618"
+  },
+  "website": {
+   "url": "https://www.ericsson.com/",
+   "source": "https://www.wikidata.org/wiki/Q52618"
+  },
+  "employees": null,
+  "ceo": {
+   "name": "Per Narvinger",
+   "source": "https://www.ericsson.com/en/press-releases/2026/6/per-narvinger-appointed-new-president-and-ceo-of-ericsson-as-borje-ekholm-steps-down",
+   "checked": "2026-12-23"
+  },
+  "retrieved": "2026-12-23"
+ },
+ "Tomra Systems ASA": {
+  "lei": "549300J726JCFJU3VT89",
+  "legal_name": "TOMRA SYSTEMS ASA",
+  "summary": {
+   "text": "company",
+   "source": "https://www.wikidata.org/wiki/Q469732"
+  },
+  "headquarters": {
+   "city": "Asker",
+   "country_code": "NO",
+   "source": "https://search.gleif.org/#/record/549300J726JCFJU3VT89"
+  },
+  "sector": {
+   "names": [
+    "reverse vending machine"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q469732"
+  },
+  "website": {
+   "url": "https://tomra.com",
+   "source": "https://www.wikidata.org/wiki/Q469732"
+  },
+  "employees": {
+   "count": 408,
+   "as_of": "2026-05-12",
+   "source": "https://www.wikidata.org/wiki/Q469732"
+  },
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "Vasakronan AB": {
+  "lei": "5493007LNZSEWN5KTV42",
+  "legal_name": "Vasakronan AB (publ)",
+  "summary": null,
+  "headquarters": {
+   "city": "Stockholm",
+   "country_code": "SE",
+   "source": "https://search.gleif.org/#/record/5493007LNZSEWN5KTV42"
+  },
+  "sector": null,
+  "website": null,
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "Verallia": {
+  "lei": "5299007YZU978DE0ZY32",
+  "legal_name": "VERALLIA",
+  "summary": null,
+  "headquarters": {
+   "city": "Courbevoie",
+   "country_code": "FR",
+   "source": "https://search.gleif.org/#/record/5299007YZU978DE0ZY32"
+  },
+  "sector": null,
+  "website": null,
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "Wallenius Wilhelmsen ASA": {
+  "lei": "549300NBN0URT3RA3Y54",
+  "legal_name": "WALLENIUS WILHELMSEN ASA",
+  "summary": {
+   "text": "Norwegian/Swedish shipping company",
+   "source": "https://www.wikidata.org/wiki/Q2090767"
+  },
+  "headquarters": {
+   "city": "LYSAKER",
+   "country_code": "NO",
+   "source": "https://search.gleif.org/#/record/549300NBN0URT3RA3Y54"
+  },
+  "sector": {
+   "names": [
+    "freight transport"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q2090767"
+  },
+  "website": {
+   "url": "https://www.walleniuswilhelmsen.com/",
+   "source": "https://www.wikidata.org/wiki/Q2090767"
+  },
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "Webuild S.p.A.": {
+  "lei": "549300UKR289DF4UXQ47",
+  "legal_name": "WEBUILD S.P.A.",
+  "summary": {
+   "text": "Italian industrial group",
+   "source": "https://www.wikidata.org/wiki/Q21693482"
+  },
+  "headquarters": {
+   "city": "ROZZANO",
+   "country_code": "IT",
+   "source": "https://search.gleif.org/#/record/549300UKR289DF4UXQ47"
+  },
+  "sector": {
+   "names": [
+    "construction industry"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q21693482"
+  },
+  "website": {
+   "url": "https://www.webuildgroup.com/",
+   "source": "https://www.wikidata.org/wiki/Q21693482"
+  },
+  "employees": {
+   "count": 95000,
+   "as_of": "2025-01-01",
+   "source": "https://www.wikidata.org/wiki/Q21693482"
+  },
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "Yara": {
+  "lei": "213800WKOUWXWFJ5Z514",
+  "legal_name": "YARA INTERNATIONAL ASA",
+  "summary": {
+   "text": "Norwegian chemical company",
+   "source": "https://www.wikidata.org/wiki/Q901886"
+  },
+  "headquarters": {
+   "city": "OSLO",
+   "country_code": "NO",
+   "source": "https://search.gleif.org/#/record/213800WKOUWXWFJ5Z514"
+  },
+  "sector": {
+   "names": [
+    "chemical industry"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q901886"
+  },
+  "website": {
+   "url": "https://yara.com",
+   "source": "https://www.wikidata.org/wiki/Q901886"
+  },
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ }
+}

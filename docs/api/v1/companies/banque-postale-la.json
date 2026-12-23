@@ -1,0 +1,93 @@
+{
+ "version": 1,
+ "licence": "Project data: CC BY 4.0, cite Ismet Alp Ceylan, Open Promise Ledger, https://openpromise.org. Quotes from issuer documents stay with their rights holders. Company profile data from GLEIF and Wikidata is CC0; chief executive names were looked up on company websites, each with its source.",
+ "status_note": "Statuses are published with Release 2027.1, planned for 18 January 2027, after issuers have had 15 working days to reply.",
+ "profile_note": "Company profiles are outside data from GLEIF, Wikidata and, for chief executive names, company websites. They are not part of the Ledger's records and the editor has not checked them. Employee counts and names can be out of date, and a count can cover the parent company only or the whole group. A profile describes the legal entity named in legal_name, which can be a subsidiary of the company.",
+ "ai_read_note": "Wording quoted from the documents of each bond, with document and page. Only documents in the ESMA prospectus register that name the ISIN, or the base prospectus its final terms refer to (field basis). Two AI readings agree on the substance of each line; the quote is from one of them and was found on the page by a script. The documents can say more than is quoted. Not checked by the editor. No statuses.",
+ "id": "banque-postale-la",
+ "name": "BANQUE POSTALE (LA)",
+ "countries": [],
+ "profile": null,
+ "summary_of_promises": {
+  "bonds": 3,
+  "targets": 0,
+  "quoted_lines": 3
+ },
+ "bonds": [
+  {
+   "isin": "FR00140044X1",
+   "company_id": "banque-postale-la",
+   "issuer": "BANQUE POSTALE (LA)",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "the net proceeds will be used to finance and/or refinance, in whole or in part, one or more of the projects included in the Eligible Loan Portfolio",
+     "document": "Final terms, ESMA prospectus register, file 14515052",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=14515052&checksum=9dc4411985b1ce5566ca12f97cbe2a9d",
+     "page": "6"
+    }
+   ],
+   "issue_date": "2021-06-23",
+   "maturity_date": "2031-06-23"
+  },
+  {
+   "isin": "FR001400NGT9",
+   "company_id": "banque-postale-la",
+   "issuer": "BANQUE POSTALE (LA)",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "External review",
+     "basis": "base prospectus the final terms refer to, per the readings",
+     "observation_date": "",
+     "quote": "La Banque Postale will request, on an annual basis, a limited assurance report of the Eligible Loan Portfolio’s outstanding amount and of the impact reporting.",
+     "document": "Base prospectus, ESMA prospectus register, file 29436820",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=29436820&checksum=8240c3952418d3291c43c81dde315fd1",
+     "page": "49"
+    }
+   ],
+   "issue_date": "2024-01-29",
+   "maturity_date": "2034-01-29"
+  },
+  {
+   "isin": "FR001400QXZ4",
+   "company_id": "banque-postale-la",
+   "issuer": "BANQUE POSTALE (LA)",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "Les Titres Financiers constituent des Titres Financiers Verts et le produit net de l’émission sera utilisé afin de financer et/ou refinancer en tout ou partie un ou plusieurs Prêts Verts Eligibles",
+     "document": "Final terms, ESMA prospectus register, file 33881501",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=33881501&checksum=e1f7e6aba2c8a0a91dbef7e1943a7503",
+     "page": "8"
+    }
+   ],
+   "issue_date": "",
+   "maturity_date": ""
+  }
+ ]
+}

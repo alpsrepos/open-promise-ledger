@@ -1,0 +1,127 @@
+{
+ "version": 1,
+ "licence": "Project data: CC BY 4.0, cite Ismet Alp Ceylan, Open Promise Ledger, https://openpromise.org. Quotes from issuer documents stay with their rights holders. Company profile data from GLEIF and Wikidata is CC0; chief executive names were looked up on company websites, each with its source.",
+ "status_note": "Statuses are published with Release 2027.1, planned for 18 January 2027, after issuers have had 15 working days to reply.",
+ "profile_note": "Company profiles are outside data from GLEIF, Wikidata and, for chief executive names, company websites. They are not part of the Ledger's records and the editor has not checked them. Employee counts and names can be out of date, and a count can cover the parent company only or the whole group. A profile describes the legal entity named in legal_name, which can be a subsidiary of the company.",
+ "ai_read_note": "Wording quoted from the documents of each bond, with document and page. Only documents in the ESMA prospectus register that name the ISIN, or the base prospectus its final terms refer to (field basis). Two AI readings agree on the substance of each line; the quote is from one of them and was found on the page by a script. The documents can say more than is quoted. Not checked by the editor. No statuses.",
+ "id": "pernod-ricard",
+ "name": "Pernod Ricard",
+ "countries": [
+  "France"
+ ],
+ "profile": {
+  "lei": "52990097YFPX9J0H5D87",
+  "legal_name": "PERNOD RICARD",
+  "summary": {
+   "text": "French company that produces distilled beverages",
+   "source": "https://www.wikidata.org/wiki/Q837049"
+  },
+  "headquarters": {
+   "city": "PARIS",
+   "country_code": "FR",
+   "source": "https://search.gleif.org/#/record/52990097YFPX9J0H5D87"
+  },
+  "sector": {
+   "names": [
+    "activities of head offices",
+    "distilling, rectifying and blending of spirits",
+    "food and tobacco industry"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q837049"
+  },
+  "website": {
+   "url": "http://pernod-ricard.com/",
+   "source": "https://www.wikidata.org/wiki/Q837049"
+  },
+  "employees": null,
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "summary_of_promises": {
+  "bonds": 3,
+  "targets": 8,
+  "quoted_lines": 0
+ },
+ "bonds": [
+  {
+   "isin": "FR0014009L57",
+   "company_id": "pernod-ricard",
+   "issuer": "Pernod Ricard",
+   "type": "Sustainability-linked bond",
+   "country": "France",
+   "issue_date": null,
+   "maturity_date": null,
+   "stage": "Recorded; issuer notice sent 2 December 2026",
+   "read_by": "Phase 1 records",
+   "checked_by_editor": null,
+   "status": null,
+   "targets": [
+    {
+     "measure": "Greenhouse gas emissions",
+     "observation_date": "2025-06-30"
+    },
+    {
+     "measure": "Water consumption",
+     "observation_date": "2025-06-30"
+    }
+   ],
+   "quoted_lines": []
+  },
+  {
+   "isin": "FR001400DOV0",
+   "company_id": "pernod-ricard",
+   "issuer": "Pernod Ricard",
+   "type": "Sustainability-linked bond",
+   "country": "France",
+   "issue_date": null,
+   "maturity_date": null,
+   "stage": "Recorded; issuer notice sent 2 December 2026",
+   "read_by": "Phase 1 records",
+   "checked_by_editor": null,
+   "status": null,
+   "targets": [
+    {
+     "measure": "Greenhouse gas emissions",
+     "observation_date": "2025-06-30"
+    },
+    {
+     "measure": "Water consumption",
+     "observation_date": "2025-06-30"
+    }
+   ],
+   "quoted_lines": []
+  },
+  {
+   "isin": "FR001400DP44",
+   "company_id": "pernod-ricard",
+   "issuer": "Pernod Ricard",
+   "type": "Sustainability-linked bond",
+   "country": "France",
+   "issue_date": null,
+   "maturity_date": null,
+   "stage": "Recorded; issuer notice sent 2 December 2026",
+   "read_by": "Phase 1 records",
+   "checked_by_editor": null,
+   "status": null,
+   "targets": [
+    {
+     "measure": "Greenhouse gas emissions",
+     "observation_date": "2025-06-30"
+    },
+    {
+     "measure": "Water consumption",
+     "observation_date": "2025-06-30"
+    },
+    {
+     "measure": "Greenhouse gas emissions",
+     "observation_date": "2030-06-30"
+    },
+    {
+     "measure": "Water consumption",
+     "observation_date": "2030-06-30"
+    }
+   ],
+   "quoted_lines": []
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "version": 1,
+ "licence": "Project data: CC BY 4.0, cite Ismet Alp Ceylan, Open Promise Ledger, https://openpromise.org. Quotes from issuer documents stay with their rights holders. Company profile data from GLEIF and Wikidata is CC0; chief executive names were looked up on company websites, each with its source.",
+ "status_note": "Statuses are published with Release 2027.1, planned for 18 January 2027, after issuers have had 15 working days to reply.",
+ "profile_note": "Company profiles are outside data from GLEIF, Wikidata and, for chief executive names, company websites. They are not part of the Ledger's records and the editor has not checked them. Employee counts and names can be out of date, and a count can cover the parent company only or the whole group. A profile describes the legal entity named in legal_name, which can be a subsidiary of the company.",
+ "ai_read_note": "Wording quoted from the documents of each bond, with document and page. Only documents in the ESMA prospectus register that name the ISIN, or the base prospectus its final terms refer to (field basis). Two AI readings agree on the substance of each line; the quote is from one of them and was found on the page by a script. The documents can say more than is quoted. Not checked by the editor. No statuses.",
+ "id": "elopak",
+ "name": "Elopak",
+ "countries": [],
+ "profile": {
+  "lei": "529900BIDQN2AOKV6N08",
+  "legal_name": "ELOPAK ASA",
+  "summary": {
+   "text": "Norwegian company producing cartons for liquids",
+   "source": "https://www.wikidata.org/wiki/Q819899"
+  },
+  "headquarters": {
+   "city": "SPIKKESTAD",
+   "country_code": "NO",
+   "source": "https://search.gleif.org/#/record/529900BIDQN2AOKV6N08"
+  },
+  "sector": {
+   "names": [
+    "manufacture of paper and paperboard"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q819899"
+  },
+  "website": {
+   "url": "https://elopak.com",
+   "source": "https://www.wikidata.org/wiki/Q819899"
+  },
+  "employees": {
+   "count": 202,
+   "as_of": "2026-05-12",
+   "source": "https://www.wikidata.org/wiki/Q819899"
+  },
+  "ceo": null,
+  "retrieved": "2026-12-23"
+ },
+ "summary_of_promises": {
+  "bonds": 1,
+  "targets": 0,
+  "quoted_lines": 1
+ },
+ "bonds": [
+  {
+   "isin": "NO0013234534",
+   "company_id": "elopak",
+   "issuer": "Elopak",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The Issuer will use the Net Proceeds – NOK 498,750,000 – from the Initial Bond Issue and from issuance of any Additional Bonds in accordance with the Green Bond Framework.",
+     "document": "Final terms, ESMA prospectus register, file 37413588",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=37413588&checksum=be199e4e1fada2857dd74b6e0c8f24d2",
+     "page": "8"
+    }
+   ],
+   "issue_date": "",
+   "maturity_date": "2031-05-28"
+  }
+ ]
+}

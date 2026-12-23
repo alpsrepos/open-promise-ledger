@@ -1,0 +1,97 @@
+{
+ "version": 1,
+ "licence": "Project data: CC BY 4.0, cite Ismet Alp Ceylan, Open Promise Ledger, https://openpromise.org. Quotes from issuer documents stay with their rights holders. Company profile data from GLEIF and Wikidata is CC0; chief executive names were looked up on company websites, each with its source.",
+ "status_note": "Statuses are published with Release 2027.1, planned for 18 January 2027, after issuers have had 15 working days to reply.",
+ "profile_note": "Company profiles are outside data from GLEIF, Wikidata and, for chief executive names, company websites. They are not part of the Ledger's records and the editor has not checked them. Employee counts and names can be out of date, and a count can cover the parent company only or the whole group. A profile describes the legal entity named in legal_name, which can be a subsidiary of the company.",
+ "ai_read_note": "Wording quoted from the documents of each bond, with document and page. Only documents in the ESMA prospectus register that name the ISIN, or the base prospectus its final terms refer to (field basis). Two AI readings agree on the substance of each line; the quote is from one of them and was found on the page by a script. The documents can say more than is quoted. Not checked by the editor. No statuses.",
+ "id": "telefonaktiebolaget-lm-ericsson",
+ "name": "Telefonaktiebolaget LM Ericsson",
+ "countries": [],
+ "profile": {
+  "lei": "549300W9JLPW15XIFM52",
+  "legal_name": "Telefonaktiebolaget LM Ericsson",
+  "summary": {
+   "text": "Swedish provider of communications technology and services",
+   "source": "https://www.wikidata.org/wiki/Q52618"
+  },
+  "headquarters": {
+   "city": "Stockholm",
+   "country_code": "SE",
+   "source": "https://search.gleif.org/#/record/549300W9JLPW15XIFM52"
+  },
+  "sector": {
+   "names": [
+    "information and communications technology"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q52618"
+  },
+  "website": {
+   "url": "https://www.ericsson.com/",
+   "source": "https://www.wikidata.org/wiki/Q52618"
+  },
+  "employees": null,
+  "ceo": {
+   "name": "Per Narvinger",
+   "source": "https://www.ericsson.com/en/press-releases/2026/6/per-narvinger-appointed-new-president-and-ceo-of-ericsson-as-borje-ekholm-steps-down",
+   "checked": "2026-12-23"
+  },
+  "retrieved": "2026-12-23"
+ },
+ "summary_of_promises": {
+  "bonds": 2,
+  "targets": 0,
+  "quoted_lines": 2
+ },
+ "bonds": [
+  {
+   "isin": "XS2725836410",
+   "company_id": "telefonaktiebolaget-lm-ericsson",
+   "issuer": "Telefonaktiebolaget LM Ericsson",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "External review",
+     "basis": "base prospectus the final terms refer to, per the readings",
+     "observation_date": "",
+     "quote": "The Issuer will appoint an external independent provider to annually assure that the selection process for the financing of Eligible Assets and that the allocation of the net proceeds of the Green Bonds is done in accordance with the Framework.",
+     "document": "Base prospectus, ESMA prospectus register, file 29412145",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=29412145&checksum=5668b348864e98df961f0bc7e6700500",
+     "page": "116"
+    }
+   ],
+   "issue_date": "2023-11-29",
+   "maturity_date": "2028-05-29"
+  },
+  {
+   "isin": "XS3519606985",
+   "company_id": "telefonaktiebolaget-lm-ericsson",
+   "issuer": "TELEFONAKTIEBOLAGET LM ERICSSON",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "External review",
+     "basis": "base prospectus the final terms refer to, per the readings",
+     "observation_date": "",
+     "quote": "The Issuer will appoint an external independent provider to annually assure that the selection process for the financing of Eligible Assets and that the allocation of the net proceeds of the Green Bonds is done in accordance with the Framework.",
+     "document": "Base prospectus, ESMA prospectus register, file 47480204",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=47480204&checksum=fc52d96eea21b7838f647d6bbf3b8247",
+     "page": "122"
+    }
+   ],
+   "issue_date": "2026-09-29",
+   "maturity_date": "2033-02-28"
+  }
+ ]
+}

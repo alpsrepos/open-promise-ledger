@@ -1,0 +1,228 @@
+{
+ "version": 1,
+ "licence": "Project data: CC BY 4.0, cite Ismet Alp Ceylan, Open Promise Ledger, https://openpromise.org. Quotes from issuer documents stay with their rights holders. Company profile data from GLEIF and Wikidata is CC0; chief executive names were looked up on company websites, each with its source.",
+ "status_note": "Statuses are published with Release 2027.1, planned for 18 January 2027, after issuers have had 15 working days to reply.",
+ "profile_note": "Company profiles are outside data from GLEIF, Wikidata and, for chief executive names, company websites. They are not part of the Ledger's records and the editor has not checked them. Employee counts and names can be out of date, and a count can cover the parent company only or the whole group. A profile describes the legal entity named in legal_name, which can be a subsidiary of the company.",
+ "ai_read_note": "Wording quoted from the documents of each bond, with document and page. Only documents in the ESMA prospectus register that name the ISIN, or the base prospectus its final terms refer to (field basis). Two AI readings agree on the substance of each line; the quote is from one of them and was found on the page by a script. The documents can say more than is quoted. Not checked by the editor. No statuses.",
+ "id": "abn-amro-bank",
+ "name": "ABN AMRO BANK",
+ "countries": [],
+ "profile": {
+  "lei": "BFXS5XCH7N0Y05NIXW11",
+  "legal_name": "ABN AMRO Bank N.V.",
+  "summary": {
+   "text": "Dutch bank",
+   "source": "https://www.wikidata.org/wiki/Q287471"
+  },
+  "headquarters": {
+   "city": "Amsterdam",
+   "country_code": "NL",
+   "source": "https://search.gleif.org/#/record/BFXS5XCH7N0Y05NIXW11"
+  },
+  "sector": {
+   "names": [
+    "economics of banking",
+    "financial sector",
+    "financial services"
+   ],
+   "source": "https://www.wikidata.org/wiki/Q287471"
+  },
+  "website": {
+   "url": "http://www.abnamro.com/",
+   "source": "https://www.wikidata.org/wiki/Q287471"
+  },
+  "employees": {
+   "count": 20872,
+   "as_of": "2023-12-31",
+   "source": "https://www.wikidata.org/wiki/Q287471"
+  },
+  "ceo": {
+   "name": "Marguerite Bérard",
+   "source": "https://www.abnamro.com/en/news/decisions-agm-2025-marguerite-berard-appointed-ceo-capital-markets-day-in",
+   "checked": "2026-12-23"
+  },
+  "retrieved": "2026-12-23"
+ },
+ "summary_of_promises": {
+  "bonds": 7,
+  "targets": 0,
+  "quoted_lines": 7
+ },
+ "bonds": [
+  {
+   "isin": "XS3009603831",
+   "company_id": "abn-amro-bank",
+   "issuer": "ABN AMRO BANK",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The proceeds of the Senior Preferred Notes will be fully allocated towards Eligible Assets at the time of issuance.",
+     "document": "Final terms, ESMA prospectus register, file 38912459",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=38912459&checksum=4521ce784734193ae7754080465b7dcc",
+     "page": "7"
+    }
+   ],
+   "issue_date": "2025-02-25",
+   "maturity_date": "2031-02-25"
+  },
+  {
+   "isin": "XS3083189319",
+   "company_id": "abn-amro-bank",
+   "issuer": "ABN AMRO BANK",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The proceeds of the Senior Preferred Notes will be fully allocated towards Eligible Assets at the time of issuance.",
+     "document": "Final terms, ESMA prospectus register, file 41181565",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=41181565&checksum=e1da5065580aedc52bd4446dfac106bd",
+     "page": "7"
+    }
+   ],
+   "issue_date": "2025-06-04",
+   "maturity_date": "2029-06-04"
+  },
+  {
+   "isin": "XS3185662676",
+   "company_id": "abn-amro-bank",
+   "issuer": "ABN AMRO BANK",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The proceeds of the Senior Preferred Notes will be fully allocated towards Eligible Assets at the time of issuance.",
+     "document": "Final terms, ESMA prospectus register, file 43490393",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=43490393&checksum=6dc191773199ed5a495833554bfe8497",
+     "page": "7"
+    }
+   ],
+   "issue_date": "2025-09-22",
+   "maturity_date": "2032-09-22"
+  },
+  {
+   "isin": "XS3351011039",
+   "company_id": "abn-amro-bank",
+   "issuer": "ABN AMRO BANK",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The proceeds of the Senior Non-Preferred Notes will be fully allocated towards Eligible Assets at the time of issuance.",
+     "document": "Final terms, ESMA prospectus register, file 48324606",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=48324606&checksum=cac7a900e73f66a637b109b94be4eb77",
+     "page": "8"
+    }
+   ],
+   "issue_date": "2026-04-21",
+   "maturity_date": "2032-12-21"
+  },
+  {
+   "isin": "XS3388145263",
+   "company_id": "abn-amro-bank",
+   "issuer": "ABN AMRO BANK",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The proceeds of the Senior Preferred Notes will be fully allocated towards Eligible Assets at the time of issuance.",
+     "document": "Final terms, ESMA prospectus register, file 49145843",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=49145843&checksum=3f8fceb863d160050285e2d9f2be2884",
+     "page": "9"
+    }
+   ],
+   "issue_date": "2026-05-27",
+   "maturity_date": ""
+  },
+  {
+   "isin": "XS3479597745",
+   "company_id": "abn-amro-bank",
+   "issuer": "ABN AMRO BANK",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The proceeds of the Senior Preferred MREL Notes will be fully allocated towards Eligible Assets at the time of issuance.",
+     "document": "Final terms, ESMA prospectus register, file 51598042",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=51598042&checksum=a09dc64ecbb980f1f9c0ebef114c93d6",
+     "page": "7"
+    }
+   ],
+   "issue_date": "2026-08-24",
+   "maturity_date": "2033-08-24"
+  },
+  {
+   "isin": "XS3479599444",
+   "company_id": "abn-amro-bank",
+   "issuer": "ABN AMRO BANK",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The proceeds of the Senior Preferred MREL Notes will be fully allocated towards Eligible Assets at the time of issuance.",
+     "document": "Final terms, ESMA prospectus register, file 51597976",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=51597976&checksum=36b66ec73ac39e95084fd7200eed222d",
+     "page": "7"
+    }
+   ],
+   "issue_date": "2026-08-24",
+   "maturity_date": "2029-08-24"
+  }
+ ]
+}
