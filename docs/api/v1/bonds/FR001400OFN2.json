@@ -1,0 +1,48 @@
+{
+ "version": 1,
+ "licence": "Project data: CC BY 4.0, cite Ismet Alp Ceylan, Open Promise Ledger, https://openpromise.org. Quotes from issuer documents stay with their rights holders. Company profile data from GLEIF and Wikidata is CC0; chief executive names were looked up on company websites, each with its source.",
+ "status_note": "Statuses are published with Release 2027.1, planned for 18 January 2027, after issuers have had 15 working days to reply.",
+ "profile_note": "Company profiles are outside data from GLEIF, Wikidata and, for chief executive names, company websites. They are not part of the Ledger's records and the editor has not checked them. Employee counts and names can be out of date, and a count can cover the parent company only or the whole group. A profile describes the legal entity named in legal_name, which can be a subsidiary of the company.",
+ "ai_read_note": "Wording quoted from the documents of each bond, with document and page. Only documents in the ESMA prospectus register that name the ISIN, or the base prospectus its final terms refer to (field basis). Two AI readings agree on the substance of each line; the quote is from one of them and was found on the page by a script. The documents can say more than is quoted. Not checked by the editor. No statuses.",
+ "isin": "FR001400OFN2",
+ "company_id": "agence-fse-de-developpement",
+ "issuer": "AGENCE FSE DE DEVELOPPEMENT",
+ "type": "Sustainability bond",
+ "country": null,
+ "stage": "Read by an AI system; not yet checked by the editor",
+ "read_by": "AI system",
+ "checked_by_editor": false,
+ "status": null,
+ "targets": [],
+ "quoted_lines": [
+  {
+   "subject": "Allocation of the proceeds",
+   "basis": "document names the ISIN",
+   "observation_date": "",
+   "quote": "The net proceeds of the Notes will be allocated by the Issuer to a portfolio of eligible loans",
+   "document": "Final terms, ESMA prospectus register, file 31835762",
+   "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=31835762&checksum=5edf8832e7a0e433dece3fdf91c8aaaa",
+   "page": "6"
+  },
+  {
+   "subject": "Report on the allocation",
+   "basis": "base prospectus the final terms refer to, per the readings",
+   "observation_date": "",
+   "quote": "The reporting on the allocation of the net proceeds to the portfolio of eligible loans will be made available on the website of the Issuer.",
+   "document": "Base prospectus, ESMA prospectus register, file 30322363",
+   "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=30322363&checksum=23c56d4da859a0e391e125fd673e2955",
+   "page": "43"
+  },
+  {
+   "subject": "External review",
+   "basis": "base prospectus the final terms refer to, per the readings",
+   "observation_date": "",
+   "quote": "An independent auditor will annually verify the allocation of the proceeds of SDG Bonds to the portfolio of eligible loans and the compliance with the criteria defined in the \"Use of Proceeds\" section of such loans.",
+   "document": "Base prospectus, ESMA prospectus register, file 30322363",
+   "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=30322363&checksum=23c56d4da859a0e391e125fd673e2955",
+   "page": "43"
+  }
+ ],
+ "issue_date": "2024-03-05",
+ "maturity_date": "2029-03-05"
+}

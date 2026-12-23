@@ -23,9 +23,9 @@
   "retrieved": "2026-12-23"
  },
  "summary_of_promises": {
-  "bonds": 1,
+  "bonds": 2,
   "targets": 0,
-  "quoted_lines": 1
+  "quoted_lines": 2
  },
  "bonds": [
   {
@@ -52,6 +52,31 @@
    ],
    "issue_date": "2022-09-19",
    "maturity_date": "2027-09-19"
+  },
+  {
+   "isin": "IT0005532574",
+   "company_id": "cassa-depositi-e-prestiti",
+   "issuer": "CASSA DEPOSITI E PRESTITI",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The proceeds received from the issuance of the\nNotes will be used by the Issuer to finance or refinance, in whole or in part, new and/or existing\nloans/projects in the Green Eligible Categories",
+     "document": "Final terms, ESMA prospectus register, file 25256587",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=25256587&checksum=fbad4551d9606b524ae9a5a21e38f73a",
+     "page": "7"
+    }
+   ],
+   "issue_date": "2023-02-13",
+   "maturity_date": "2029-02-13"
   }
  ]
 }

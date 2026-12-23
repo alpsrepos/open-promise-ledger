@@ -34,9 +34,9 @@
   "retrieved": "2026-12-23"
  },
  "summary_of_promises": {
-  "bonds": 2,
+  "bonds": 3,
   "targets": 0,
-  "quoted_lines": 2
+  "quoted_lines": 3
  },
  "bonds": [
   {
@@ -88,6 +88,31 @@
    ],
    "issue_date": "2024-06-20",
    "maturity_date": "2029-06-20"
+  },
+  {
+   "isin": "NO0013261081",
+   "company_id": "yara",
+   "issuer": "Yara",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The net proceeds of the Bonds will be employed towards Eligible Green Projects as defined in the Green Financing Framework.",
+     "document": "Securities note, ESMA prospectus register, file 38402948",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=38402948&checksum=0b69ea20c37823cef71d35eec362ea0d",
+     "page": "24"
+    }
+   ],
+   "issue_date": "2024-06-20",
+   "maturity_date": "2034-06-20"
   }
  ]
 }

@@ -9,11 +9,36 @@
  "countries": [],
  "profile": null,
  "summary_of_promises": {
-  "bonds": 1,
+  "bonds": 4,
   "targets": 0,
-  "quoted_lines": 1
+  "quoted_lines": 4
  },
  "bonds": [
+  {
+   "isin": "FR001400H9B5",
+   "company_id": "bnp-entities",
+   "issuer": "BNP entities",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The net proceeds of the issue of the Notes will be allocated or reallocated from time to time to the financing and/or refinancing, in whole or in part, of Eligible Green Assets",
+     "document": "Final terms, ESMA prospectus register, file 26501254",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=26501254&checksum=caad652a83054ff62e2c4dbec5398d82",
+     "page": "11"
+    }
+   ],
+   "issue_date": "2023-04-13",
+   "maturity_date": "2031-04-13"
+  },
   {
    "isin": "FR0014012PH2",
    "company_id": "bnp-entities",
@@ -38,6 +63,56 @@
    ],
    "issue_date": "2025-09-17",
    "maturity_date": "2033-09-17"
+  },
+  {
+   "isin": "FR0014015L26",
+   "company_id": "bnp-entities",
+   "issuer": "BNP entities",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The Notes constitute Green Bonds and the net proceeds will be applied to Eligible Green Assets as defined in the Green Bond Framework, as amended and supplemented from time to time",
+     "document": "Final terms, ESMA prospectus register, file 45958530",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=45958530&checksum=53c8b4ff13926519827b423a062e3469",
+     "page": "11"
+    }
+   ],
+   "issue_date": "2026-01-20",
+   "maturity_date": "2034-04-20"
+  },
+  {
+   "isin": "FR001401AXT9",
+   "company_id": "bnp-entities",
+   "issuer": "BNP entities",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The Notes constitute Green Bonds and the net proceeds will be applied to Eligible Green Assets as defined in the Green Bond Framework, as amended and supplemented from time to time",
+     "document": "Final terms, ESMA prospectus register, file 52201264",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=52201264&checksum=8678d6d8e1f2112758be426cbde63f49",
+     "page": "10"
+    }
+   ],
+   "issue_date": "2026-09-16",
+   "maturity_date": "2032-09-16"
   }
  ]
 }

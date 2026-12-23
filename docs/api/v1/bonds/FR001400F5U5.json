@@ -1,0 +1,39 @@
+{
+ "version": 1,
+ "licence": "Project data: CC BY 4.0, cite Ismet Alp Ceylan, Open Promise Ledger, https://openpromise.org. Quotes from issuer documents stay with their rights holders. Company profile data from GLEIF and Wikidata is CC0; chief executive names were looked up on company websites, each with its source.",
+ "status_note": "Statuses are published with Release 2027.1, planned for 18 January 2027, after issuers have had 15 working days to reply.",
+ "profile_note": "Company profiles are outside data from GLEIF, Wikidata and, for chief executive names, company websites. They are not part of the Ledger's records and the editor has not checked them. Employee counts and names can be out of date, and a count can cover the parent company only or the whole group. A profile describes the legal entity named in legal_name, which can be a subsidiary of the company.",
+ "ai_read_note": "Wording quoted from the documents of each bond, with document and page. Only documents in the ESMA prospectus register that name the ISIN, or the base prospectus its final terms refer to (field basis). Two AI readings agree on the substance of each line; the quote is from one of them and was found on the page by a script. The documents can say more than is quoted. Not checked by the editor. No statuses.",
+ "isin": "FR001400F5U5",
+ "company_id": "caisse-amort-dette-sociale",
+ "issuer": "CAISSE AMORT.DETTE SOCIALE",
+ "type": "Social bond",
+ "country": null,
+ "stage": "Read by an AI system; not yet checked by the editor",
+ "read_by": "AI system",
+ "checked_by_editor": false,
+ "status": null,
+ "targets": [],
+ "quoted_lines": [
+  {
+   "subject": "Allocation of the proceeds",
+   "basis": "document names the ISIN",
+   "observation_date": "",
+   "quote": "The proceeds of the issue of the Notes will be used to finance and/or re-finance, in part or in full, transfers of eligible debt that have been voted",
+   "document": "Final terms, ESMA prospectus register, file 24736314",
+   "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=24736314&checksum=b81e06d442f42bbe191010544459a783",
+   "page": "18"
+  },
+  {
+   "subject": "External review",
+   "basis": "base prospectus the final terms refer to, per the readings",
+   "observation_date": "",
+   "quote": "Issuer’s statutory auditors will be requested to certify the effective allocation of proceeds of the Social Bonds. The auditors' reports on the allocation of proceeds will be made available on the Issuer's website.",
+   "document": "Base prospectus, ESMA prospectus register, file 21240745",
+   "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=21240745&checksum=bdb6cf9cfcb4be86c8e4fca8907006fb",
+   "page": "98"
+  }
+ ],
+ "issue_date": "2023-01-17",
+ "maturity_date": "2028-05-25"
+}

@@ -38,11 +38,36 @@
   "retrieved": "2026-12-23"
  },
  "summary_of_promises": {
-  "bonds": 3,
+  "bonds": 7,
   "targets": 0,
-  "quoted_lines": 3
+  "quoted_lines": 9
  },
  "bonds": [
+  {
+   "isin": "FR001400ADF2",
+   "company_id": "agence-fse-de-developpement",
+   "issuer": "AGENCE FSE DE DEVELOPPEMENT",
+   "type": "Sustainability bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The net proceeds of the Notes will be allocated by the Issuer to a portfolio of eligible loans which will be used to finance eligible climate, social and/or sustainable projects",
+     "document": "Final terms, ESMA prospectus register, file 20031396",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=20031396&checksum=2b0c54f5e6c0d7553e0be7140b70a02b",
+     "page": "7"
+    }
+   ],
+   "issue_date": "2022-05-19",
+   "maturity_date": "2032-05-25"
+  },
   {
    "isin": "FR001400C2D1",
    "company_id": "agence-fse-de-developpement",
@@ -67,6 +92,74 @@
    ],
    "issue_date": "2022-08-02",
    "maturity_date": "2025-03-25"
+  },
+  {
+   "isin": "FR001400KR43",
+   "company_id": "agence-fse-de-developpement",
+   "issuer": "AGENCE FSE DE DEVELOPPEMENT",
+   "type": "Sustainability bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The net proceeds of the Notes will be allocated by the Issuer to a portfolio of eligible loans",
+     "document": "Final terms, ESMA prospectus register, file 28905688",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=28905688&checksum=d1c4c842bccb63a941479fe6d63d3f12",
+     "page": "7"
+    }
+   ],
+   "issue_date": "2023-09-20",
+   "maturity_date": "2038-09-20"
+  },
+  {
+   "isin": "FR001400OFN2",
+   "company_id": "agence-fse-de-developpement",
+   "issuer": "AGENCE FSE DE DEVELOPPEMENT",
+   "type": "Sustainability bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The net proceeds of the Notes will be allocated by the Issuer to a portfolio of eligible loans",
+     "document": "Final terms, ESMA prospectus register, file 31835762",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=31835762&checksum=5edf8832e7a0e433dece3fdf91c8aaaa",
+     "page": "6"
+    },
+    {
+     "subject": "Report on the allocation",
+     "basis": "base prospectus the final terms refer to, per the readings",
+     "observation_date": "",
+     "quote": "The reporting on the allocation of the net proceeds to the portfolio of eligible loans will be made available on the website of the Issuer.",
+     "document": "Base prospectus, ESMA prospectus register, file 30322363",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=30322363&checksum=23c56d4da859a0e391e125fd673e2955",
+     "page": "43"
+    },
+    {
+     "subject": "External review",
+     "basis": "base prospectus the final terms refer to, per the readings",
+     "observation_date": "",
+     "quote": "An independent auditor will annually verify the allocation of the proceeds of SDG Bonds to the portfolio of eligible loans and the compliance with the criteria defined in the \"Use of Proceeds\" section of such loans.",
+     "document": "Base prospectus, ESMA prospectus register, file 30322363",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=30322363&checksum=23c56d4da859a0e391e125fd673e2955",
+     "page": "43"
+    }
+   ],
+   "issue_date": "2024-03-05",
+   "maturity_date": "2029-03-05"
   },
   {
    "isin": "FR001400SD82",
@@ -117,6 +210,31 @@
    ],
    "issue_date": "2025-04-10",
    "maturity_date": "2030-01-16"
+  },
+  {
+   "isin": "FR001400WPS3",
+   "company_id": "agence-fse-de-developpement",
+   "issuer": "AGENCE FSE DE DEVELOPPEMENT",
+   "type": "Sustainability bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The net proceeds of the Notes will be allocated by the Issuer to a portfolio of eligible loans",
+     "document": "Final terms, ESMA prospectus register, file 38074925",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=38074925&checksum=88a769eec9054a8764ec77fd846d9b27",
+     "page": "6"
+    }
+   ],
+   "issue_date": "2025-01-20",
+   "maturity_date": "2035-01-20"
   }
  ]
 }

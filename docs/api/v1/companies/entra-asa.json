@@ -34,9 +34,9 @@
   "retrieved": "2026-12-23"
  },
  "summary_of_promises": {
-  "bonds": 3,
+  "bonds": 4,
   "targets": 0,
-  "quoted_lines": 3
+  "quoted_lines": 4
  },
  "bonds": [
   {
@@ -88,6 +88,31 @@
    ],
    "issue_date": "",
    "maturity_date": ""
+  },
+  {
+   "isin": "NO0011041535",
+   "company_id": "entra-asa",
+   "issuer": "Entra ASA",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The purpose of the issue is financing of Eligible Projects as defined in and otherwise in accordance with the Issuer’s Green Bonds Framework.",
+     "document": "Final terms, ESMA prospectus register, file 16472564",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=16472564&checksum=6d776fb90eadc0f9eaf903a6eed47b8b",
+     "page": "9"
+    }
+   ],
+   "issue_date": "2021-06-30",
+   "maturity_date": "2030-02-01"
   },
   {
    "isin": "NO0011094641",

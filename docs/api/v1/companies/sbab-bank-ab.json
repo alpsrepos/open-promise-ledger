@@ -36,11 +36,86 @@
   "retrieved": "2026-12-23"
  },
  "summary_of_promises": {
-  "bonds": 3,
+  "bonds": 8,
   "targets": 0,
-  "quoted_lines": 3
+  "quoted_lines": 8
  },
  "bonds": [
+  {
+   "isin": "XS2346986990",
+   "company_id": "sbab-bank-ab",
+   "issuer": "SBAB BANK AB",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The net proceeds will be used primarily to finance or refinance Eligible Green Loans of the SBAB Group",
+     "document": "Final terms, ESMA prospectus register, file 14195424",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=14195424&checksum=d09fa1d91293111357e12b80c3eb5b30",
+     "page": "5"
+    }
+   ],
+   "issue_date": "2021-05-27",
+   "maturity_date": "2026-08-27"
+  },
+  {
+   "isin": "XS2527964873",
+   "company_id": "sbab-bank-ab",
+   "issuer": "SBAB BANK AB",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "Green Bonds. The net proceeds will be used primarily to finance or refinance Eligible Green Loans of the SBAB Group (as defined and further detailed in the SBAB Group’s Green Bond Framework 2019).",
+     "document": "Final terms, ESMA prospectus register, file 22164977",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=22164977&checksum=40257e991013fa2b81355f3e850354f3",
+     "page": "6"
+    }
+   ],
+   "issue_date": "2022-09-02",
+   "maturity_date": ""
+  },
+  {
+   "isin": "XS2980741099",
+   "company_id": "sbab-bank-ab",
+   "issuer": "SBAB BANK AB",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "An amount equal to the net proceeds of the issue of the Notes will be allocated to the financing and/or refinancing, in whole or in part, of Green Loans or to repay Green Bonds",
+     "document": "Final terms, ESMA prospectus register, file 38075140",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=38075140&checksum=e5497064d609778ccdaf6a7b7eb6ee50",
+     "page": "5"
+    }
+   ],
+   "issue_date": "2025-01-21",
+   "maturity_date": "2030-02-06"
+  },
   {
    "isin": "XS3076318149",
    "company_id": "sbab-bank-ab",
@@ -115,6 +190,56 @@
    ],
    "issue_date": "2026-05-20",
    "maturity_date": ""
+  },
+  {
+   "isin": "XS3501926979",
+   "company_id": "sbab-bank-ab",
+   "issuer": "SBAB BANK AB",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "An amount equal to the net proceeds of the issue of the Notes will be allocated to the financing and/or refinancing, in whole or in part, of Green Loans or to repay Green Bonds",
+     "document": "Final terms, ESMA prospectus register, file 51900919",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=51900919&checksum=841ccb7ae426d437585b54a956e30d78",
+     "page": "6"
+    }
+   ],
+   "issue_date": "2026-09-11",
+   "maturity_date": ""
+  },
+  {
+   "isin": "XS3541137322",
+   "company_id": "sbab-bank-ab",
+   "issuer": "SBAB BANK AB",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "An amount equal to the net proceeds of the issue of the Notes will be allocated to the financing and/or refinancing, in whole or in part, of Green Loans or to repay Green Bonds",
+     "document": "Final terms, ESMA prospectus register, file 52909945",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=52909945&checksum=367d3f53ddd4e7b0942e02e958910111",
+     "page": "5"
+    }
+   ],
+   "issue_date": "2026-10-16",
+   "maturity_date": "2028-10-16"
   }
  ]
 }

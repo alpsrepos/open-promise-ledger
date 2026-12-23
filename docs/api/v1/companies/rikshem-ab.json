@@ -23,9 +23,9 @@
   "retrieved": "2026-12-23"
  },
  "summary_of_promises": {
-  "bonds": 1,
+  "bonds": 2,
   "targets": 0,
-  "quoted_lines": 1
+  "quoted_lines": 2
  },
  "bonds": [
   {
@@ -52,6 +52,31 @@
    ],
    "issue_date": "2024-05-27",
    "maturity_date": "2026-05-27"
+  },
+  {
+   "isin": "XS3073142070",
+   "company_id": "rikshem-ab",
+   "issuer": "RIKSHEM AB",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Report on impact",
+     "basis": "base prospectus the final terms refer to, per the readings",
+     "observation_date": "",
+     "quote": "Rikshem will publish an annual report (the \"Reporting\") detailing the allocation and impact of the net proceeds and its adherence to the \"Green Terms\" set out in the Green Bonds Framework",
+     "document": "Base prospectus, ESMA prospectus register, file 40073550",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=40073550&checksum=22e776b82224b87c4c11d38e26e6afde",
+     "page": "97"
+    }
+   ],
+   "issue_date": "2025-05-15",
+   "maturity_date": "2030-05-15"
   }
  ]
 }

@@ -34,9 +34,9 @@
   "retrieved": "2026-12-23"
  },
  "summary_of_promises": {
-  "bonds": 1,
+  "bonds": 2,
   "targets": 0,
-  "quoted_lines": 1
+  "quoted_lines": 2
  },
  "bonds": [
   {
@@ -63,6 +63,31 @@
    ],
    "issue_date": "2022-01-12",
    "maturity_date": "2034-01-12"
+  },
+  {
+   "isin": "FR0014011276",
+   "company_id": "rte",
+   "issuer": "RTE",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "the net proceeds will be used to finance and/or refinance one or more of the projects included in the Eligible Green Projects",
+     "document": "Final terms, ESMA prospectus register, file 41832358",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=41832358&checksum=693d75f88b5cd9631421ed95579dd8e3",
+     "page": "8"
+    }
+   ],
+   "issue_date": "2025-07-08",
+   "maturity_date": "2029-07-08"
   }
  ]
 }

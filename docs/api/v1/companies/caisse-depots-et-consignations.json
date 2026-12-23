@@ -1,0 +1,86 @@
+{
+ "version": 1,
+ "licence": "Project data: CC BY 4.0, cite Ismet Alp Ceylan, Open Promise Ledger, https://openpromise.org. Quotes from issuer documents stay with their rights holders. Company profile data from GLEIF and Wikidata is CC0; chief executive names were looked up on company websites, each with its source.",
+ "status_note": "Statuses are published with Release 2027.1, planned for 18 January 2027, after issuers have had 15 working days to reply.",
+ "profile_note": "Company profiles are outside data from GLEIF, Wikidata and, for chief executive names, company websites. They are not part of the Ledger's records and the editor has not checked them. Employee counts and names can be out of date, and a count can cover the parent company only or the whole group. A profile describes the legal entity named in legal_name, which can be a subsidiary of the company.",
+ "ai_read_note": "Wording quoted from the documents of each bond, with document and page. Only documents in the ESMA prospectus register that name the ISIN, or the base prospectus its final terms refer to (field basis). Two AI readings agree on the substance of each line; the quote is from one of them and was found on the page by a script. The documents can say more than is quoted. Not checked by the editor. No statuses.",
+ "id": "caisse-depots-et-consignations",
+ "name": "CAISSE DEPOTS ET CONSIGNATIONS",
+ "countries": [],
+ "profile": null,
+ "summary_of_promises": {
+  "bonds": 2,
+  "targets": 0,
+  "quoted_lines": 4
+ },
+ "bonds": [
+  {
+   "isin": "FR001400PU76",
+   "company_id": "caisse-depots-et-consignations",
+   "issuer": "CAISSE DEPOTS ET CONSIGNATIONS",
+   "type": "Sustainability bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The net proceeds will be used to finance or refinance eligible projects as set out in the Issuer’s Green, Social and Sustainability Bond Framework dated 16 February 2023",
+     "document": "Final terms, ESMA prospectus register, file 33007855",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=33007855&checksum=0a74c8b6f046d2080087f8e7e73f83eb",
+     "page": "7"
+    },
+    {
+     "subject": "External review",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The Issuer’s statutory auditors will be requested to certify the effective allocation of proceeds to eligible projects.",
+     "document": "Final terms, ESMA prospectus register, file 33007855",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=33007855&checksum=0a74c8b6f046d2080087f8e7e73f83eb",
+     "page": "7"
+    }
+   ],
+   "issue_date": "2024-05-03",
+   "maturity_date": "2029-05-25"
+  },
+  {
+   "isin": "FR00140183Y5",
+   "company_id": "caisse-depots-et-consignations",
+   "issuer": "CAISSE DEPOTS ET CONSIGNATIONS",
+   "type": "Sustainability bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The proceeds of the issue of the Notes will be allocated to a portfolio financing and/or refinancing, in part or in full, new and/or existing assets or projects with environmental and/or social benefits",
+     "document": "Final terms, ESMA prospectus register, file 48290456",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=48290456&checksum=13cb65d93c6b0cda70531cde029fc08c",
+     "page": "8"
+    },
+    {
+     "subject": "External review",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The Issuer’s statutory auditors will be requested to certify the effective allocation of proceeds to eligible assets of the Green/Social/Sustainability Bonds.",
+     "document": "Final terms, ESMA prospectus register, file 48290456",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=48290456&checksum=13cb65d93c6b0cda70531cde029fc08c",
+     "page": "9"
+    }
+   ],
+   "issue_date": "2026-04-28",
+   "maturity_date": "2031-02-25"
+  }
+ ]
+}

@@ -23,11 +23,36 @@
   "retrieved": "2026-12-23"
  },
  "summary_of_promises": {
-  "bonds": 2,
+  "bonds": 3,
   "targets": 0,
-  "quoted_lines": 4
+  "quoted_lines": 5
  },
  "bonds": [
+  {
+   "isin": "XS2432293756",
+   "company_id": "enel-finance-international",
+   "issuer": "ENEL FINANCE INTERNATIONAL",
+   "type": "Sustainability-linked bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Target",
+     "basis": "document names the ISIN",
+     "observation_date": "2024-12-31",
+     "quote": "Direct Green House Gas Emissions Amount Full Threshold: 140 grams per kWh",
+     "document": "Final terms, ESMA prospectus register, file 17526546",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=17526546&checksum=915dcfcf817649e438f0aa7ac6b7bf8b",
+     "page": "5"
+    }
+   ],
+   "issue_date": "2022-01-17",
+   "maturity_date": "2031-01-17"
+  },
   {
    "isin": "XS3008888953",
    "company_id": "enel-finance-international",

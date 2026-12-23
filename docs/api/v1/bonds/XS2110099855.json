@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "licence": "Project data: CC BY 4.0, cite Ismet Alp Ceylan, Open Promise Ledger, https://openpromise.org. Quotes from issuer documents stay with their rights holders. Company profile data from GLEIF and Wikidata is CC0; chief executive names were looked up on company websites, each with its source.",
+ "status_note": "Statuses are published with Release 2027.1, planned for 18 January 2027, after issuers have had 15 working days to reply.",
+ "profile_note": "Company profiles are outside data from GLEIF, Wikidata and, for chief executive names, company websites. They are not part of the Ledger's records and the editor has not checked them. Employee counts and names can be out of date, and a count can cover the parent company only or the whole group. A profile describes the legal entity named in legal_name, which can be a subsidiary of the company.",
+ "ai_read_note": "Wording quoted from the documents of each bond, with document and page. Only documents in the ESMA prospectus register that name the ISIN, or the base prospectus its final terms refer to (field basis). Two AI readings agree on the substance of each line; the quote is from one of them and was found on the page by a script. The documents can say more than is quoted. Not checked by the editor. No statuses.",
+ "isin": "XS2110099855",
+ "company_id": "citigroup",
+ "issuer": "CITIGROUP",
+ "type": "Social bond",
+ "country": null,
+ "stage": "Read by an AI system; not yet checked by the editor",
+ "read_by": "AI system",
+ "checked_by_editor": false,
+ "status": null,
+ "targets": [],
+ "quoted_lines": [
+  {
+   "subject": "External review",
+   "basis": "document names the ISIN",
+   "observation_date": "",
+   "quote": "The Group will engage external independent accountants to review that the assets included in the Social Finance Asset Portfolio meet the Social Finance Asset Portfolio Eligibility Criteria and are not invested in assets defined in the Exclusionary Criteria.",
+   "document": "Final terms, ESMA prospectus register, file 21189011",
+   "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=21189011&checksum=9adf03e4c192d01761d69656be908299",
+   "page": "31"
+  }
+ ],
+ "issue_date": "2022-07-12",
+ "maturity_date": "2026-07-12"
+}

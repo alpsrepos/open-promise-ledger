@@ -9,11 +9,36 @@
  "countries": [],
  "profile": null,
  "summary_of_promises": {
-  "bonds": 10,
+  "bonds": 13,
   "targets": 0,
-  "quoted_lines": 14
+  "quoted_lines": 18
  },
  "bonds": [
+  {
+   "isin": "FR001400SVC3",
+   "company_id": "credit-agricole-entities",
+   "issuer": "Credit Agricole Entities",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "an amount equal or equivalent to the net proceeds will be used to finance and/or refinance one or more of the Eligible Green Assets",
+     "document": "Final terms, ESMA prospectus register, file 35864038",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=35864038&checksum=c60a9aa1ec92705a4dd40dedb51c0c69",
+     "page": "9"
+    }
+   ],
+   "issue_date": "2024-09-26",
+   "maturity_date": "2034-09-26"
+  },
   {
    "isin": "FR001400XO25",
    "company_id": "credit-agricole-entities",
@@ -138,6 +163,40 @@
    ],
    "issue_date": "2026-08-28",
    "maturity_date": "2036-08-28"
+  },
+  {
+   "isin": "FR1CIBLU0630",
+   "company_id": "credit-agricole-entities",
+   "issuer": "Credit Agricole Entities",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "le produit net sera utilisé pour financer et/ou refinancer, en totalité ou en partie, des Actifs Verts Eligibles existants ou nouveaux",
+     "document": "Final terms, ESMA prospectus register, file 44524369",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=44524369&checksum=0d34fc3e19729669654edee0711cfeff",
+     "page": "11"
+    },
+    {
+     "subject": "Report on impact",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "L’Émetteur publiera un rapport annuel sur le site Internet du groupe Crédit Agricole S.A. détaillant l’allocation du produit net des Obligations Vertes et l’impact environnemental des Actifs Verts Eligibles compris dans son portefeuille vert.",
+     "document": "Final terms, ESMA prospectus register, file 44524369",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=44524369&checksum=0d34fc3e19729669654edee0711cfeff",
+     "page": "11"
+    }
+   ],
+   "issue_date": "",
+   "maturity_date": ""
   },
   {
    "isin": "FR4CIBFS8129",
@@ -299,6 +358,31 @@
    ],
    "issue_date": "2024-05-29",
    "maturity_date": "2027-05-31"
+  },
+  {
+   "isin": "XS2965930105",
+   "company_id": "credit-agricole-entities",
+   "issuer": "Credit Agricole Entities",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The Securities constitute Green Securities and the estimated net proceeds of the Securities will be used to finance and/or refinance one or more of the Eligible Green Assets",
+     "document": "Final terms, ESMA prospectus register, file 41013775",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=41013775&checksum=7322ee4782c5a5af89a257903c14ce0d",
+     "page": "8"
+    }
+   ],
+   "issue_date": "2025-05-29",
+   "maturity_date": "2029-05-29"
   }
  ]
 }

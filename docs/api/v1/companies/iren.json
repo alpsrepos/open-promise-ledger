@@ -29,9 +29,9 @@
   "retrieved": "2026-12-23"
  },
  "summary_of_promises": {
-  "bonds": 2,
+  "bonds": 3,
   "targets": 0,
-  "quoted_lines": 2
+  "quoted_lines": 3
  },
  "bonds": [
   {
@@ -83,6 +83,31 @@
    ],
    "issue_date": "2024-01-22",
    "maturity_date": "2032-07-22"
+  },
+  {
+   "isin": "XS2906211946",
+   "company_id": "iren",
+   "issuer": "IREN",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The net proceeds of the issue of Notes will be applied by the Issuer to finance and/or refinance, in whole or in part, existing and/or future Eligible Green Projects",
+     "document": "Final terms, ESMA prospectus register, file 35717571",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=35717571&checksum=21700df04a6ea461bbad5fb65afceefa",
+     "page": "7"
+    }
+   ],
+   "issue_date": "2024-09-23",
+   "maturity_date": "2033-09-23"
   }
  ]
 }

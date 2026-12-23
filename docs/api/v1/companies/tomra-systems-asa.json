@@ -38,9 +38,9 @@
   "retrieved": "2026-12-23"
  },
  "summary_of_promises": {
-  "bonds": 2,
+  "bonds": 3,
   "targets": 0,
-  "quoted_lines": 2
+  "quoted_lines": 3
  },
  "bonds": [
   {
@@ -67,6 +67,31 @@
    ],
    "issue_date": "2022-11-04",
    "maturity_date": "2025-11-04"
+  },
+  {
+   "isin": "NO0013684712",
+   "company_id": "tomra-systems-asa",
+   "issuer": "Tomra Systems ASA",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The Issuer will use the net proceeds from the Initial Bond Issue for financing and refinancing of Eligible Projects, however, a failure to comply with the Green Financing Framework shall not constitute an Event of Default.",
+     "document": "Final terms, ESMA prospectus register, file 48884855",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=48884855&checksum=4f0c87a11a19857e30b4b8733d3b8768",
+     "page": "12"
+    }
+   ],
+   "issue_date": "2025-11-03",
+   "maturity_date": "2028-11-03"
   },
   {
    "isin": "NO0013684720",

@@ -23,11 +23,61 @@
   "retrieved": "2026-12-23"
  },
  "summary_of_promises": {
-  "bonds": 1,
+  "bonds": 3,
   "targets": 0,
-  "quoted_lines": 1
+  "quoted_lines": 3
  },
  "bonds": [
+  {
+   "isin": "IT0005579294",
+   "company_id": "credito-emiliano",
+   "issuer": "CREDITO EMILIANO",
+   "type": "Social bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The net proceeds from the issue of the Covered Bonds will be used to finance or refinance Eligible Social Assets",
+     "document": "Final terms, ESMA prospectus register, file 30938486",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=30938486&checksum=22e7cef9fe29a97dc3514b8f627968d2",
+     "page": "8"
+    }
+   ],
+   "issue_date": "2024-01-18",
+   "maturity_date": "2029-04-18"
+  },
+  {
+   "isin": "XS2606341787",
+   "company_id": "credito-emiliano",
+   "issuer": "CREDITO EMILIANO",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "An amount equal to the net proceeds of the Notes will be allocated by the Issuer to finance or re-finance, Eligible Green Assets",
+     "document": "Final terms, ESMA prospectus register, file 26991478",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=26991478&checksum=95a5f2e29175c74f35ff1e32120b01c9",
+     "page": "8"
+    }
+   ],
+   "issue_date": "2023-05-30",
+   "maturity_date": "2029-05-30"
+  },
   {
    "isin": "XS3395932489",
    "company_id": "credito-emiliano",

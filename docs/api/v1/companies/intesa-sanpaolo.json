@@ -34,11 +34,61 @@
   "retrieved": "2026-12-23"
  },
  "summary_of_promises": {
-  "bonds": 1,
+  "bonds": 3,
   "targets": 0,
-  "quoted_lines": 1
+  "quoted_lines": 3
  },
  "bonds": [
+  {
+   "isin": "XS2592658947",
+   "company_id": "intesa-sanpaolo",
+   "issuer": "INTESA SANPAOLO",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The net proceeds of the notes will be allocated to finance or refinance Green Categories as defined",
+     "document": "Final terms, ESMA prospectus register, file 25691344",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=25691344&checksum=24088cd6f9bcff6cc2e9e75ea8d74e77",
+     "page": "5"
+    }
+   ],
+   "issue_date": "2023-03-08",
+   "maturity_date": "2033-03-08"
+  },
+  {
+   "isin": "XS2625196352",
+   "company_id": "intesa-sanpaolo",
+   "issuer": "INTESA SANPAOLO",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The net proceeds of the notes will be allocated to finance or refinance Green Categories",
+     "document": "Final terms, ESMA prospectus register, file 26863100",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=26863100&checksum=c3b5166fa600592fd563f7123ec5b6e9",
+     "page": "5"
+    }
+   ],
+   "issue_date": "2023-05-19",
+   "maturity_date": "2030-05-19"
+  },
   {
    "isin": "XS2804485915",
    "company_id": "intesa-sanpaolo",

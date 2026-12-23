@@ -1,0 +1,68 @@
+{
+ "version": 1,
+ "licence": "Project data: CC BY 4.0, cite Ismet Alp Ceylan, Open Promise Ledger, https://openpromise.org. Quotes from issuer documents stay with their rights holders. Company profile data from GLEIF and Wikidata is CC0; chief executive names were looked up on company websites, each with its source.",
+ "status_note": "Statuses are published with Release 2027.1, planned for 18 January 2027, after issuers have had 15 working days to reply.",
+ "profile_note": "Company profiles are outside data from GLEIF, Wikidata and, for chief executive names, company websites. They are not part of the Ledger's records and the editor has not checked them. Employee counts and names can be out of date, and a count can cover the parent company only or the whole group. A profile describes the legal entity named in legal_name, which can be a subsidiary of the company.",
+ "ai_read_note": "Wording quoted from the documents of each bond, with document and page. Only documents in the ESMA prospectus register that name the ISIN, or the base prospectus its final terms refer to (field basis). Two AI readings agree on the substance of each line; the quote is from one of them and was found on the page by a script. The documents can say more than is quoted. Not checked by the editor. No statuses.",
+ "id": "acea-s-p-a",
+ "name": "ACEA S.p.A.",
+ "countries": [],
+ "profile": null,
+ "summary_of_promises": {
+  "bonds": 2,
+  "targets": 0,
+  "quoted_lines": 2
+ },
+ "bonds": [
+  {
+   "isin": "XS2292486771",
+   "company_id": "acea-s-p-a",
+   "issuer": "ACEA S.p.A.",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The net proceeds from the issue of the Notes will be used to finance and/or refinance, in whole or in part, existing and/or future Eligible Green Projects under the Issuer's Green Financing Framework",
+     "document": "Final terms, ESMA prospectus register, file 12573824",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=12573824&checksum=0c2d1e692eba1ae1e2c356437f71e601",
+     "page": "8"
+    }
+   ],
+   "issue_date": "2021-01-28",
+   "maturity_date": "2025-09-28"
+  },
+  {
+   "isin": "XS2292487076",
+   "company_id": "acea-s-p-a",
+   "issuer": "ACEA S.p.A.",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The net proceeds from the issue of the Notes will be used to finance and/or refinance, in whole or in part, existing and/or future Eligible Green Projects",
+     "document": "Final terms, ESMA prospectus register, file 12573825",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=12573825&checksum=ca8a30c2ae05130e26b2671054f63664",
+     "page": "8"
+    }
+   ],
+   "issue_date": "2021-01-28",
+   "maturity_date": "2030-07-28"
+  }
+ ]
+}

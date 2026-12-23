@@ -1,83 +1,121 @@
 id,name,legal_name,lei,headquarters_city,headquarters_country_code,sector,employees,employees_as_of,ceo,bonds,targets,quoted_lines
 a2a-s-p-a,A2A S.p.A.,A2A S.P.A.,81560076E3944316DB24,BRESCIA,IT,energy industry; mobility industry; waste management industry,,,,2,2,0
-abn-amro-bank,ABN AMRO BANK,ABN AMRO Bank N.V.,BFXS5XCH7N0Y05NIXW11,Amsterdam,NL,economics of banking; financial sector; financial services,20872,2023-12-31,Marguerite Bérard,7,0,7
-acciona,ACCIONA,,,,,,,,,2,0,2
+ab-stena-metall-finans,AB Stena Metall Finans,,,,,,,,,1,0,1
+abn-amro-bank,ABN AMRO BANK,ABN AMRO Bank N.V.,BFXS5XCH7N0Y05NIXW11,Amsterdam,NL,economics of banking; financial sector; financial services,20872,2023-12-31,Marguerite Bérard,8,0,9
+acciona,ACCIONA,,,,,,,,,6,0,6
 accor,Accor,ACCOR,969500QZC2Q0TK11NV07,ISSY LES MOULINEAUX,FR,hospitality industry,19198,2023-01-01,,1,2,0
+acea-s-p-a,ACEA S.p.A.,,,,,,,,,2,0,2
 agence-france-locale,AGENCE FRANCE LOCALE,AGENCE FRANCE LOCALE,969500NMI4UP00IO8G47,LYON,FR,,,,,2,0,4
-agence-fse-de-developpement,AGENCE FSE DE DEVELOPPEMENT,AGENCE FRANCAISE DE DEVELOPPEMENT,9695008K5N8MKIT4XJ91,PARIS,FR,official development assistance,,,Christophe Lecourtier,3,0,3
+agence-fse-de-developpement,AGENCE FSE DE DEVELOPPEMENT,AGENCE FRANCAISE DE DEVELOPPEMENT,9695008K5N8MKIT4XJ91,PARIS,FR,official development assistance,,,Christophe Lecourtier,7,0,9
 aib-group,AIB GROUP,,,,,,,,,2,0,2
 air-france-klm,Air France-KLM,AIR FRANCE - KLM,969500AQW31GYO8JZD66,PARIS,FR,holding company activities,80730,2024-01-01,,2,2,0
 aker,Aker,AKER HORIZONS ASA,549300SX4Z9T612Q0N59,Fornebu,NO,,,,,1,0,1
+akershus-energi-as,Akershus Energi AS,,,,,,,,,1,0,1
+akropolis-group,AKROPOLIS GROUP,,,,,,,,,1,0,2
 alerion-clean-power-s-p-a,Alerion Clean Power S.p.A.,ALERION CLEAN POWER S.P.A. IN FORMA ABBREVIATA ALERION S.P.A.,81560090173FFC67B069,MILANO,IT,,,,,2,0,2
 alliander-n-v,ALLIANDER N.V.,Alliander N.V.,724500XBZ9QOPTI11U82,Arnhem,NL,,,,,1,0,1
 alperia-s-p-a,Alperia S.p.A,ALPERIA SPA,815600117D7977461B75,BOLZANO,IT,,,,,1,0,1
+alstom,ALSTOM,,,,,,,,,1,0,1
+arkema,ARKEMA,,,,,,,,,1,0,1
 astm-s-p-a,ASTM S.p.A.,ASTM S.P.A.,8156003F2286CFA55E20,TORINO,IT,,,,,3,5,0
-banque-postale-la,BANQUE POSTALE (LA),,,,,,,,,3,0,3
-bnp-entities,BNP entities,,,,,,,,,1,0,1
+banco-de-sabadell,BANCO DE SABADELL,,,,,,,,,1,0,1
+banque-federative-du-credit-mutuel,BANQUE FEDERATIVE DU CREDIT MUTUEL,,,,,,,,,1,0,1
+banque-postale-la,BANQUE POSTALE (LA),,,,,,,,,4,0,4
+bff-bank-s-p-a,BFF BANK S.P.A.,,,,,,,,,1,0,1
+bnp-entities,BNP entities,,,,,,,,,4,0,4
 bonheur-asa,Bonheur ASA,Bonheur ASA,213800HOQE1B34SUA323,OSLO,NO,,,,,1,0,1
-caisse-fse-financement-local,CAISSE FSE FINANCEMENT LOCAL,CAISSE FRANCAISE DE FINANCEMENT LOCAL,549300E6W08778I4OW85,PARIS,FR,,,,,3,0,4
-cassa-depositi-e-prestiti,CASSA DEPOSITI E PRESTITI,"""CASSA DEPOSITI E PRESTITI SOCIETA' PER AZIONI"" (DENOMINATA ANCHE : ""CDP S.P.A.)",81560029E2CE4D14F425,ROMA,IT,,,,,1,0,1
-citigroup,CITIGROUP,,,,,,,,,4,0,6
+caisse-amort-dette-sociale,CAISSE AMORT.DETTE SOCIALE,,,,,,,,,6,0,7
+caisse-depots-et-consignations,CAISSE DEPOTS ET CONSIGNATIONS,,,,,,,,,2,0,4
+caisse-fse-financement-local,CAISSE FSE FINANCEMENT LOCAL,CAISSE FRANCAISE DE FINANCEMENT LOCAL,549300E6W08778I4OW85,PARIS,FR,,,,,5,0,6
+caixabank,CAIXABANK,,,,,,,,,5,0,5
+carmila,CARMILA,,,,,,,,,1,0,1
+carrefour,CARREFOUR,,,,,,,,,2,0,4
+cassa-centrale-banca-credito-cooperativo-italiano,Cassa Centrale Banca - Credito Cooperativo Italiano,,,,,,,,,1,0,1
+cassa-depositi-e-prestiti,CASSA DEPOSITI E PRESTITI,"""CASSA DEPOSITI E PRESTITI SOCIETA' PER AZIONI"" (DENOMINATA ANCHE : ""CDP S.P.A.)",81560029E2CE4D14F425,ROMA,IT,,,,,2,0,2
+citigroup,CITIGROUP,,,,,,,,,8,0,10
+citycon,CITYCON,,,,,,,,,1,0,1
 colruyt,COLRUYT,Colruyt Group,5493000O0NZ1BCXO8K39,Halle,BE,"retail sale in non-specialised stores with food, beverages or tobacco predominating",29956,2026-03-31,,1,0,1
 cpi-property-group,CPI PROPERTY GROUP,CPI PROPERTY GROUP,222100CO2ZOTEPGJO223,LUXEMBOURG,LU,real estate developer,4243,2023-12-31,,1,0,1
-credit-agricole-entities,Credit Agricole Entities,,,,,,,,,10,0,14
-credito-emiliano,CREDITO EMILIANO,CREDITO EMILIANO S.P.A. ABBREVIABILE IN CREDEMBANCA E IN CREDEM,8156004B244AA70DE787,REGGIO EMILIA,IT,,,,,1,0,1
+credit-agricole-entities,Credit Agricole Entities,,,,,,,,,13,0,18
+credito-emiliano,CREDITO EMILIANO,CREDITO EMILIANO S.P.A. ABBREVIABILE IN CREDEMBANCA E IN CREDEM,8156004B244AA70DE787,REGGIO EMILIA,IT,,,,,3,0,3
+dolomiti-energia-holding-s-p-a,DOLOMITI ENERGIA HOLDING S.P.A.,,,,,,,,,1,0,1
+edp,EDP,,,,,,,,,1,0,1
+edp-finance,EDP FINANCE,,,,,,,,,1,0,1
 eidsiva-energi-as,Eidsiva Energi AS,EIDSIVA ENERGI AS,5967007LIEEXZXJJIO72,HAMAR,NO,district heating; internet service provider,101,2026-01-01,,1,0,1
+elenia,ELENIA,,,,,,,,,1,0,1
 elkem-asa,Elkem ASA,ELKEM ASA,549300CVBE06T0SH6T76,OSLO,NO,metal industry,7262,2024-01-01,,1,0,1
-ellevio-ab,ELLEVIO AB,Ellevio AB,635400VVAMAJWNK9IT79,Stockholm,SE,,,,,4,0,4
+ellevio-ab,ELLEVIO AB,Ellevio AB,635400VVAMAJWNK9IT79,Stockholm,SE,,,,,8,0,8
 elopak,Elopak,ELOPAK ASA,529900BIDQN2AOKV6N08,SPIKKESTAD,NO,manufacture of paper and paperboard,202,2026-05-12,,1,0,1
-enel-finance-international,ENEL FINANCE INTERNATIONAL,ENEL FINANCE INTERNATIONAL N.V.,0YQH6LCEF474UTUV4B96,Amsterdam,NL,,,,,2,0,4
+emirates-nbd-bank-pjsc,EMIRATES NBD BANK PJSC,,,,,,,,,1,0,1
+enbw-international-finance,ENBW INTERNATIONAL FINANCE,,,,,,,,,1,0,1
+enel-finance-international,ENEL FINANCE INTERNATIONAL,ENEL FINANCE INTERNATIONAL N.V.,0YQH6LCEF474UTUV4B96,Amsterdam,NL,,,,,3,0,5
 enexis-holding-nv,ENEXIS HOLDING NV,Enexis Holding N.V.,7245009Q5867Q0YC9Q13,'s-Hertogenbosch,NL,,,,,1,0,1
-entra-asa,Entra ASA,ENTRA ASA,549300APU14LQKTYCH34,Oslo,NO,real estate industry,,,,3,0,3
+entra-asa,Entra ASA,ENTRA ASA,549300APU14LQKTYCH34,Oslo,NO,real estate industry,,,,4,0,4
 eramet,Eramet,ERAMET,549300LUH78PG2MP6N64,PARIS,FR,Mining of other non-ferrous metal ores; metal industry; other non-ferrous metal production,,,,1,2,0
+financement-foncier-cie-de,FINANCEMENT FONCIER (CIE DE),,,,,,,,,1,0,1
+gecina,GECINA,,,,,,,,,1,0,1
 gek-terna,GEK TERNA,ΓΕΚ ΤΕΡΝΑ Α.Ε.,2138003TO2MTRHWVP686,ATHENS,GR,,,,,1,1,0
-green-storm,GREEN STORM,,,,,,,,,2,0,3
+glitre-energi-as,Glitre Energi AS,,,,,,,,,1,0,1
+green-storm,GREEN STORM,,,,,,,,,3,0,5
 greenalia-s-a,Greenalia S.A.,GREENALIA S.A,9598008M1AQYCAQ02G43,"Coruña, A",ES,,,,,1,0,1
 greenvolt,GREENVOLT,"GREENVOLT - ENERGIAS RENOVÁVEIS, S.A.",549300ZSZ6VJXXCVUM49,LISBOA,PT,,,,,1,0,2
+grenke-group,Grenke Group,,,,,,,,,1,0,1
 grieg-seafood-asa,Grieg Seafood ASA,GRIEG SEAFOOD ASA,5967007LIEEXZXH5VC37,BERGEN,NO,,,,,1,0,1
 h-m-finance-b-v,H&M Finance B.V.,,,,,,,,,1,3,0
 hemso-fastighets-ab,HEMSÖ FASTIGHETS AB,Hemsö Fastighets AB,549300VOTS5OZ82UTG69,Stockholm,SE,,,,,1,0,1
 hera,HERA,HERA S.P.A.,8156009414FD99443B48,BOLOGNA,IT,energy industry; gas industry; service sector,,,,1,0,1
+icade,ICADE,,,,,,,,,1,0,1
 ile-de-france-mobilites,ILE-DE-FRANCE MOBILITES,ILE-DE-FRANCE MOBILITES,969500A5KNK9VZQKNQ79,PARIS,FR,,,,,2,0,3
 ing,ING,,,,,,,,,3,0,4
-intesa-sanpaolo,INTESA SANPAOLO,INTESA SANPAOLO SPA,2W8N8UU78PMDQKZENC08,TORINO,IT,financial sector,,,,1,0,1
-iren,IREN,IREN S.P.A.,8156001EBD33FD474E60,REGGIO EMILIA,IT,,,,,2,0,2
+intesa-sanpaolo,INTESA SANPAOLO,INTESA SANPAOLO SPA,2W8N8UU78PMDQKZENC08,TORINO,IT,financial sector,,,,3,0,3
+iren,IREN,IREN S.P.A.,8156001EBD33FD474E60,REGGIO EMILIA,IT,,,,,3,0,3
+jyske-bank-a-s,JYSKE BANK A-S,,,,,,,,,1,0,2
 kt21-t2-company-limited,KT21 T2 COMPANY LIMITED,KT21 T2 COMPANY LIMITED,549300A7OP1JIVHGH118,George Town,KY,,,,,1,0,2
 l-oreal,L'Oréal,L'OREAL,529900JI1GG6F7RKVI53,PARIS,FR,cosmetics industry; fast-moving consumer goods; personal care product,,,Nicolas Hieronimus,1,3,0
 legrand,Legrand,LEGRAND,969500XXRPGD7HCAFA90,LIMOGES,FR,,,,,2,5,0
 mediobanca,MEDIOBANCA,MEDIOBANCA - BANCA DI CREDITO FINANZIARIO S.P.A.,PSNL19R2RXX5U3QWHI44,MILAN,IT,financial sector; financial services,,,,1,0,1
+mercedes-benz-group,MERCEDES-BENZ GROUP,,,,,,,,,1,0,1
 mota-engil-sgps-s-a,"Mota-Engil, SGPS, S.A.","MOTA - ENGIL, SGPS S.A.",549300L6RR1203WN9F57,PORTO,PT,,,,,1,1,0
+mowi-asa,Mowi ASA,,,,,,,,,1,0,1
 nge,NGE,NGE,969500B2FUJ5DH639689,SAINT-ETIENNE-DU-GRES,FR,,,,,1,0,21
-nordea,NORDEA,Nordea Kiinnitysluottopankki Oyj,7437001LESKGLAEOEU84,NORDEA,FI,,,,,1,0,1
+nordea,NORDEA,Nordea Kiinnitysluottopankki Oyj,7437001LESKGLAEOEU84,NORDEA,FI,,,,,2,0,2
 norsk-hydro-asa,Norsk Hydro ASA,Norsk Hydro ASA,549300N1SDN71ZZ8BO45,Oslo,NO,aluminium industry; energy industry,,,,2,4,0
 norwegian-property-asa,Norwegian Property ASA,NORWEGIAN PROPERTY ASA,5967007LIEEXZXGQFS44,OSLO,NO,renting and operating of own or leased real estate,59,2026-04-14,,1,0,1
 nrc-group-asa,NRC GROUP ASA,NRC GROUP ASA,5967007LIEEXZXI5D463,Lysaker,NO,,,,,1,0,1
 odfjell-se,Odfjell SE,ODFJELL SE,529900J8VSH14TP5VD23,BERGEN,NO,freight transport,,,,1,1,0
 op-corporate-bank,OP CORPORATE BANK,OP Yrityspankki Oyj,549300NQ588N7RWKBP98,Helsinki,FI,,,,,1,0,1
+orange,ORANGE,,,,,,,,,1,0,2
 ovs-s-p-a,OVS S.p.A.,OVS SPA,8156001A772766DCAA71,VENEZIA,IT,textile industry,,,,1,4,0
 pandora-a-s,Pandora A/S,Pandora A/S,5299007OWYZ6I1E46843,KØBENHAVN,DK,jewelry; retail,,,,2,5,0
 pernod-ricard,Pernod Ricard,PERNOD RICARD,52990097YFPX9J0H5D87,PARIS,FR,"activities of head offices; distilling, rectifying and blending of spirits; food and tobacco industry",,,,3,8,0
 posten-bring-as,Posten Bring AS,POSTEN BRING AS,213800TR2QUHTOHDPR41,OSLO,NO,mail,,,,2,0,3
 postnl,POSTNL,PostNL N.V.,724500Q41FHN0P1GPC53,'s-Gravenhage,NL,logistics,,,,1,0,2
 prodea,PRODEA,ΠΡΟΝΤΕΑ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ ΕΠΕΝΔΥΣΕΩΝ ΣΕ ΑΚΙΝΗΤΗ ΠΕΡΙΟΥΣΙΑ,549300XDXYOF57JOFT72,ATHENS,GR,,,,,1,0,1
-rikshem-ab,RIKSHEM AB,Rikshem AB (publ),529900AJTHH582JP6S77,Stockholm,SE,,,,,1,0,1
-rte,RTE,RTE RESEAU DE TRANSPORT D ELECTRICITE,969500JRJW0K2ET1UP76,PUTEAUX,FR,electric power industry,,,,1,0,1
+renault,RENAULT,,,,,,,,,1,0,1
+rikshem-ab,RIKSHEM AB,Rikshem AB (publ),529900AJTHH582JP6S77,Stockholm,SE,,,,,2,0,2
+rte,RTE,RTE RESEAU DE TRANSPORT D ELECTRICITE,969500JRJW0K2ET1UP76,PUTEAUX,FR,electric power industry,,,,2,0,2
 salmar-asa,SalMar ASA,SALMAR ASA,5967007LIEEXZXGDBK67,KVERVA,NO,aquaculture,,,,3,0,3
-sbab-bank-ab,SBAB BANK AB,SBAB Bank AB (publ),H0YX5LBGKDVOWCXBZ594,Stockholm,SE,financial sector; financial services; housing,,,,3,0,3
+sanofi,SANOFI,,,,,,,,,1,0,1
+santander-consumer-bank-as,SANTANDER CONSUMER BANK AS,,,,,,,,,1,0,1
+sbab-bank-ab,SBAB BANK AB,SBAB Bank AB (publ),H0YX5LBGKDVOWCXBZ594,Stockholm,SE,financial sector; financial services; housing,,,,8,0,8
 schneider-electric-se,Schneider Electric SE,SCHNEIDER ELECTRIC SE,969500A1YF1XUYYXS284,Paris,FR,electrical industry; production of electrical distribution and control equipment,,,,1,1,0
 snam-s-p-a,Snam S.p.A.,SNAM S.P.A.,8156002278562044AF79,MILANO,IT,gas industry,,,,2,3,0
 sncf,SNCF,SOCIETE NATIONALE SNCF,969500A4MXJ3ESPHK698,SAINT-DENIS,FR,rail transport industry,,,,1,0,3
+societe-generale,SOCIETE GENERALE,,,,,,,,,1,0,1
+state-of-israel,STATE OF ISRAEL,,,,,,,,,1,0,1
 statnett-sf,STATNETT SF,STATNETT SF,5967007LIEEXZXHAI017,Oslo,NO,"electric power generation, transmission and distribution; electric power industry",2372,2025-12-31,Elisabeth Vike Vardheim,1,0,1
 stellantis,STELLANTIS,STELLANTIS N.V.,549300LKT9PW7ZIBDF31,HOOFDDORP,NL,automotive industry,258275,2023-12-31,Antonio Filosa,1,0,1
 telecom-italia-capital,TELECOM ITALIA CAPITAL,TELECOM ITALIA SPA O TIM S.P.A.,549300W384M3RI3VXU42,MILANO,IT,telecommunications industry,26874,2024-01-01,Pietro Labriola,1,0,1
 telefonaktiebolaget-lm-ericsson,Telefonaktiebolaget LM Ericsson,Telefonaktiebolaget LM Ericsson,549300W9JLPW15XIFM52,Stockholm,SE,information and communications technology,,,Per Narvinger,2,0,2
 telefonica,TELEFONICA,TELEFONICA EMISIONES SA,549300Y5MFC4SW5Z3K71,MADRID,ES,,,,,2,0,2
-tennet-holding-b-v,TENNET HOLDING B.V.,TenneT Holding B.V.,724500LTUWK3JQG63903,Arnhem,NL,electric power industry,,,,2,0,2
+tennet-holding-b-v,TENNET HOLDING B.V.,TenneT Holding B.V.,724500LTUWK3JQG63903,Arnhem,NL,electric power industry,,,,3,0,3
 terna-s-p-a,TERNA S.p.A.,"""TERNA - RETE ELETTRICA NAZIONALE SOCIETA' PER AZIONI"" (IN FORMA ABBREVIATA ""TERNA S.P.A."")",8156009E94ED54DE7C31,ROMA,IT,electric power industry,,,Pasqualino Monti,1,0,2
-tomra-systems-asa,Tomra Systems ASA,TOMRA SYSTEMS ASA,549300J726JCFJU3VT89,Asker,NO,reverse vending machine,408,2026-05-12,,2,0,2
+tisseo-collectivites,TISSEO COLLECTIVITES,,,,,,,,,1,0,1
+tomra-systems-asa,Tomra Systems ASA,TOMRA SYSTEMS ASA,549300J726JCFJU3VT89,Asker,NO,reverse vending machine,408,2026-05-12,,3,0,3
 turkiye-vakiflar-bankasi-t-a-o,TURKIYE VAKIFLAR BANKASI T.A.O,TÜRKİYE VAKIFLAR BANKASI TÜRK ANONİM ORTAKLIĞI,789000KAIHOLSQKQ9858,İSTANBUL,TR,financial services,,,,1,0,1
-vasakronan-ab,Vasakronan AB,Vasakronan AB (publ),5493007LNZSEWN5KTV42,Stockholm,SE,,,,,3,0,6
+vasakronan-ab,Vasakronan AB,Vasakronan AB (publ),5493007LNZSEWN5KTV42,Stockholm,SE,,,,,5,0,9
 verallia,Verallia,VERALLIA,5299007YZU978DE0ZY32,Courbevoie,FR,,,,,2,4,0
+vestas-wind-systems,VESTAS WIND SYSTEMS,,,,,,,,,1,0,1
 wallenius-wilhelmsen-asa,Wallenius Wilhelmsen ASA,WALLENIUS WILHELMSEN ASA,549300NBN0URT3RA3Y54,LYSAKER,NO,freight transport,,,,1,1,0
 webuild-s-p-a,Webuild S.p.A.,WEBUILD S.P.A.,549300UKR289DF4UXQ47,ROZZANO,IT,construction industry,95000,2025-01-01,,1,1,0
-yara,Yara,YARA INTERNATIONAL ASA,213800WKOUWXWFJ5Z514,OSLO,NO,chemical industry,,,,2,0,2
+yara,Yara,YARA INTERNATIONAL ASA,213800WKOUWXWFJ5Z514,OSLO,NO,chemical industry,,,,3,0,3

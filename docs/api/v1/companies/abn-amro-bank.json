@@ -44,11 +44,45 @@
   "retrieved": "2026-12-23"
  },
  "summary_of_promises": {
-  "bonds": 7,
+  "bonds": 8,
   "targets": 0,
-  "quoted_lines": 7
+  "quoted_lines": 9
  },
  "bonds": [
+  {
+   "isin": "XS2590262296",
+   "company_id": "abn-amro-bank",
+   "issuer": "ABN AMRO BANK",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "An amount equivalent to the net proceeds of the Senior Non-Preferred Notes will be used exclusively to finance and refinance, in whole or in part, green bond eligible assets (\"Eligible Assets\")",
+     "document": "Final terms, ESMA prospectus register, file 25570177",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=25570177&checksum=96914994a6955387d379aae18ded2325",
+     "page": "7"
+    },
+    {
+     "subject": "External review",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "An external auditor will provide an annual assurance on the allocation of the net proceeds of the bonds to the Eligible Assets and/or Short Term Money Market Instruments.",
+     "document": "Final terms, ESMA prospectus register, file 25570177",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=25570177&checksum=96914994a6955387d379aae18ded2325",
+     "page": "7"
+    }
+   ],
+   "issue_date": "2023-02-22",
+   "maturity_date": "2028-02-22"
+  },
   {
    "isin": "XS3009603831",
    "company_id": "abn-amro-bank",

@@ -9,9 +9,9 @@
  "countries": [],
  "profile": null,
  "summary_of_promises": {
-  "bonds": 4,
+  "bonds": 8,
   "targets": 0,
-  "quoted_lines": 6
+  "quoted_lines": 10
  },
  "bonds": [
   {
@@ -49,6 +49,31 @@
    "maturity_date": "2036-04-10"
   },
   {
+   "isin": "XS2110091100",
+   "company_id": "citigroup",
+   "issuer": "CITIGROUP",
+   "type": "Social bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The net proceeds of the sale of the Notes will be allocated to finance or refinance in whole or in part a portion of Citigroup’s portfolio of affordable housing assets.",
+     "document": "Final terms, ESMA prospectus register, file 29838245",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=29838245&checksum=5c0370357abb508d1c734bedb034ac4b",
+     "page": "12"
+    }
+   ],
+   "issue_date": "2023-11-08",
+   "maturity_date": "2033-11-08"
+  },
+  {
    "isin": "XS2110094542",
    "company_id": "citigroup",
    "issuer": "CITIGROUP",
@@ -72,6 +97,56 @@
    ],
    "issue_date": "2022-02-10",
    "maturity_date": "2037-02-10"
+  },
+  {
+   "isin": "XS2110096596",
+   "company_id": "citigroup",
+   "issuer": "CITIGROUP",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "An amount equal to the net proceeds of the sale of the Notes will be allocated by the Issuer exclusively to fund the financing or refinancing of \"Eligible Green Assets\"",
+     "document": "Final terms, ESMA prospectus register, file 17848531",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=17848531&checksum=6fee0f1308d0c9189f08f75f591fc68b",
+     "page": "9"
+    }
+   ],
+   "issue_date": "2022-02-03",
+   "maturity_date": "2034-02-03"
+  },
+  {
+   "isin": "XS2110099855",
+   "company_id": "citigroup",
+   "issuer": "CITIGROUP",
+   "type": "Social bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "External review",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "The Group will engage external independent accountants to review that the assets included in the Social Finance Asset Portfolio meet the Social Finance Asset Portfolio Eligibility Criteria and are not invested in assets defined in the Exclusionary Criteria.",
+     "document": "Final terms, ESMA prospectus register, file 21189011",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=21189011&checksum=9adf03e4c192d01761d69656be908299",
+     "page": "31"
+    }
+   ],
+   "issue_date": "2022-07-12",
+   "maturity_date": "2026-07-12"
   },
   {
    "isin": "XS2752768981",
@@ -131,6 +206,31 @@
    ],
    "issue_date": "2024-03-28",
    "maturity_date": "2039-03-28"
+  },
+  {
+   "isin": "XS2893136130",
+   "company_id": "citigroup",
+   "issuer": "CITIGROUP",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "An amount equal to the net proceeds of the sale of the Notes will be allocated exclusively to finance or refinance, in whole or in part, \"Eligible Green Assets\"",
+     "document": "Final terms, ESMA prospectus register, file 35806205",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=35806205&checksum=0e6d2da2ae04399d57e3a4b419180da6",
+     "page": "12"
+    }
+   ],
+   "issue_date": "2024-09-25",
+   "maturity_date": "2034-09-25"
   }
  ]
 }

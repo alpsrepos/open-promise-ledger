@@ -23,9 +23,9 @@
   "retrieved": "2026-12-23"
  },
  "summary_of_promises": {
-  "bonds": 4,
+  "bonds": 8,
   "targets": 0,
-  "quoted_lines": 4
+  "quoted_lines": 8
  },
  "bonds": [
   {
@@ -104,6 +104,31 @@
    "maturity_date": "2034-03-07"
   },
   {
+   "isin": "XS2943726872",
+   "company_id": "ellevio-ab",
+   "issuer": "ELLEVIO AB",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "Net proceeds from the issue of the Series 2 Bonds (the “Green Bonds”) will be allocated to part of or the whole of the financing or refinancing of, and/or investment in, the Eligible Green Portfolio (as defined below)",
+     "document": "Final terms, ESMA prospectus register, file 36934489",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=36934489&checksum=d8c718c33645c7e262fdafee6f9786f1",
+     "page": "6"
+    }
+   ],
+   "issue_date": "2024-11-20",
+   "maturity_date": "2028-11-20"
+  },
+  {
    "isin": "XS3087209931",
    "company_id": "ellevio-ab",
    "issuer": "ELLEVIO AB",
@@ -127,6 +152,81 @@
    ],
    "issue_date": "2025-07-10",
    "maturity_date": "2037-06-10"
+  },
+  {
+   "isin": "XS3539470016",
+   "company_id": "ellevio-ab",
+   "issuer": "ELLEVIO AB",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "Net proceeds from the issue of the ICMA Green Bonds will be allocated to part of or the whole of the financing or refinancing of, and/or investment in, the Eligible Green Portfolio meeting the Eligibility Criteria",
+     "document": "Final terms, ESMA prospectus register, file 52986866",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=52986866&checksum=e0d3eae3850548f78afdf8b189f92295",
+     "page": "8"
+    }
+   ],
+   "issue_date": "2026-10-21",
+   "maturity_date": "2030-10-21"
+  },
+  {
+   "isin": "XS3539471840",
+   "company_id": "ellevio-ab",
+   "issuer": "ELLEVIO AB",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "Net proceeds from the issue of the ICMA Green Bonds will be allocated to part of or the whole of the financing or refinancing of, and/or investment in, the Eligible Green Portfolio meeting the Eligibility Criteria",
+     "document": "Final terms, ESMA prospectus register, file 52986842",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=52986842&checksum=49a8d7c169fb68ad764a279bbdae64b4",
+     "page": "8"
+    }
+   ],
+   "issue_date": "2026-10-21",
+   "maturity_date": "2033-10-21"
+  },
+  {
+   "isin": "XS3539472731",
+   "company_id": "ellevio-ab",
+   "issuer": "ELLEVIO AB",
+   "type": "Green bond",
+   "country": null,
+   "stage": "Read by an AI system; not yet checked by the editor",
+   "read_by": "AI system",
+   "checked_by_editor": false,
+   "status": null,
+   "targets": [],
+   "quoted_lines": [
+    {
+     "subject": "Allocation of the proceeds",
+     "basis": "document names the ISIN",
+     "observation_date": "",
+     "quote": "Net proceeds from the issue of the ICMA Green Bonds will be allocated to part of or the whole of the financing or refinancing of, and/or investment in, the Eligible Green Portfolio meeting the Eligibility Criteria",
+     "document": "Final terms, ESMA prospectus register, file 52986844",
+     "url": "https://registers.esma.europa.eu/publication/downloadFile?fileId=52986844&checksum=a0b2d6121a8e08421adc2443f03ecca4",
+     "page": "9"
+    }
+   ],
+   "issue_date": "2026-10-21",
+   "maturity_date": "2033-10-21"
   }
  ]
 }
